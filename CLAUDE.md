@@ -648,6 +648,16 @@ Onde está cada coisa:
   - Para gravar, servir local.
 - **Arise:** pede login e mostra dados pessoais. Perguntar antes de gravar.
 
+**Feitos na Bannerjet (30/11/2026), 19 de 39 já no padrão novo** (1080p60, tela cheia, mesmo nome de arquivo, capa refeita;
+entrega com `scripts/entregar-feito.sh <id> <slug>` do projeto de vídeos): central-tecnica, central-tutoriais, central-manuais,
+central-jet-notes, central-auxilios, prototipos-equipamentos, central-etiquetas (tela + máquina cortando emendada por
+crossfade), canal-youtube, portal-licencas-a3, bannerjet-academy, erp-modulo-tecnico, erp-estoque, erp-suporte-remoto,
+erp-assistencia-tecnica, erp-conferencia, erp-jet-ia-resultados, erp-supervisao-atendimentos, ia-notas-contato.
+- **Falta:** drive-notion-laboratorio (o `e9-lab-drive.js` trava procurando o card novo na Assistência Técnica; investigar) e os
+  20 Feitos que são composições animadas (conversas de WhatsApp no celular, fluxos n8n, Callbell): não são gravação de tela.
+- Login da Central/ERP no `~/.config/gravacao.env` (`CT_*`/`ERP_*`). O vigia do ERP marca "showroom" e "horas": falso positivo.
+  Em 30/11 vazou um usuário "letras+ano" na Supervisão; o `erp-anon.js` agora troca esse formato por "Técnico N".
+
 **O que falta no site:**
 - Feito em 30/11: a página do projeto lê `public/projetos/<slug>/videos/*.mp4` (`videosDoProjeto` em `lib/media.ts`) e mostra
   a galeria (2 colunas, 1 no celular). Sem a pasta, vale o `video` antigo do conteúdo. Copos e Latinha perderam o `demo.mp4`.
