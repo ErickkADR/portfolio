@@ -596,3 +596,41 @@ cabe numa tela de 390px sem o cartão nascer cortado.
   `public/video/hero.mp4`).
 - As skills que ficavam em `.claude/skills` foram movidas para `~/claude-config/skills`,
   onde valem para todos os projetos e estão versionadas.
+
+## Regravação 1080p60 (pedido de 27/11/2026, EM ANDAMENTO)
+
+Pedido do Erick:
+- vídeos de gravação de tela **sem a janela do iMac**, em tela cheia, 1920x1080 a **60 fps**;
+- regravar **todos** os vídeos do portfólio;
+- gravar **vários vídeos por projeto**, um por tela principal dos 18;
+- ao terminar, subir no portfólio e **apagar do PC os vídeos antigos**.
+
+Onde está cada coisa:
+- Padrão e comandos: skill `video-demo-plataforma`, seção "PADRÃO NOVO".
+- Ferramentas: `~/PROJETOS/n8n-bannerjet/video-automacoes-whatsapp`.
+- O que falta da parte Bannerjet: `VIDEOS-PORTFOLIO.md` de lá, seção "Regravação 1080p60".
+
+**Estado dos projetos pessoais** (os roteiros ficam em `video-automacoes-whatsapp/scripts/roteiros/telas/*.js`, fora do git
+de lá; as gravações, em `public/tela/<id>/`):
+- **Nexus Print** (`telas/nexus.js`): 6 gravados, ainda sem render.
+  - `nexus-01-inicio`, `nexus-02-catalogo-e-produto`, `nexus-04-funko-3d`, `nexus-05-etiquetas-escolares` e `nexus-06-caixas-e-topo-de-bolo` foram conferidos.
+  - O `nexus-03-crie-seu-adesivo` foi refeito com o adesivo do logo, porque a 1ª versão saiu com a folha vazia. Conferir com `bash scripts/folha.sh nexus-03-crie-seu-adesivo`.
+- **Copos Laser:** `copos-01` foi gravado e renderizado (`out/tela/copos-01.mp4`). O roteiro é o `x1` antigo.
+- **Sem vídeo ainda:**
+  - HortiFácil, Achei Montador, Campro A3 Pro, Lummier e Latinha 3D;
+  - Otaku Mind (canal do YouTube) e Print Your Toy (página no Roblox);
+  - Atomai, Apenas Um Escritor e Mugiwaras.
+- **Links "Ver ao vivo" QUEBRADOS** (o GitHub Pages responde "Site not found", sondado em 27/11): Atomai, Apenas Um Escritor e Mugiwaras.
+  - Avisar o Erick e corrigir o `href` ou reativar o Pages.
+  - Para gravar, servir local.
+- **Arise:** pede login e mostra dados pessoais. Perguntar antes de gravar.
+
+**O que falta no site:**
+- Hoje a página do projeto mostra só um vídeo (`project.video` no `view.tsx`). Ela precisa ler
+  `public/projetos/<slug>/videos/*.mp4` (um `mediaPorSlug` no `page.tsx`) e mostrar a galeria.
+- Os Feitos trocam o `.mp4` da pasta, mantendo o nome.
+- Recomprimir antes de publicar (crf 25, faststart, ~3 a 6 MB cada): o `.git` já tem 118 MB.
+- Só apagar um vídeo antigo do PC depois que o substituto estiver no ar. Os antigos ficam em:
+  - `~/Desktop/Feitos Bannerjet/`
+  - `~/Desktop/Projetos Pessoais/`
+  - `out/v2/` e `public/grav/` do projeto de vídeos
