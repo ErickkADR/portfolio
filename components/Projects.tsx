@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { gsap, useGSAP } from "@/lib/gsap";
 import { useConteudo } from "@/lib/idioma";
 import { asset } from "@/lib/asset";
@@ -29,7 +29,69 @@ import { site } from "@/lib/content";
    o scrub acompanha a rolagem suave sem tranco.
    ============================================================ */
 
-export default function Projects() {
+/* Vídeo na capa do card (30/11/2026, pedido dele): igual aos Feitos
+   (PreviaFeito). Com mouse, toca no hover do card; no toque, quando a capa
+   está quase inteira na tela. Mudo, em loop, e só baixa depois da 1ª vez. */
+function VideoCapa({ src, ativo: hover }: { src: string; ativo: boolean }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [visivel, setVisivel] = useState(false);
+  const [pronto, setPronto] = useState(false);
+  const [usado, setUsado] = useState(false);
+  const ativo = hover || visivel;
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    if (window.matchMedia("(hover: hover)").matches) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const io = new IntersectionObserver(([e]) => setVisivel(e.intersectionRatio >= 0.6), {
+      threshold: [0, 0.6, 1],
+    });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (ativo) setUsado(true);
+    const v = videoRef.current;
+    if (!v) return;
+    if (ativo) v.play().catch(() => {});
+    else v.pause();
+  }, [ativo]);
+
+  return (
+    <div ref={ref} aria-hidden="true" className="absolute inset-0">
+      {(ativo || usado) && (
+        <video
+          ref={videoRef}
+          src={asset(src)}
+          muted
+          loop
+          playsInline
+          autoPlay
+          preload="auto"
+          onPlaying={() => setPronto(true)}
+          className={`absolute inset-0 h-full w-full object-cover object-top transition-opacity duration-500 ${
+            ativo && pronto ? "opacity-100" : "opacity-0"
+          }`}
+        />
+      )}
+      <span
+        className={`absolute bottom-4 left-4 grid h-10 w-10 place-items-center rounded-full border border-bone/25 bg-ink/70 backdrop-blur-md transition-opacity duration-500 ${
+          ativo ? "opacity-0" : "opacity-100"
+        }`}
+      >
+        <svg viewBox="0 0 24 24" className="ml-0.5 h-4 w-4 fill-bone">
+          <path d="M8 5.5v13l11-6.5z" />
+        </svg>
+      </span>
+    </div>
+  );
+}
+
+export default function Projects({ videos }: { videos: Record<string, string> }) {
+  const [sobre, setSobre] = useState<string | null>(null);
   const { projects, projectsSection } = useConteudo();
   const ref = useRef<HTMLElement>(null);
   const trackRef = useRef<HTMLUListElement>(null);
@@ -129,6 +191,8 @@ export default function Projects() {
         {projects.map((p) => (
           <li
             key={p.slug}
+            onMouseEnter={() => setSobre(p.slug)}
+            onMouseLeave={() => setSobre((s) => (s === p.slug ? null : s))}
             className="group relative flex w-[82vw] shrink-0 flex-col overflow-hidden rounded-2xl border border-bone/12 bg-ink-2 transition-colors duration-500 hover:border-plasma/50 sm:w-[60vw] lg:w-[36vw] xl:w-[30rem] [@media(max-height:820px)]:lg:w-[25rem]"
           >
             <div className="relative aspect-[16/9] overflow-hidden bg-ink-3">
@@ -142,6 +206,7 @@ export default function Projects() {
                 draggable={false}
                 className="h-full w-full object-cover object-top transition-transform duration-[1.4s] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
               />
+              {videos[p.slug] && <VideoCapa src={videos[p.slug]} ativo={sobre === p.slug} />}
               <span className="mono-label absolute left-4 top-4 rounded-full bg-ink/75 px-3 py-1 backdrop-blur-md">
                 {p.index}
               </span>

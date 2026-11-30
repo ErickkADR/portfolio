@@ -169,3 +169,26 @@ export function videosDoProjeto(slug: string): ProjectVideo[] {
       };
     });
 }
+
+/* Vídeo da capa de cada card de Projetos (hover, 30/11/2026): o 1º da galeria
+   do projeto; sem galeria, o vídeo do feito equivalente da Bannerjet. */
+const CAPA_DO_FEITO: Record<string, string> = {
+  "central-tecnica": "central-tecnica",
+  "jet-ia": "jet-ia-whatsapp",
+  "erp-modulo-tecnico": "erp-modulo-tecnico",
+  "bannerjet-academy": "bannerjet-academy",
+  "agente-de-manuais": "manuais-tecnicos",
+};
+
+export function videosDasCapas(slugs: string[]): Record<string, string> {
+  const feitos = mediaPorSlug("feitos");
+  const mapa: Record<string, string> = {};
+  for (const slug of slugs) {
+    const proprio = videosDoProjeto(slug)[0]?.src;
+    const feito = CAPA_DO_FEITO[slug]
+      ? feitos[CAPA_DO_FEITO[slug]]?.find((f) => f.kind === "video")?.src
+      : undefined;
+    if (proprio ?? feito) mapa[slug] = (proprio ?? feito)!;
+  }
+  return mapa;
+}

@@ -12,8 +12,8 @@ import Formacao from "@/components/Formacao";
 import Marquee from "@/components/Marquee";
 import MobileDock from "@/components/MobileDock";
 import Contact from "@/components/Contact";
-import { arquivoPorSlug, mediaPorSlug, imagemAvulsa } from "@/lib/media";
-import { hero } from "@/lib/content";
+import { arquivoPorSlug, mediaPorSlug, imagemAvulsa, videosDasCapas } from "@/lib/media";
+import { hero, projects } from "@/lib/content";
 
 /* A ordem das seções é a ordem da leitura:
    quem sou → o que faço hoje → o que isso rendeu em número → como
@@ -56,7 +56,7 @@ export default function Home() {
         <Feitos media={midiaFeitos} capas={capasFeitos} />
         <Metricas />
         <Career capas={capasCarreira} />
-        <Projects />
+        <Projects videos={videosDasCapas(projects.map((p) => p.slug))} />
         {/* A recomendação vem logo depois dos projetos: é a validação de
             terceiro para o que a pessoa acabou de ver. Some sozinha
             enquanto a lista estiver vazia. */}
