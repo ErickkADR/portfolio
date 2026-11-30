@@ -1,7 +1,7 @@
 {
  "00-inicio": {
-  "pt": "Início: tarefas, agenda e metas num painel",
-  "en": "Home: tasks, calendar and goals in one dashboard"
+  "pt": "Início: tarefas, agenda e metas num painel (dados fictícios)",
+  "en": "Home: tasks, calendar and goals (sample data)"
  },
  "01-tarefas": {
   "pt": "Tarefas com nível e XP",
@@ -32,15 +32,15 @@
   "en": "Hardware: can my PC run this game?"
  },
  "08-financas": {
-  "pt": "Finanças (valores ocultos)",
-  "en": "Finances (values hidden)"
+  "pt": "Finanças (dados fictícios)",
+  "en": "Finances (sample data)"
  },
  "09-notas": {
-  "pt": "Notas estilo Notion (conteúdo oculto)",
-  "en": "Notion-style notes (content hidden)"
+  "pt": "Notas estilo Notion (dados fictícios)",
+  "en": "Notion-style notes (sample data)"
  },
  "10-sonhos": {
-  "pt": "Sonhos: metas por ano (conteúdo oculto)",
-  "en": "Dreams: yearly goals (content hidden)"
+  "pt": "Sonhos: metas por ano (dados fictícios)",
+  "en": "Dreams: yearly goals (sample data)"
  }
 }

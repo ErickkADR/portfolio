@@ -626,13 +626,20 @@ Onde está cada coisa:
   `telas/otaku-canal.json`, refazer a coleta se for regravar), Apenas Um Escritor 1, Mugiwaras 2.
   - Chat do Atomai: o app chama o Gemini com a chave de exemplo ("SUA_GEMINI_API_KEY_AQUI"); na gravação a chamada é
     respondida no formato do Gemini (`ctx.route`). O login de demo (admin@atomai.com / user@atomai.com) está na própria tela.
-- **Arise (30/11), 11 vídeos no ar, tema escuro** (pedido dele: "grava no tema dark, só oculta minhas informações
-  pessoais"): início, tarefas, estoque, entretenimento, academia, estudos, OTAKUMIND, hardware, finanças, notas e sonhos.
-  Roteiros em `telas/arise.js`, login por `ARISE_USER`/`ARISE_PASS` no `~/.config/gravacao.env`. O tema vem do
-  `localStorage['sistema:theme']='dark'`; a função `PRIVACIDADE` borra (blur) na própria página, antes de cada quadro, R$,
-  e-mail e telefone em toda tela e, no Início, Notas, Sonhos e Finanças, todo texto que não seja título, aba, número solto
-  ou rótulo da lista `UI`. Conferir quadro em tamanho real antes de publicar. Os roteiros não gravam nada no banco. Na
-  OTAKUMIND, não clicar em vídeo do calendário (abre o YouTube e cai no feed de Shorts de terceiros).
+- **Arise (30/11), 11 vídeos no ar, tema escuro, com DADOS FICTÍCIOS no lugar dos pessoais** (Erick: "grava no tema
+  dark, só oculta minhas informações pessoais", e depois "a ideia não é deixar com blur, e sim informações diferentes").
+  Roteiros em `telas/arise.js`, login por `ARISE_USER`/`ARISE_PASS` no `~/.config/gravacao.env`. Como funciona:
+  - tema: `localStorage['sistema:theme']='dark'`;
+  - `FICTICIO` troca o texto na página antes de cada quadro. O que é interface fica: a lista `telas/arise-ui.json` são os
+    textos fixos extraídos do código do Arise (regerar se a interface mudar). O resto, no Início, Notas, Sonhos e
+    Finanças, vira item de uma lista fictícia do bloco (tarefas, categorias, metas, transações, contas, notas, sonhos),
+    sem repetir. Em Sonhos, tudo vira fictício, menos os rótulos da própria tela;
+  - dinheiro: todo valor abaixo de R$ 100 mil é multiplicado pelo mesmo fator (0,37), então somas e % batem; metas e
+    projeções grandes (1 milhão no CDB) ficam;
+  - `SO_LEITURA` aborta server actions e escrita no Supabase durante a gravação (a busca do Hardware é liberada, só lê).
+    Não abrir nota no editor: ele poderia salvar o texto fictício por cima do real;
+  - conferir quadro em tamanho real antes de publicar (pegou "1000R$ - NEXUS" e "CDB" vazando em Sonhos na 1ª rodada).
+  Na OTAKUMIND, não clicar em vídeo do calendário (abre o YouTube e cai no feed de Shorts de terceiros).
 - **Sem vídeo ainda:** Print Your Toy (página no Roblox).
 - **Links "Ver ao vivo" consertados em 30/11:** quebravam por maiúscula na URL (o GitHub Pages diferencia). Atomai vai para
   `atomai-saas.vercel.app` (no Pages os caminhos absolutos `/html/...` e `/css/...` do app quebram; a raiz do Pages mostra só o README),
