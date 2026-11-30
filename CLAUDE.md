@@ -621,9 +621,13 @@ Onde está cada coisa:
   pedir), Lummier Cursos (a página está vazia no site), Campro "portal" `#/1981` (igual ao início).
 - **Copos e Latinha: só temas sem personagem.** O tema padrão dos dois sites é personagem (Mulher-Maravilha; Silk & Thorn):
   o roteiro troca de tema no `antes`, antes de começar a gravar.
-- **Sem vídeo ainda:**
-  - Otaku Mind (canal do YouTube) e Print Your Toy (página no Roblox);
-  - Atomai, Apenas Um Escritor e Mugiwaras (links quebrados, servir local).
+- **30/11 (lote 2), também no ar:** Atomai 5 (admin: login e dashboard, agentes, tickets; usuário: pergunta ao chat,
+  categorias), Otaku Mind 1 (o canal inteiro rolando com contador exato: 57 vídeos, 510.695 visualizações, lista em
+  `telas/otaku-canal.json`, refazer a coleta se for regravar), Apenas Um Escritor 1, Mugiwaras 2.
+  - Chat do Atomai: o app chama o Gemini com a chave de exemplo ("SUA_GEMINI_API_KEY_AQUI"); na gravação a chamada é
+    respondida no formato do Gemini (`ctx.route`). O login de demo (admin@atomai.com / user@atomai.com) está na própria tela.
+- **Sem vídeo ainda:** Print Your Toy (página no Roblox) e **Arise** (a senha que o Erick mandou em 30/11 tem 7 caracteres
+  e o login do Arise exige 8: não é essa; pedir a certa).
 - **Links "Ver ao vivo" consertados em 30/11:** quebravam por maiúscula na URL (o GitHub Pages diferencia). Atomai vai para
   `atomai-saas.vercel.app` (no Pages os caminhos absolutos `/html/...` e `/css/...` do app quebram; a raiz do Pages mostra só o README),
   Apenas Um Escritor e Mugiwaras para `erickkadr.github.io/apenas-um-escritor/` e `/mugiwaras-project/home.html`.
