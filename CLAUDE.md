@@ -624,7 +624,9 @@ Onde está cada coisa:
 - **Sem vídeo ainda:**
   - Otaku Mind (canal do YouTube) e Print Your Toy (página no Roblox);
   - Atomai, Apenas Um Escritor e Mugiwaras (links quebrados, servir local).
-- **Links "Ver ao vivo" QUEBRADOS** (o GitHub Pages responde "Site not found", sondado em 27/11): Atomai, Apenas Um Escritor e Mugiwaras.
+- **Links "Ver ao vivo" consertados em 30/11:** quebravam por maiúscula na URL (o GitHub Pages diferencia). Atomai vai para
+  `atomai-saas.vercel.app` (no Pages os caminhos absolutos `/html/...` e `/css/...` do app quebram; a raiz do Pages mostra só o README),
+  Apenas Um Escritor e Mugiwaras para `erickkadr.github.io/apenas-um-escritor/` e `/mugiwaras-project/home.html`.
   - Avisar o Erick e corrigir o `href` ou reativar o Pages.
   - Para gravar, servir local.
 - **Arise:** pede login e mostra dados pessoais. Perguntar antes de gravar.

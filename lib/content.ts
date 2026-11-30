@@ -1262,7 +1262,7 @@ export const projects: Project[] = [
     year: "2026",
     description:
       "Plataforma SaaS de chatbots com IA especializada: integração com a Gemini API, painel administrativo e uma interface dark pensada para uso prolongado.",
-    href: "https://erickkadr.github.io/Atomai-Saas/html/index.html",
+    href: "https://atomai-saas.vercel.app/",
     repo: "https://github.com/ErickkADR/Atomai-Saas",
     tags: ["Gemini API", "SaaS", "Painel admin"],
     tint: "#6d5cff",
@@ -1613,7 +1613,7 @@ export const projects: Project[] = [
     year: "2025",
     description:
       "Estudo do efeito parallax e da ilusão de ótica que ele cria. Foi o projeto onde a vontade de trabalhar com movimento começou.",
-    href: "https://erickkadr.github.io/Apenas-Um-Escritor/",
+    href: "https://erickkadr.github.io/apenas-um-escritor/",
     repo: "https://github.com/ErickkADR/Apenas-Um-Escritor",
     tags: ["Parallax", "HTML", "CSS"],
     tint: "#7c3aed",
@@ -1673,7 +1673,7 @@ export const projects: Project[] = [
     year: "2026",
     description:
       "Landing page de One Piece com os 10 integrantes do Bando do Chapéu de Palha, biografia e barras de atributos, feita só com HTML e CSS.",
-    href: "https://erickkadr.github.io/Mugiwaras-Project/home.html",
+    href: "https://erickkadr.github.io/mugiwaras-project/home.html",
     repo: "https://github.com/ErickkADR/Mugiwaras-Project",
     tags: ["HTML", "CSS", "Sem JavaScript"],
     tint: "#c026d3",
