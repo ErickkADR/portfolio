@@ -1,4 +1,4 @@
-import { readdirSync, statSync } from "node:fs";
+import { readdirSync, statSync, readFileSync, existsSync } from "node:fs";
 import { join, extname, basename } from "node:path";
 
 /* Varredura de pastas de mídia, feita no BUILD.
@@ -130,4 +130,42 @@ export function arquivoPorSlug(raiz: string): Record<string, string> {
 export function imagemAvulsa(raiz: string, nomeBase: string): string | null {
   const mapa = arquivoPorSlug(raiz);
   return mapa[nomeBase] ?? null;
+}
+
+/* Vídeos de um projeto (regravação 1080p60 de 30/11/2026): um por tela
+   principal, em public/projetos/<slug>/videos/NN-nome.mp4. A legenda sai do
+   legendas.json da pasta ({ "NN-nome": { "pt": "...", "en": "..." } }) e,
+   sem ele, do próprio nome. O pôster é o .webp de mesmo nome, se existir. */
+export type ProjectVideo = {
+  src: string;
+  poster?: string;
+  legenda: { pt: string; en: string };
+};
+
+export function videosDoProjeto(slug: string): ProjectVideo[] {
+  const raiz = `projetos/${slug}/videos`;
+  const dir = join(process.cwd(), "public", raiz);
+  let entradas: string[];
+  try {
+    entradas = readdirSync(dir);
+  } catch {
+    return [];
+  }
+  let legendas: Record<string, { pt: string; en: string }> = {};
+  try {
+    legendas = JSON.parse(readFileSync(join(dir, "legendas.json"), "utf8"));
+  } catch {}
+  return entradas
+    .filter((e) => extname(e).toLowerCase() === ".mp4")
+    .sort()
+    .map((e) => {
+      const nome = basename(e, extname(e));
+      const solto = nome.replace(/^\d+-/, "").replace(/-/g, " ");
+      const capa = `${nome}.webp`;
+      return {
+        src: `/${raiz}/${e}`,
+        poster: existsSync(join(dir, capa)) ? `/${raiz}/${capa}` : undefined,
+        legenda: legendas[nome] ?? { pt: solto, en: solto },
+      };
+    });
 }

@@ -610,24 +610,28 @@ Onde está cada coisa:
 - Ferramentas: `~/PROJETOS/n8n-bannerjet/video-automacoes-whatsapp`.
 - O que falta da parte Bannerjet: `VIDEOS-PORTFOLIO.md` de lá, seção "Regravação 1080p60".
 
-**Estado dos projetos pessoais** (os roteiros ficam em `video-automacoes-whatsapp/scripts/roteiros/telas/*.js`, fora do git
-de lá; as gravações, em `public/tela/<id>/`):
-- **Nexus Print** (`telas/nexus.js`): 6 gravados, ainda sem render.
-  - `nexus-01-inicio`, `nexus-02-catalogo-e-produto`, `nexus-04-funko-3d`, `nexus-05-etiquetas-escolares` e `nexus-06-caixas-e-topo-de-bolo` foram conferidos.
-  - O `nexus-03-crie-seu-adesivo` foi refeito com o adesivo do logo, porque a 1ª versão saiu com a folha vazia. Conferir com `bash scripts/folha.sh nexus-03-crie-seu-adesivo`.
-- **Copos Laser:** `copos-01` foi gravado e renderizado (`out/tela/copos-01.mp4`). O roteiro é o `x1` antigo.
+**Estado dos projetos pessoais (30/11/2026)** (roteiros em `video-automacoes-whatsapp/scripts/roteiros/telas/nexus.js` e
+`pessoais.js`, fora do git de lá; gravações em `public/tela/<id>/`; entrega com `scripts/entregar-portfolio.sh`):
+- **No ar** (galeria em `public/projetos/<slug>/videos/`, legenda no `legendas.json`, pôster `.webp`):
+  - Nexus Print: 6 (início, catálogo e produto, adesivo, Funko 3D, etiquetas, caixas e topo).
+  - Copos Laser: 3 (tour, os dois modelos em 360°, estúdio). Latinha 3D: 2 (temas e giro, estúdio).
+  - HortiFácil: 3 (início, filtros, login). Achei Montador: 2 (clientes, lojas). Campro A3 Pro: 1 (portal).
+  - Lummier/Studio Flávia: 4 (início, Flávia, Jheny, Vitória).
+- **Ficaram de fora de propósito:** HortiFácil produto (a ficha do morango não abre a tempo na gravação; refazer se ele
+  pedir), Lummier Cursos (a página está vazia no site), Campro "portal" `#/1981` (igual ao início).
+- **Copos e Latinha: só temas sem personagem.** O tema padrão dos dois sites é personagem (Mulher-Maravilha; Silk & Thorn):
+  o roteiro troca de tema no `antes`, antes de começar a gravar.
 - **Sem vídeo ainda:**
-  - HortiFácil, Achei Montador, Campro A3 Pro, Lummier e Latinha 3D;
   - Otaku Mind (canal do YouTube) e Print Your Toy (página no Roblox);
-  - Atomai, Apenas Um Escritor e Mugiwaras.
+  - Atomai, Apenas Um Escritor e Mugiwaras (links quebrados, servir local).
 - **Links "Ver ao vivo" QUEBRADOS** (o GitHub Pages responde "Site not found", sondado em 27/11): Atomai, Apenas Um Escritor e Mugiwaras.
   - Avisar o Erick e corrigir o `href` ou reativar o Pages.
   - Para gravar, servir local.
 - **Arise:** pede login e mostra dados pessoais. Perguntar antes de gravar.
 
 **O que falta no site:**
-- Hoje a página do projeto mostra só um vídeo (`project.video` no `view.tsx`). Ela precisa ler
-  `public/projetos/<slug>/videos/*.mp4` (um `mediaPorSlug` no `page.tsx`) e mostrar a galeria.
+- Feito em 30/11: a página do projeto lê `public/projetos/<slug>/videos/*.mp4` (`videosDoProjeto` em `lib/media.ts`) e mostra
+  a galeria (2 colunas, 1 no celular). Sem a pasta, vale o `video` antigo do conteúdo. Copos e Latinha perderam o `demo.mp4`.
 - Os Feitos trocam o `.mp4` da pasta, mantendo o nome.
 - Recomprimir antes de publicar (crf 25, faststart, ~3 a 6 MB cada): o `.git` já tem 118 MB.
 - Só apagar um vídeo antigo do PC depois que o substituto estiver no ar. Os antigos ficam em:

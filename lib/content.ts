@@ -1408,7 +1408,6 @@ export const projects: Project[] = [
       src: "/projetos/copos-laser/cover.webp",
       alt: "Copo térmico preto em 3D com uma arte gravada a laser, ao lado da grade de artes",
     },
-    video: "/projetos/copos-laser/demo.mp4",
     overview: [
       "Quem compra um copo gravado a laser quer ver o resultado antes de a máquina ligar. A gravação a fibra tira a tinta e deixa o inox aparecer, e isso é difícil de imaginar olhando só para a arte em preto e branco.",
       "O site resolve isso em 3D: a arte vira uma máscara que decide, ponto a ponto, onde fica a pintura fosca e onde aparece o aço escovado, com brilho e rugosidade diferentes. A gravação dá a volta inteira no copo, e dá para girar com o dedo ou o mouse.",
@@ -1448,7 +1447,6 @@ export const projects: Project[] = [
       src: "/projetos/latinhas-3d/cover.webp",
       alt: "Lata 3D com um rótulo ilustrado e a grade de temas ao lado",
     },
-    video: "/projetos/latinhas-3d/demo.mp4",
     overview: [
       "Um rótulo de lata é uma imagem panorâmica: ele só faz sentido quando dá a volta. Ver o arquivo plano não mostra onde a arte quebra, onde o texto some na curva nem como a lata fica na prateleira.",
       "A Latinha 3D monta a lata na hora, com o rótulo gerado num canvas, metal nas bordas e gotas de condensação por cima. Cada tema é um rótulo de volta inteira, e a lata gira para mostrar o lado de trás.",

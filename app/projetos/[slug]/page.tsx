@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { projects, site } from "@/lib/content";
-import { arquivoPorSlug } from "@/lib/media";
+import { arquivoPorSlug, videosDoProjeto } from "@/lib/media";
 import ProjetoView from "./view";
 
 /* ============================================================
@@ -57,5 +57,11 @@ export default async function ProjectPage({
 
   /* As logos da parede de Stack, para a fileira de ferramentas do topo.
      `node:fs` só roda aqui, no servidor. */
-  return <ProjetoView slug={slug} logos={arquivoPorSlug("stack")} />;
+  return (
+    <ProjetoView
+      slug={slug}
+      logos={arquivoPorSlug("stack")}
+      videos={videosDoProjeto(slug)}
+    />
+  );
 }

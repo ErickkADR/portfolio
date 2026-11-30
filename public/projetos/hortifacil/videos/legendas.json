@@ -1,0 +1,14 @@
+{
+ "01-inicio": {
+  "pt": "Início com parallax",
+  "en": "Home with parallax"
+ },
+ "02-filtros": {
+  "pt": "Filtros do catálogo",
+  "en": "Catalog filters"
+ },
+ "04-login": {
+  "pt": "Login do cliente",
+  "en": "Customer login"
+ }
+}

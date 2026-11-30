@@ -1,0 +1,26 @@
+{
+ "01-inicio": {
+  "pt": "Início da loja",
+  "en": "Store home"
+ },
+ "02-catalogo-e-produto": {
+  "pt": "Catálogo e página do produto",
+  "en": "Catalog and product page"
+ },
+ "03-crie-seu-adesivo": {
+  "pt": "Crie seu adesivo",
+  "en": "Sticker maker"
+ },
+ "04-funko-3d": {
+  "pt": "Funko 3D personalizado",
+  "en": "Custom 3D Funko"
+ },
+ "05-etiquetas-escolares": {
+  "pt": "Etiquetas escolares",
+  "en": "School labels"
+ },
+ "06-caixas-e-topo-de-bolo": {
+  "pt": "Caixas milk e topo de bolo",
+  "en": "Milk boxes and cake toppers"
+ }
+}

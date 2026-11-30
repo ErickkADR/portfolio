@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { asset } from "@/lib/asset";
-import { useConteudo } from "@/lib/idioma";
+import type { ProjectVideo } from "@/lib/media";
+import { useConteudo, useIdioma } from "@/lib/idioma";
 import RevealText from "@/components/RevealText";
 import FadeIn from "@/components/FadeIn";
 import SubpageNav from "@/components/SubpageNav";
@@ -52,11 +53,14 @@ function ferramentas(slug: string): StackItem[] {
 export default function ProjetoView({
   slug,
   logos,
+  videos,
 }: {
   slug: string;
   logos: Record<string, string>;
+  videos: ProjectVideo[];
 }) {
   const { projects, projectPage, site } = useConteudo();
+  const en = useIdioma().idioma === "en";
 
   const index = projects.findIndex((p) => p.slug === slug);
   /* O `page.tsx` já chamou `notFound()` para slug inexistente; este guarda
@@ -149,21 +153,49 @@ export default function ProjetoView({
           </figure>
         </div>
 
-        {/* ---------- vídeo de demonstração (quando o projeto tem) ---------- */}
-        {project.video && (
+        {/* ---------- vídeos: um por tela principal (1080p60, 30/11/2026).
+            Sem vídeo na pasta, vale o `video` antigo do conteúdo. ---------- */}
+        {videos.length > 0 ? (
           <div className="shell mt-8">
-            <figure className="relative mx-auto max-w-[80rem] overflow-hidden rounded-2xl border border-bone/12 bg-ink-2">
-              <video
-                src={asset(project.video)}
-                poster={asset(project.cover.src)}
-                controls
-                muted
-                playsInline
-                preload="metadata"
-                className="w-full"
-              />
-            </figure>
+            <div
+              className={`mx-auto grid max-w-[80rem] gap-6 ${videos.length > 1 ? "sm:grid-cols-2" : ""}`}
+            >
+              {videos.map((v) => (
+                <figure key={v.src}>
+                  <div className="overflow-hidden rounded-2xl border border-bone/12 bg-ink-2">
+                    <video
+                      src={asset(v.src)}
+                      poster={v.poster ? asset(v.poster) : undefined}
+                      controls
+                      muted
+                      playsInline
+                      preload="metadata"
+                      className="aspect-video w-full"
+                    />
+                  </div>
+                  <figcaption className="mono-label mt-3 text-bone-dim">
+                    {en ? v.legenda.en : v.legenda.pt}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
           </div>
+        ) : (
+          project.video && (
+            <div className="shell mt-8">
+              <figure className="relative mx-auto max-w-[80rem] overflow-hidden rounded-2xl border border-bone/12 bg-ink-2">
+                <video
+                  src={asset(project.video)}
+                  poster={asset(project.cover.src)}
+                  controls
+                  muted
+                  playsInline
+                  preload="metadata"
+                  className="w-full"
+                />
+              </figure>
+            </div>
+          )
         )}
 
         {/* ---------- descrição completa ---------- */}
