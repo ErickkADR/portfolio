@@ -197,7 +197,7 @@ const feitosGrupos: FeitoGrupo[] = [
       },
       {
         slug: "central-tutoriais",
-        title: "Tutoriais em vídeo por equipamento",
+        title: "Aula em vídeo de um curso, com a trilha de módulos ao lado",
         body:
           "Cada máquina tem a sua lista de tutoriais na Central, do alinhamento da câmera à troca de lâmina. O técnico manda o link do passo certo em vez de explicar por escrito.",
         tags: ["Vídeo", "Central Técnica"],
@@ -1002,7 +1002,7 @@ export const projects: Project[] = [
     tint: "#ffffff",
     cover: {
       src: "/projetos/jet-ia/cover.webp",
-      alt: "Conversa da Jet IA no WhatsApp enviando o manual de um equipamento",
+      alt: "A Jet IA dentro do ERP respondendo uma dúvida técnica com o passo a passo e o vídeo",
     },
     overview: [
       "O suporte técnico da Bannerjet respondia as mesmas perguntas o dia inteiro: como alinhar a câmera, qual parâmetro usar, onde está o manual. Cada resposta dependia de um técnico livre.",
@@ -1126,7 +1126,7 @@ export const projects: Project[] = [
     tint: "#e5e7eb",
     cover: {
       src: "/projetos/arise/cover.webp",
-      alt: "Tela de Academia do Arise, com o nível, a agenda da semana e os presets de treino",
+      alt: "Início do Arise no tema escuro, com tarefas, agenda e metas num painel (dados fictícios)",
     },
     overview: [
       "Eu usava seis aplicativos diferentes para tarefas, notas, gastos, treino e estudos, e nenhum conversava com o outro. O Arise junta tudo num sistema só, feito sob medida para a minha rotina.",
@@ -1163,7 +1163,7 @@ export const projects: Project[] = [
     tint: "#ffffff",
     cover: {
       src: "/projetos/agente-de-manuais/cover.webp",
-      alt: "O prompt do Agente de Manuais com as etapas de leitura, tradução e organização",
+      alt: "Manual técnico gerado pelo Agente de Manuais, aberto em livro 3D na Central Técnica",
     },
     overview: [
       "Os manuais que chegam dos fabricantes vêm em chinês ou num inglês difícil, cada um num formato. Diagramar um manual da Bannerjet a partir disso levava dias por equipamento.",
@@ -1196,7 +1196,7 @@ export const projects: Project[] = [
     tint: "#ffffff",
     cover: {
       src: "/projetos/bannerjet-academy/cover.webp",
-      alt: "Tela de um curso da Bannerjet Academy",
+      alt: "Certificado de conclusão emitido pela Bannerjet Academy depois da avaliação do módulo",
     },
     overview: [
       "O treinamento dos técnicos e dos clientes acontecia de boca em boca, e cada um aprendia de um jeito. A Academy transformou isso em trilha: módulos em vídeo por equipamento, prova e certificado.",
@@ -1216,7 +1216,7 @@ export const projects: Project[] = [
     ],
     gallery: [
       { src: "/projetos/bannerjet-academy/shot-1.webp", alt: "Chatbot de treinamento entregando um módulo no WhatsApp" },
-      { src: "/projetos/bannerjet-academy/shot-2.webp", alt: "Tutoriais em vídeo por equipamento" },
+      { src: "/projetos/bannerjet-academy/shot-2.webp", alt: "Aula em vídeo de um curso, com a trilha de módulos ao lado" },
     ],
   },
   {
