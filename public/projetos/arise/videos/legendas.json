@@ -1,0 +1,30 @@
+{
+ "01-tarefas": {
+  "pt": "Tarefas com nível e XP",
+  "en": "Tasks with level and XP"
+ },
+ "02-estoque": {
+  "pt": "Estoque com leitor de código de barras",
+  "en": "Barcode inventory"
+ },
+ "03-entretenimento": {
+  "pt": "Vitrine de jogos platinados",
+  "en": "Platinum games showcase"
+ },
+ "04-academia": {
+  "pt": "Academia: treinos e calendário",
+  "en": "Gym: workouts and calendar"
+ },
+ "05-estudos": {
+  "pt": "Estudos: inglês e vocabulário",
+  "en": "Studies: English and vocabulary"
+ },
+ "06-otakumind": {
+  "pt": "Canal: calendário de postagem e desempenho",
+  "en": "Channel: posting calendar and performance"
+ },
+ "07-hardware": {
+  "pt": "Hardware: o PC roda esse jogo?",
+  "en": "Hardware: can my PC run this game?"
+ }
+}

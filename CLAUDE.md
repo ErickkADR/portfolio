@@ -626,8 +626,12 @@ Onde está cada coisa:
   `telas/otaku-canal.json`, refazer a coleta se for regravar), Apenas Um Escritor 1, Mugiwaras 2.
   - Chat do Atomai: o app chama o Gemini com a chave de exemplo ("SUA_GEMINI_API_KEY_AQUI"); na gravação a chamada é
     respondida no formato do Gemini (`ctx.route`). O login de demo (admin@atomai.com / user@atomai.com) está na própria tela.
-- **Sem vídeo ainda:** Print Your Toy (página no Roblox) e **Arise** (a senha que o Erick mandou em 30/11 tem 7 caracteres
-  e o login do Arise exige 8: não é essa; pedir a certa).
+- **Arise (30/11), 7 vídeos no ar:** tarefas, estoque, entretenimento, academia, estudos, OTAKUMIND (calendário e
+  desempenho) e hardware. Roteiros em `telas/arise.js`, login por `ARISE_USER`/`ARISE_PASS` no `~/.config/gravacao.env`.
+  **Fora de propósito (dado pessoal em site público):** Início e Finanças (saldo e resultado do mês), Notas (tem nota de
+  senhas), Sonhos. Os roteiros não gravam nada no banco (só filtros, abas e busca). Na OTAKUMIND, não clicar em vídeo do
+  calendário: abre o YouTube e a gravação cai no feed de Shorts de terceiros.
+- **Sem vídeo ainda:** Print Your Toy (página no Roblox).
 - **Links "Ver ao vivo" consertados em 30/11:** quebravam por maiúscula na URL (o GitHub Pages diferencia). Atomai vai para
   `atomai-saas.vercel.app` (no Pages os caminhos absolutos `/html/...` e `/css/...` do app quebram; a raiz do Pages mostra só o README),
   Apenas Um Escritor e Mugiwaras para `erickkadr.github.io/apenas-um-escritor/` e `/mugiwaras-project/home.html`.
