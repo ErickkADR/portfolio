@@ -626,11 +626,13 @@ Onde está cada coisa:
   `telas/otaku-canal.json`, refazer a coleta se for regravar), Apenas Um Escritor 1, Mugiwaras 2.
   - Chat do Atomai: o app chama o Gemini com a chave de exemplo ("SUA_GEMINI_API_KEY_AQUI"); na gravação a chamada é
     respondida no formato do Gemini (`ctx.route`). O login de demo (admin@atomai.com / user@atomai.com) está na própria tela.
-- **Arise (30/11), 7 vídeos no ar:** tarefas, estoque, entretenimento, academia, estudos, OTAKUMIND (calendário e
-  desempenho) e hardware. Roteiros em `telas/arise.js`, login por `ARISE_USER`/`ARISE_PASS` no `~/.config/gravacao.env`.
-  **Fora de propósito (dado pessoal em site público):** Início e Finanças (saldo e resultado do mês), Notas (tem nota de
-  senhas), Sonhos. Os roteiros não gravam nada no banco (só filtros, abas e busca). Na OTAKUMIND, não clicar em vídeo do
-  calendário: abre o YouTube e a gravação cai no feed de Shorts de terceiros.
+- **Arise (30/11), 11 vídeos no ar, tema escuro** (pedido dele: "grava no tema dark, só oculta minhas informações
+  pessoais"): início, tarefas, estoque, entretenimento, academia, estudos, OTAKUMIND, hardware, finanças, notas e sonhos.
+  Roteiros em `telas/arise.js`, login por `ARISE_USER`/`ARISE_PASS` no `~/.config/gravacao.env`. O tema vem do
+  `localStorage['sistema:theme']='dark'`; a função `PRIVACIDADE` borra (blur) na própria página, antes de cada quadro, R$,
+  e-mail e telefone em toda tela e, no Início, Notas, Sonhos e Finanças, todo texto que não seja título, aba, número solto
+  ou rótulo da lista `UI`. Conferir quadro em tamanho real antes de publicar. Os roteiros não gravam nada no banco. Na
+  OTAKUMIND, não clicar em vídeo do calendário (abre o YouTube e cai no feed de Shorts de terceiros).
 - **Sem vídeo ainda:** Print Your Toy (página no Roblox).
 - **Links "Ver ao vivo" consertados em 30/11:** quebravam por maiúscula na URL (o GitHub Pages diferencia). Atomai vai para
   `atomai-saas.vercel.app` (no Pages os caminhos absolutos `/html/...` e `/css/...` do app quebram; a raiz do Pages mostra só o README),
