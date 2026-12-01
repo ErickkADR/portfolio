@@ -653,7 +653,7 @@ entrega com `scripts/entregar-feito.sh <id> <slug>` do projeto de vídeos): cent
 central-jet-notes, central-auxilios, prototipos-equipamentos, central-etiquetas (tela + máquina cortando emendada por
 crossfade), canal-youtube, portal-licencas-a3, bannerjet-academy, erp-modulo-tecnico, erp-estoque, erp-suporte-remoto,
 erp-assistencia-tecnica, erp-conferencia, erp-jet-ia-resultados, erp-supervisao-atendimentos, ia-notas-contato.
-- **Falta:** drive-notion-laboratorio (o `e9-lab-drive.js` trava procurando o card novo na Assistência Técnica; investigar) e os
+- 01/12: drive-notion-laboratorio também (20 de 39). **Falta:** os
   20 Feitos que são composições animadas (conversas de WhatsApp no celular, fluxos n8n, Callbell): não são gravação de tela.
 - Login da Central/ERP no `~/.config/gravacao.env` (`CT_*`/`ERP_*`). O vigia do ERP marca "showroom" e "horas": falso positivo.
   Em 30/11 vazou um usuário "letras+ano" na Supervisão; o `erp-anon.js` agora troca esse formato por "Técnico N".
