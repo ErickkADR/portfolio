@@ -872,23 +872,25 @@ export const conteudoEn: Profundo<Conteudo> = {
       ],
     },
     {
-      category: "Beauty studio website",
+      category: "Website and system for a beauty studio",
       description:
-        "A beauty studio website with a dedicated page for each professional, highlighted results and booking straight through WhatsApp.",
+        "A beauty studio website with a page for each professional and a staff area where the team books clients, brings back the ones who stopped coming and follows the revenue.",
       overview: [
         "For a local beauty business, the site has to sell the service through images and remove friction from booking. A long form makes customers give up.",
         "The site shows the studio's results, the team with a page for each professional (bio, services and prices), a scrolling reviews strip and a ranking of the most booked services. A fixed WhatsApp button stays on screen, and the customer books in one tap.",
-        "It started as the portfolio of a nail designer and grew to represent the whole studio.",
+        "Behind the site, each professional has her own area: the week's schedule with free slots, client records, an editable service catalog (the same one shown on the site) and a return list that builds itself with everyone who has not come back in 14 days, with the WhatsApp message ready. The owner also sees the month dashboard (revenue, services, professionals ranking, staff rent) and the calendar of the salon's bills.",
+        "It started as the portfolio of a nail designer and grew into the system of the whole studio.",
       ],
       highlights: [
         { title: "Booking without a form", body: "The fixed WhatsApp button opens the chat directly, from anywhere on the page." },
         { title: "One page per professional", body: "Each specialist has her own bio, services, prices and gallery." },
-        { title: "Social proof in motion", body: "Reviews and galleries scroll by themselves and pause when the visitor hovers." },
+        { title: "Automatic client return list", body: "The list of who stopped coming is built from the schedule, with the WhatsApp message ready to send." },
+        { title: "Revenue without spreadsheets", body: "The month dashboard adds up the professionals' appointments and the staff rent on its own." },
       ],
       facts: [
         { label: "Role", value: "Design, content and implementation" },
-        { label: "Context", value: "Client site, local business" },
-        { label: "Stack", value: "React · TypeScript · Vite · CSS" },
+        { label: "Context", value: "Client website and system, local business" },
+        { label: "Stack", value: "React · TypeScript · Vite · Supabase" },
         { label: "Status", value: "Live" },
       ],
       cover: { alt: "Lummier Studio home with the results highlight and the booking button" },

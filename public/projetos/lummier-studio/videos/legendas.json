@@ -1,18 +1,42 @@
 {
  "01-inicio": {
-  "pt": "Início do estúdio",
+  "pt": "Início do studio",
   "en": "Studio home"
  },
- "03-flavia": {
+ "02-flavia": {
   "pt": "Página da profissional (Flávia)",
   "en": "Professional page (Flávia)"
  },
- "04-jheny": {
-  "pt": "Página da profissional (Jheny)",
-  "en": "Professional page (Jheny)"
- },
- "05-vitoria": {
+ "03-vitoria": {
   "pt": "Página da profissional (Vitória)",
   "en": "Professional page (Vitória)"
+ },
+ "04-mayte": {
+  "pt": "Página da profissional (Mayte)",
+  "en": "Professional page (Mayte)"
+ },
+ "05-login-e-agenda": {
+  "pt": "Área da colaboradora: login e agendamento",
+  "en": "Staff area: login and booking"
+ },
+ "06-servicos": {
+  "pt": "Catálogo de serviços editável",
+  "en": "Editable service catalog"
+ },
+ "07-retorno": {
+  "pt": "Retorno de clientes",
+  "en": "Client return list"
+ },
+ "08-clientes": {
+  "pt": "Registro de clientes",
+  "en": "Client records"
+ },
+ "09-contas": {
+  "pt": "Contas do salão: faturamento e aluguel",
+  "en": "Salon dashboard: revenue and rent"
+ },
+ "10-calendario": {
+  "pt": "Calendário de contas",
+  "en": "Bills calendar"
  }
 }

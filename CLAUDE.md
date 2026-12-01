@@ -616,7 +616,11 @@ Onde está cada coisa:
   - Nexus Print: 6 (início, catálogo e produto, adesivo, Funko 3D, etiquetas, caixas e topo).
   - Copos Laser: 3 (tour, os dois modelos em 360°, estúdio). Latinha 3D: 2 (temas e giro, estúdio).
   - HortiFácil: 3 (início, filtros, login). Achei Montador: 2 (clientes, lojas). Campro A3 Pro: 1 (portal).
-  - Lummier/Studio Flávia: 4 (início, Flávia, Jheny, Vitória).
+  - Lummier/Studio Flávia: **refeito em 01/12/2026, 10 vídeos** (início; Flávia, Vitória e Mayte; e a área da colaboradora:
+    login e agenda, serviços, retorno, clientes, contas do salão, calendário de contas). Os antigos gravavam o GitHub
+    Pages abandonado (site velho, sem fotos, com a Jheny, que saiu). Agora: site da Vercel e área interna com Supabase
+    falso e números fictícios (`telas/lummier.js` + `telas/lummier-dados.cjs`). A ficha do projeto ganhou a área interna
+    no texto e o link `lummier-studio.vercel.app`.
 - **Ficaram de fora de propósito:** HortiFácil produto (a ficha do morango não abre a tempo na gravação; refazer se ele
   pedir), Lummier Cursos (a página está vazia no site), Campro "portal" `#/1981` (igual ao início).
 - **Copos e Latinha: só temas sem personagem.** O tema padrão dos dois sites é personagem (Mulher-Maravilha; Silk & Thorn):

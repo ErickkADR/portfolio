@@ -1570,13 +1570,13 @@ export const projects: Project[] = [
     slug: "lummier-studio",
     index: "16",
     title: "Lummier Studio",
-    category: "Site para studio de beleza",
+    category: "Site e sistema para studio de beleza",
     year: "2026",
     description:
-      "Site de um studio de beleza com página própria para cada profissional, resultados em destaque e agendamento direto pelo WhatsApp.",
-    href: "https://erickkadr.github.io/flavia-longnails/",
+      "Site de um studio de beleza com página própria para cada profissional e uma área interna onde a equipe agenda clientes, chama de volta quem sumiu e acompanha o faturamento.",
+    href: "https://lummier-studio.vercel.app",
     repo: "https://github.com/ErickkADR/flavia-longnails",
-    tags: ["React", "TypeScript", "Landing page"],
+    tags: ["React", "TypeScript", "Supabase"],
     tint: "#d98aa7",
     cover: {
       src: "/projetos/lummier-studio/cover.webp",
@@ -1585,17 +1585,19 @@ export const projects: Project[] = [
     overview: [
       "Para um negócio local de beleza, o site precisa vender o serviço pela imagem e tirar o atrito do agendamento. Formulário longo faz o cliente desistir.",
       "O site mostra os resultados do studio, a equipe com uma página para cada profissional (bio, serviços e preços), avaliações em esteira e o ranking dos serviços mais contratados. O botão de WhatsApp fica fixo na tela, e o cliente marca o horário em um toque.",
-      "Nasceu como portfólio de uma nail designer e evoluiu para representar o studio inteiro.",
+      "Por trás do site, cada profissional entra na sua área: agenda da semana com os horários livres, cadastro de clientes, catálogo de serviços editável (é o mesmo que aparece no site) e uma lista de retorno que se monta sozinha com quem não volta há 14 dias, com a mensagem de WhatsApp pronta. A dona do studio vê ainda o painel do mês (faturamento, serviços, ranking das profissionais, aluguel das colaboradoras) e o calendário das contas do salão.",
+      "Nasceu como portfólio de uma nail designer e evoluiu para o sistema do studio inteiro.",
     ],
     highlights: [
       { title: "Agendamento sem formulário", body: "O botão fixo de WhatsApp leva direto à conversa, de qualquer ponto da página." },
       { title: "Uma página por profissional", body: "Cada especialista tem bio, serviços, preços e galeria próprios." },
-      { title: "Prova social em movimento", body: "Avaliações e galerias rolam sozinhas, com pausa quando o visitante passa o mouse." },
+      { title: "Retorno de clientes automático", body: "A lista de quem sumiu se monta a partir da agenda, com a mensagem de WhatsApp pronta para enviar." },
+      { title: "Faturamento sem planilha", body: "O painel do mês soma sozinho os atendimentos das profissionais e o aluguel das colaboradoras." },
     ],
     facts: [
       { label: "Papel", value: "Design, conteúdo e implementação" },
-      { label: "Contexto", value: "Site para cliente, negócio local" },
-      { label: "Stack", value: "React · TypeScript · Vite · CSS" },
+      { label: "Contexto", value: "Site e sistema para cliente, negócio local" },
+      { label: "Stack", value: "React · TypeScript · Vite · Supabase" },
       { label: "Estado", value: "No ar" },
     ],
     gallery: [
