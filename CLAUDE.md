@@ -678,7 +678,8 @@ Pedido do Erick: os 18 projetos do portfólio com repositório **privado** no Gi
 (atomai-saas, hortifacil, achei-montador, copos-laser, latinhas-3d, campro-a3-pro, flavia-longnails, apenas-um-escritor,
 mugiwaras-project) foram fechados. Consequências já tratadas:
 - **Nenhum projeto tem mais o campo `repo`** (sem botão "Ver o código"). Não recolocar link de repositório privado.
-- O GitHub Pages não serve repositório privado no plano gratuito: Achei Montador, Campro A3 Pro, Apenas Um Escritor e
-  Mugiwaras foram para a Vercel pessoal (`<nome>.vercel.app`, deploy por `npx vercel --prod` na pasta). O Achei Montador
-  ficou com `NEXT_PUBLIC_BASE_PATH` vazio no `.env.production` (servido na raiz).
+- O GitHub Pages não serve repositório privado no plano gratuito, e o Erick **não quer esses sites na Vercel**
+  (02/12/2026): Achei Montador, Apenas Um Escritor e Mugiwaras ficaram **sem "Ver ao vivo"** (sem `href`); o Campro A3 Pro
+  aponta para a página da Bannerjet, https://bannerjet.com.br/produtos/a3-pro-hibrida/1981.html. Não recriar projeto na
+  Vercel para eles.
 - O próprio repositório `portfolio` continua **público** (o site é servido pelo GitHub Pages; fechar derruba o portfólio).

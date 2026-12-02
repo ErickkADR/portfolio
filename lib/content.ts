@@ -1359,7 +1359,6 @@ export const projects: Project[] = [
     year: "2026",
     description:
       "Site institucional de uma rede de montadores com duas páginas, uma para quem comprou o móvel e outra para lojas, as duas convertendo no WhatsApp.",
-    href: "https://achei-montador.vercel.app/",
     tags: ["Next.js", "Tailwind", "Motion"],
     tint: "#f59e0b",
     cover: {
@@ -1473,7 +1472,7 @@ export const projects: Project[] = [
     year: "2026",
     description:
       "Cada equipamento vendido ganha um link permanente pela sua licença, com instalador, manuais e vídeo. Substituiu o envio manual de arquivos a cada venda.",
-    href: "https://campro-a3-pro.vercel.app/",
+    href: "https://bannerjet.com.br/produtos/a3-pro-hibrida/1981.html",
     tags: ["React 18", "TypeScript", "Roteamento por licença"],
     tint: "#8b5cf6",
     cover: {
@@ -1608,7 +1607,6 @@ export const projects: Project[] = [
     year: "2025",
     description:
       "Estudo do efeito parallax e da ilusão de ótica que ele cria. Foi o projeto onde a vontade de trabalhar com movimento começou.",
-    href: "https://apenas-um-escritor.vercel.app/",
     tags: ["Parallax", "HTML", "CSS"],
     tint: "#7c3aed",
     cover: {
@@ -1667,7 +1665,6 @@ export const projects: Project[] = [
     year: "2026",
     description:
       "Landing page de One Piece com os 10 integrantes do Bando do Chapéu de Palha, biografia e barras de atributos, feita só com HTML e CSS.",
-    href: "https://mugiwaras-project.vercel.app/home.html",
     tags: ["HTML", "CSS", "Sem JavaScript"],
     tint: "#c026d3",
     cover: {
