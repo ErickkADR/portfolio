@@ -1,0 +1,22 @@
+{
+ "01-login-e-dashboard": {
+  "pt": "Admin: login por função e dashboard",
+  "en": "Admin: role-based login and dashboard"
+ },
+ "02-agentes": {
+  "pt": "Admin: agentes de IA e detalhe do agente",
+  "en": "Admin: aI agents and agent detail"
+ },
+ "03-tickets": {
+  "pt": "Admin: tickets e configurações",
+  "en": "Admin: tickets and settings"
+ },
+ "04-pergunta-ao-chat": {
+  "pt": "Usuário: pergunta ao chat de IA",
+  "en": "User: asking the AI chat"
+ },
+ "05-categorias": {
+  "pt": "Usuário: escolha da categoria",
+  "en": "User: picking a category"
+ }
+}
