@@ -603,7 +603,7 @@ Pedido do Erick:
 - vídeos de gravação de tela **sem a janela do iMac**, em tela cheia, 1920x1080 a **60 fps**;
 - regravar **todos** os vídeos do portfólio;
 - gravar **vários vídeos por projeto**, um por tela principal dos 18;
-- ao terminar, subir no portfólio e **apagar do PC os vídeos antigos**.
+- ao terminar, subir no portfólio. **Não apagar vídeo antigo do PC sem ele pedir na conversa** (mudou em 01/12/2026).
 
 Onde está cada coisa:
 - Padrão e comandos: skill `video-demo-plataforma`, seção "PADRÃO NOVO".
@@ -667,7 +667,8 @@ erp-assistencia-tecnica, erp-conferencia, erp-jet-ia-resultados, erp-supervisao-
   a galeria (2 colunas, 1 no celular). Sem a pasta, vale o `video` antigo do conteúdo. Copos e Latinha perderam o `demo.mp4`.
 - Os Feitos trocam o `.mp4` da pasta, mantendo o nome.
 - Recomprimir antes de publicar (crf 25, faststart, ~3 a 6 MB cada): o `.git` já tem 118 MB.
-- Só apagar um vídeo antigo do PC depois que o substituto estiver no ar. Os antigos ficam em:
+- 02/12/2026: Feito `tutoriais-narrados-ia` refeito (texto digitado igual à fala, 1080p60). Faltam 18 composições.
+- Vídeo antigo só sai do PC se o Erick pedir na conversa. Os antigos ficam em:
   - `~/Desktop/Feitos Bannerjet/`
   - `~/Desktop/Projetos Pessoais/`
   - `out/v2/` e `public/grav/` do projeto de vídeos
@@ -683,3 +684,5 @@ mugiwaras-project) foram fechados. Consequências já tratadas:
   aponta para a página da Bannerjet, https://bannerjet.com.br/produtos/a3-pro-hibrida/1981.html. Não recriar projeto na
   Vercel para eles.
 - O próprio repositório `portfolio` continua **público** (o site é servido pelo GitHub Pages; fechar derruba o portfólio).
+- **Os posts do LinkedIn (Arise, `/linkedin`) tocam os vídeos daqui** (`projetos/<slug>/videos/` e `feitos/<slug>/`): mudar o nome de
+  um `.mp4` quebra o post. Mudou? Atualizar `arise/scripts/linkedin-posts.py`.
