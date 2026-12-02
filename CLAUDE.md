@@ -671,3 +671,14 @@ erp-assistencia-tecnica, erp-conferencia, erp-jet-ia-resultados, erp-supervisao-
   - `~/Desktop/Feitos Bannerjet/`
   - `~/Desktop/Projetos Pessoais/`
   - `out/v2/` e `public/grav/` do projeto de vídeos
+
+## Repositórios dos projetos privados (02/12/2026)
+
+Pedido do Erick: os 18 projetos do portfólio com repositório **privado** no GitHub. Os 9 que ainda eram públicos
+(atomai-saas, hortifacil, achei-montador, copos-laser, latinhas-3d, campro-a3-pro, flavia-longnails, apenas-um-escritor,
+mugiwaras-project) foram fechados. Consequências já tratadas:
+- **Nenhum projeto tem mais o campo `repo`** (sem botão "Ver o código"). Não recolocar link de repositório privado.
+- O GitHub Pages não serve repositório privado no plano gratuito: Achei Montador, Campro A3 Pro, Apenas Um Escritor e
+  Mugiwaras foram para a Vercel pessoal (`<nome>.vercel.app`, deploy por `npx vercel --prod` na pasta). O Achei Montador
+  ficou com `NEXT_PUBLIC_BASE_PATH` vazio no `.env.production` (servido na raiz).
+- O próprio repositório `portfolio` continua **público** (o site é servido pelo GitHub Pages; fechar derruba o portfólio).
