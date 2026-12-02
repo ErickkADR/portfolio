@@ -1263,7 +1263,6 @@ export const projects: Project[] = [
     description:
       "Plataforma SaaS de chatbots com IA especializada: integração com a Gemini API, painel administrativo e uma interface dark pensada para uso prolongado.",
     href: "https://atomai-saas.vercel.app/",
-    repo: "https://github.com/ErickkADR/Atomai-Saas",
     tags: ["Gemini API", "SaaS", "Painel admin"],
     tint: "#6d5cff",
     cover: {
@@ -1323,7 +1322,6 @@ export const projects: Project[] = [
     description:
       "Loja de hortifruti com catálogo animado em parallax, carrinho, pedidos e um painel de administração para cadastrar e editar produtos.",
     href: "https://hortifacil.vercel.app",
-    repo: "https://github.com/ErickkADR/hortifacil",
     tags: ["Next.js", "Supabase", "GSAP"],
     tint: "#4d9a4a",
     cover: {
@@ -1361,8 +1359,7 @@ export const projects: Project[] = [
     year: "2026",
     description:
       "Site institucional de uma rede de montadores com duas páginas, uma para quem comprou o móvel e outra para lojas, as duas convertendo no WhatsApp.",
-    href: "https://erickkadr.github.io/achei-montador/",
-    repo: "https://github.com/ErickkADR/achei-montador",
+    href: "https://achei-montador.vercel.app/",
     tags: ["Next.js", "Tailwind", "Motion"],
     tint: "#f59e0b",
     cover: {
@@ -1401,7 +1398,6 @@ export const projects: Project[] = [
     description:
       "Copo térmico em 3D com a gravação a fibra laser simulada no navegador: a arte vira máscara de inox escovado sobre pintura fosca, dá a volta de 360° e sai como PNG pronto para o laser.",
     href: "https://copos-laser.vercel.app",
-    repo: "https://github.com/ErickkADR/copos-laser",
     tags: ["Three.js", "model-viewer", "Fibra laser"],
     tint: "#9ca3af",
     cover: {
@@ -1440,7 +1436,6 @@ export const projects: Project[] = [
     description:
       "Lata de alumínio em 3D com rótulos panorâmicos que dão a volta inteira, gotas de condensação e um estúdio para aplicar o próprio rótulo e baixar o arquivo de impressão.",
     href: "https://latinhas-3d.vercel.app",
-    repo: "https://github.com/ErickkADR/latinhas-3d",
     tags: ["Three.js", "Canvas", "Rótulos"],
     tint: "#f97316",
     cover: {
@@ -1478,8 +1473,7 @@ export const projects: Project[] = [
     year: "2026",
     description:
       "Cada equipamento vendido ganha um link permanente pela sua licença, com instalador, manuais e vídeo. Substituiu o envio manual de arquivos a cada venda.",
-    href: "https://erickkadr.github.io/campro-a3-pro/",
-    repo: "https://github.com/ErickkADR/campro-a3-pro",
+    href: "https://campro-a3-pro.vercel.app/",
     tags: ["React 18", "TypeScript", "Roteamento por licença"],
     tint: "#8b5cf6",
     cover: {
@@ -1575,7 +1569,6 @@ export const projects: Project[] = [
     description:
       "Site de um studio de beleza com página própria para cada profissional e uma área interna onde a equipe agenda clientes, chama de volta quem sumiu e acompanha o faturamento.",
     href: "https://lummier-studio.vercel.app",
-    repo: "https://github.com/ErickkADR/flavia-longnails",
     tags: ["React", "TypeScript", "Supabase"],
     tint: "#d98aa7",
     cover: {
@@ -1615,8 +1608,7 @@ export const projects: Project[] = [
     year: "2025",
     description:
       "Estudo do efeito parallax e da ilusão de ótica que ele cria. Foi o projeto onde a vontade de trabalhar com movimento começou.",
-    href: "https://erickkadr.github.io/apenas-um-escritor/",
-    repo: "https://github.com/ErickkADR/Apenas-Um-Escritor",
+    href: "https://apenas-um-escritor.vercel.app/",
     tags: ["Parallax", "HTML", "CSS"],
     tint: "#7c3aed",
     cover: {
@@ -1675,8 +1667,7 @@ export const projects: Project[] = [
     year: "2026",
     description:
       "Landing page de One Piece com os 10 integrantes do Bando do Chapéu de Palha, biografia e barras de atributos, feita só com HTML e CSS.",
-    href: "https://erickkadr.github.io/mugiwaras-project/home.html",
-    repo: "https://github.com/ErickkADR/Mugiwaras-Project",
+    href: "https://mugiwaras-project.vercel.app/home.html",
     tags: ["HTML", "CSS", "Sem JavaScript"],
     tint: "#c026d3",
     cover: {
