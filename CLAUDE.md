@@ -236,6 +236,17 @@ nunca aplicam e o componente sai claro.
   copos-laser). Uma página A4, preto e branco, só em português. Mudou cargo, número ou formação: editar o HTML e gerar
   de novo.
 
+## Resultados refeitos (08/12/2026)
+
+Pedido do Erick: melhorar a seção com os 7 portfólios de referência da nota "Ideias: Portfólio" do Arise (6g-studio,
+justinesoulie, rahul.design, guillaumezhu, huyml, toddham, viki-studio). O que foi aproveitado e de onde:
+- **Destaque (574) gigante e em retícula** (número de borda a borda do huyml + halftone da viki), entrando do borrado
+  para o nítido (rahul). No hover fica sólido. Retícula = `.metrica-reticula` no `globals.css` (pontos em px fixos).
+- **Os outros 12 viraram índice editorial** (lista de prêmios do huyml): linha com filete, índice `02..13`, rótulo,
+  resultado. No desktop um número grande fica preso na coluna esquerda e conta do valor anterior para o novo quando a
+  linha ativa muda (ScrollTrigger no meio da tela, ou mouse); as outras linhas ficam a 30%. No celular cada linha mostra
+  o próprio número. A grade de 13 cartões saiu. O conteúdo (`metricas` no content.ts/en) não mudou.
+
 ## Deploy — o que derruba o site
 
 > **Produção é a Vercel** (push no `main` publica). O que segue vale para o espelho antigo do

@@ -461,3 +461,34 @@ html.lenis body {
   outline-offset: 4px;
   border-radius: 2px;
 }
+
+/* ---------- Resultados: número em retícula (08/12/2026) ----------
+   Referência: viki-studio.com. O número do destaque é pintado por uma
+   grade de pontos recortada no formato do texto; no hover da área ele
+   fica sólido. Pontos em px fixos (e não em em) para a retícula ter o
+   mesmo grão em qualquer tamanho de tela. */
+.metrica-reticula {
+  color: transparent;
+  background-image: radial-gradient(
+    circle at center,
+    var(--color-bone) 2.4px,
+    transparent 2.8px
+  );
+  background-size: 7px 7px;
+  -webkit-background-clip: text;
+  background-clip: text;
+  transition: color 0.6s ease;
+}
+.group:hover .metrica-reticula {
+  color: var(--color-bone);
+}
+@media (max-width: 640px) {
+  .metrica-reticula {
+    background-image: radial-gradient(
+      circle at center,
+      var(--color-bone) 1.7px,
+      transparent 2px
+    );
+    background-size: 5px 5px;
+  }
+}
