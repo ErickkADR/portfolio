@@ -149,8 +149,7 @@ export default function Contact() {
 
       <div className="shell relative">
         {/* ---------- DUAS COLUNAS (26/11/2026) ----------
-            À esquerda, o convite: título que fala do valor, o status de
-            disponibilidade, o texto e o e-mail com as duas ações. À
+            À esquerda, o convite: título que fala do valor, o texto e o e-mail com as duas ações. À
             direita, os canais, um por linha, grandes, com o @ visível.
             A versão anterior era tudo centralizado numa coluna só, com
             uma citação no fim: bonito, mas lia como rodapé, não como o
@@ -174,14 +173,6 @@ export default function Contact() {
                 </span>
               </span>
             </h2>
-
-            <p className="contact-fade mt-8 inline-flex items-center gap-3 rounded-full border border-emerald-400/30 bg-emerald-400/5 px-4 py-2 text-sm text-emerald-200">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
-              </span>
-              {contact.status}
-            </p>
 
             <p className="contact-fade mt-8 max-w-xl text-[clamp(1rem,1.4vw,1.15rem)] leading-relaxed text-bone-dim">
               {contact.body}

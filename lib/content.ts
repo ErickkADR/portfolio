@@ -2309,15 +2309,13 @@ export const contact = {
   label: "Contato",
   /* REFEITO EM 26/11/2026: o "Vamos construir juntos" + a citação do
      Claude Code saíram. O título agora fala do valor (processo que dá
-     trabalho demais → automação), o status diz se ele está disponível e
-     os canais viraram uma lista grande, um por linha. */
+     trabalho demais → automação) e os canais viraram uma lista grande, um por linha. */
   titleLines: ["Tem um processo", "que pode ser"],
   titleAccent: "automatizado?",
   body:
     "Estou aberto a vagas de desenvolvimento, IA e automação, presenciais em São " +
     "Paulo, remotas ou fora do Brasil, e a projetos em que IA, automação e produto " +
     "precisam sair do papel e entrar em produção.",
-  status: "Disponível para novas oportunidades",
   emailHint: "Me escreve",
   availability: [
     { label: "Onde", value: "São Paulo, Brasil" },

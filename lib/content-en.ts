@@ -90,7 +90,6 @@ export const conteudoEn: Profundo<Conteudo> = {
       "I am open to development, AI and automation roles, on site in São Paulo, " +
       "remote or abroad, and to projects where AI, automation and product need to " +
       "leave the slide deck and go into production.",
-    status: "Open to new opportunities",
     emailHint: "Write to me",
     availability: [
       { label: "Where", value: "São Paulo, Brazil" },

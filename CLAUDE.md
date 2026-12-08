@@ -45,8 +45,7 @@ enquanto, sem ser preto e roxo"). Pretos neutros (`ink` #0a0a0a), texto `bone` #
 projeto também deixou de usar o `tint` de cada projeto. Antes era preto arroxeado com acento
 #a855f7, e antes disso laranja (o token se chamava `magma`; ele abandonou o laranja em 04/08/2026).
 **Tema "pré-impressão" (CMYK, marcas de corte, linha de plotter) foi testado na branch
-`tema-pre-impressao` e REPROVADO por ele ("ficou um lixo"): não reaproveitar.** O verde do
-"Disponível" no Contato ficou: é status, não decoração. Fontes (desde 26/11/2026, eram Bricolage + Archivo): **Space Grotesk** (display),
+`tema-pre-impressao` e REPROVADO por ele ("ficou um lixo"): não reaproveitar.** Fontes (desde 26/11/2026, eram Bricolage + Archivo): **Space Grotesk** (display),
 **Geist** (texto), **Geist Mono** (`mono-label`), Instrument Serif (itálico de acento). O
 `line-height` do `.display` subiu para 0.96 porque a Space Grotesk cortava no `.line-mask`.
 
@@ -181,7 +180,7 @@ nunca aplicam e o componente sai claro.
   Galeria vazia não renderiza a seção "Telas".
 - **Meta profissional (globo) removida** da página e do nav. `Metas.tsx` e o `globe` do conteúdo
   continuam no repo sem uso.
-- **Contato refeito**: duas colunas (convite + status "Disponível" + e-mail | canais grandes, um
+- **Contato refeito**: duas colunas (convite + e-mail | canais grandes, um
   por linha, LinkedIn primeiro) e o nome em contorno como assinatura. A citação do Claude Code
   saiu. O `.display-accent` tem `text-shadow`, que é cortado num retângulo dentro de `.line-mask`:
   ali usa `[text-shadow:none]`.
@@ -235,6 +234,8 @@ nunca aplicam e o componente sai claro.
   `scripts/curriculo/curriculo.html` por `node scripts/curriculo/gera-pdf.mjs` (Chrome instalado + o Playwright do
   copos-laser). Uma página A4, preto e branco, só em português. Mudou cargo, número ou formação: editar o HTML e gerar
   de novo.
+
+**Selo "Disponível para novas oportunidades" do Contato removido em 08/12/2026, a pedido dele: não recolocar.**
 
 ## Resultados refeitos (08/12/2026)
 
