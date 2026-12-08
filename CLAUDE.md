@@ -583,6 +583,10 @@ cabe numa tela de 390px sem o cartão nascer cortado.
   seção zera o número. Não foi caçado ainda.
 - **`erick-ia.webp` só existe para a revelação do hero.** Se o efeito da onda sair, o arquivo
   fica órfão.
+- **Robô do hero trocado em 08/12/2026** (metálico, olhos vermelhos, camiseta azul-escura; original 1344x752). Para casar
+  com `erick.webp` dentro da onda, foi ampliado para 2048x1152 (cover) e deslocado **100px para a esquerda e 64px para baixo**,
+  alinhando os olhos do robô aos do Erick; a borda que sobrou foi preenchida copiando a borda (`extendWith: "copy"`), porque
+  uma cor chapada aparecia como faixa. Robô novo: refazer a sobreposição (canal vermelho = foto, verde/azul = robô) antes de publicar.
 - **`public/video/hero.mp4` (7,7 MB) está órfão hoje** — ver a decisão 3.
 - ~~O crachá do Sobre não foi visto renderizado~~ **resolvido**: o WebGL saiu e entrou o
   `Cracha.tsx`, que renderiza em qualquer máquina.
