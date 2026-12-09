@@ -493,284 +493,46 @@ export const conteudoEn: Profundo<Conteudo> = {
      por print, e não couberam nesta rodada. */
   projects: [
     {
-      category: "Technical training platform",
+      category: "Gamified task board for kids",
       description:
-        "Technical hub gathering an equipment catalogue, manuals, parts, firmware " +
-        "and courses with module progression, plus an AI chatbot that answers " +
-        "technical questions right on the site.",
+        "A mission board for kids with Floco, a polar bear cub that reacts to everything: it covers its eyes at the password, celebrates every finished mission and changes the colour of the whole app.",
+      cover: { alt: "Login screen with Floco peeking between its paws while the password is shown" },
       overview: [
-        "Central Técnica started from simple arithmetic: the time the support team spent looking for an old manual, a cutting parameter or the right firmware version was longer than solving the problem itself. The material existed, scattered across folders, e-mails and WhatsApp threads.",
-        "The portal brings it all into one place: an equipment catalogue with its own page per machine, manuals, parts, firmware, colour profiles and parameters. Every machine has its own record, and what used to be \"go ask so-and-so\" became a link.",
-        "On top of it runs an AI chatbot that answers technical questions from the same knowledge base as the portal. Whoever does not know where to look asks in plain language and gets the answer with its source.",
+        "Go Yeti started as a micro-interaction study: a login where the mascot follows what you do. Floco tracks the mouse with its eyes, moves its gaze along with the name being typed, covers its eyes when the password goes in and peeks between its paws if you show it.",
+        "After login, chores become missions on a three-column board. Each finished mission is worth stars, throws confetti and raises the level, and Floco earns a scarf, a hat and a crown as the child moves forward.",
+        "Clicking Floco opens the child's own profile: name, age, a guardian's phone and the background colour, which changes the theme of the whole app. Everything stays in the browser, with no account and no server.",
       ],
       highlights: [
-        {
-          title: "One page per machine",
-          body: "Plotters, laminators, UV printers, lasers and guillotines: each machine has its record, its parameters and the files that belong to it.",
-        },
-        {
-          title: "Chatbot on the portal's own base",
-          body: "The answers come from the same material published on the site, so documentation and chatbot never drift apart.",
-        },
-        {
-          title: "Restricted area",
-          body: "The content is internal to Bannerjet: access goes through login, and the public portal only shows the entry screen.",
-        },
+        { title: "A mascot that reacts", body: "Ten expressions tied to what the child does: looking, covering its eyes, peeking, smiling, celebrating, getting sad and even falling asleep." },
+        { title: "Chores become a game", body: "Stars, levels, day streaks and eight achievements turn the routine into visible progress." },
+        { title: "Made for kids and parents", body: "Big buttons, icons instead of text and a colour theme picked by the child." },
       ],
       facts: [
-        { label: "Role", value: "Design, content and implementation" },
-        { label: "Context", value: "Internal tool, in daily use" },
-        { label: "Stack", value: "HTML · CSS · JavaScript" },
-        { label: "Status", value: "Live, evolving" },
-      ],
-    },
-    {
-      category: "RAG technical support chatbot",
-      description:
-        "Bannerjet's technical assistant on WhatsApp: it answers from the company's own knowledge base, sends the right manual or video, books the technician and calls support when a person is needed.",
-      overview: [
-        "Bannerjet's technical support answered the same questions all day: how to align the camera, which parameter to use, where the manual is. Every answer depended on a free technician.",
-        "Jet IA answers on WhatsApp from the company's own knowledge base: more than 2,000 passages from manuals, reports and videos in Supabase. It only answers with what the search found, sends the right material and, when the case needs a technician, books the slot on its own.",
-        "Behind it, an n8n flow decides the path of every message and a supervisor AI watches the queue: customers left without an answer, a technician who never joined the call, lunch hours. More than 5,000 questions answered for over 1,200 people so far.",
-      ],
-      highlights: [
-        { title: "Answers with a source", body: "The question becomes a vector and is compared with the company's base; what is not there, the AI does not make up." },
-        { title: "Books on its own", body: "842 remote support sessions were booked by the AI itself, with the right technician and the call link." },
-        { title: "Queue supervision", body: "A second AI watches the conversations and calls support with priority when a customer is left waiting." },
-      ],
-      facts: [
-        { label: "Role", value: "Design, flows, knowledge base and prompts" },
-        { label: "Context", value: "In production, serving customers" },
-        { label: "Stack", value: "n8n · Supabase · OpenAI · Callbell" },
-        { label: "Status", value: "Live, evolving every week" },
-      ],
-    },
-    {
-      category: "Technical department management system",
-      description:
-        "The technical team's day-to-day system, built with Victor Rocha: remote support scheduling, repair service, parts inventory, import inspection and service supervision.",
-      overview: [
-        "The ERP Technical Module was created by Victor Rocha, and I built a large part of the modules the technical team uses every day. The idea is one: take the technician's work out of spreadsheets, paper and loose conversations.",
-        "The remote support scheduler organises each technician's week, repair service follows the service order step by step, inventory shows the part before promising a date, and inspection records every machine arriving from import with photos.",
-        "On top of that, Jet IA lives inside the system and management follows supervision, SLA and AI results without asking for a report. More than 20,000 visits by 36 people in six weeks.",
-      ],
-      highlights: [
-        { title: "Support scheduler", body: "2,639 remote sessions organised, with technician, customer, machine and call link." },
-        { title: "Repair and lab", body: "The service order has a timeline, and the lab syncs with Notion on its own." },
-        { title: "Supervision", body: "An attention ranking per team member, with waiting time and SLA, to act before the complaint." },
-      ],
-      facts: [
-        { label: "Role", value: "Modules, database and integrations (with Victor Rocha)" },
-        { label: "Context", value: "Bannerjet internal system" },
-        { label: "Stack", value: "HTML · CSS · JavaScript · Supabase" },
-        { label: "Status", value: "In daily use" },
-      ],
-    },
-    {
-      category: "Custom products store with creation tools",
-      description:
-        "A store for stickers, Funko Pops, cake toppers and boxes where the customer creates the product in the browser: upload the image, build the sheet, design the box or the figure and close the order on WhatsApp.",
-      overview: [
-        "Nexus Print sells custom products: stickers, Funko Pops, busts and 3D products, cake toppers, gift boxes and school labels. In this market the customer can rarely describe what they want, and every order turned into a long exchange of messages until the artwork was right.",
-        "So the store is not just a catalogue: each product line got a tool where the customer builds the item and sees the result instantly. The sticker comes out with an outline from any image, the A4 sheet arranges itself, the box appears flat with its measurements and the Funko is assembled piece by piece.",
-        "At the end, the tool works out the quantity and the price from the catalogue table and sends the order ready to WhatsApp. The conversation starts with the artwork already solved.",
-      ],
-      highlights: [
-        { title: "The customer creates, the store produces", body: "Six browser tools turn the order into finished artwork before any message." },
-        { title: "Prices from the catalogue", body: "Sheets, kits and Funkos use the store's own price table, no made-up numbers on screen." },
-        { title: "Checkout on WhatsApp", body: "The order summary is ready for the chat, which is how this customer already buys." },
-      ],
-      facts: [
-        { label: "Role", value: "Product, front-end and tools" },
-        { label: "Catalogue", value: "Stickers, 3D, Funko, toppers and boxes" },
-        { label: "Stack", value: "React · TypeScript · Vite · Canvas" },
-        { label: "Status", value: "Live" },
-      ],
-      features: [
-        { title: "Sticker generator", body: "The customer uploads any image and the sticker comes out instantly with an outline and border, removing a white background if needed. Shape, size and border colour are picked on the same screen.", image: "/projetos/nexus-print/f-adesivos.webp" },
-        { title: "Sheet builder", body: "Stickers arrange themselves on an A4 sheet, with rotate, mirror, duplicate and lock. The number of sheets sets the price from the store table.", image: "/projetos/nexus-print/f-cartelas.webp" },
-        { title: "School labels", body: "Type the child's name, pick a theme and see the full label kit for lunchbox, notebook and pencils. Waterproof vinyl, ordered on WhatsApp.", image: "/projetos/nexus-print/f-etiquetas.webp" },
-        { title: "Box creator", body: "Pick the model (classic, drawer, briefcase and more), enter the product measurements and the box appears flat, with every flap measured.", image: "/projetos/nexus-print/f-caixinhas.webp" },
-        { title: "Cake toppers", body: "A showcase of cut and printed toppers by party theme, with name and age, and custom orders straight from the chat.", image: "/projetos/nexus-print/f-topo-de-bolo.webp" },
-        { title: "Funko builder", body: "The figure is built in 3D step by step: body, hair, glasses, beard, clothes and accessory, with a spinning preview and a fixed price at the end.", image: "/projetos/nexus-print/f-funko.webp" },
-      ],
-    },
-    {
-      category: "Personal productivity system",
-      description:
-        "The system that runs my whole life in one place: tasks, Notion-style notes, finances, workouts with levels and XP, home stock, studies, games and hardware.",
-      overview: [
-        "I used six different apps for tasks, notes, spending, workouts and studies, and none of them talked to each other. Arise brings everything into one system, built around my own routine.",
-        "Each area is a module: tasks by category, a block-based notes editor, finances with projections, a gym tracker with levels and XP inspired by Solo Leveling, home stock by barcode, English vocabulary, platinum games and my PC inventory.",
-        "The home screen ties it all into a daily summary. Access is locked to me only, and the database is closed to the public.",
-      ],
-      highlights: [
-        { title: "One panel for the day", body: "Tasks, calendar, finances and workouts show up together on the home screen." },
-        { title: "Workouts as a game", body: "The gym levels up with XP, a weekly schedule and exercise presets." },
-        { title: "Built for real use", body: "I use it every day, and each module came from a need no other app solved." },
-      ],
-      facts: [
-        { label: "Role", value: "Product, design and build" },
-        { label: "Context", value: "Personal project, daily use" },
-        { label: "Stack", value: "Next.js · TypeScript · Supabase" },
-        { label: "Status", value: "In use, restricted access" },
-      ],
-    },
-    {
-      category: "AI pipeline for technical manuals",
-      description:
-        "Takes the manufacturer's manual in Chinese or English and returns Bannerjet's manual as a PDF: translated, organised in the brand standard and ready for the Central and for Jet IA.",
-      overview: [
-        "Manufacturer manuals arrive in Chinese or in hard English, each in its own format. Laying out a Bannerjet manual from that used to take days per machine.",
-        "The agent reads the whole manual, translates it into Portuguese, organises it into the standard sections (specs, safety, installation, operation, maintenance, troubleshooting and warranty) and returns only the content, as JSON. A fixed template turns it into the branded PDF.",
-        "The same text goes to Central Técnica, where the manual opens like a book, and to Jet IA's knowledge base, which starts answering about that machine.",
-      ],
-      highlights: [
-        { title: "Content apart from layout", body: "The agent does not lay out pages: it returns the content, and the template makes every manual come out the same." },
-        { title: "From manufacturer to PDF", body: "Translation, structure and the original manual's images, without building page by page." },
-        { title: "Feeds Jet IA", body: "Every new manual becomes knowledge the AI uses to answer customers." },
-      ],
-      facts: [
-        { label: "Role", value: "Prompts, template and pipeline" },
-        { label: "Context", value: "Bannerjet technical documentation" },
-        { label: "Stack", value: "Claude Code · Python · HTML · CSS" },
-        { label: "Status", value: "In daily use" },
-      ],
-    },
-    {
-      category: "Course platform with exams and certificates",
-      description:
-        "Bannerjet's courses by equipment line: video modules, an exam at the end of each module and a certificate at the end of the course, with the same login as the ERP and the Central.",
-      overview: [
-        "Training for technicians and customers happened by word of mouth, and everyone learned a different way. The Academy turned it into a track: video modules per machine, exams and a certificate.",
-        "The 570 exam questions came from Jet IA's knowledge base and were reviewed before going live. The same knowledge that answers customers on WhatsApp now trains people.",
-        "The platform shares the database and the login with the ERP and Central Técnica, so anyone already working in the systems joins the courses with no new sign-up.",
-      ],
-      highlights: [
-        { title: "An exam per module", body: "570 questions, graded on the server so nobody sees the answers in the browser." },
-        { title: "Certificate at the end", body: "A finished course issues the student's certificate." },
-        { title: "One login for everything", body: "ERP, Central Técnica and Academy share the same database and account." },
-      ],
-      facts: [
-        { label: "Role", value: "Design, content and build" },
-        { label: "Context", value: "Bannerjet training" },
-        { label: "Stack", value: "HTML · CSS · JavaScript · Supabase" },
+        { label: "Role", value: "Design, illustration and implementation" },
+        { label: "Context", value: "Personal project, micro-interaction study" },
+        { label: "Stack", value: "React · Vite · Tailwind" },
         { label: "Status", value: "Live" },
       ],
     },
     {
-      category: "AI agents for short-form video production",
+      category: "Roblox game",
       description:
-        "A team of five Claude Code agents that takes an anime topic to a finished Short: trend, script, review, title and Remotion editing.",
+        "My Roblox game: players build their own toy factory, print, collect and sell figures in the in-game marketplace.",
       overview: [
-        "Running a Shorts channel means the same cycle every week: find the topic, write, review, name and edit. Done by hand, editing becomes the bottleneck.",
-        "The project splits the cycle across five agents. trend-scout finds the trending topic, script-writer writes and script-reviewer reviews, viral-titles produces title, description and tags, and video-editor assembles the video in Remotion. Two commands, /generate-short and /edit-short, tie the steps together.",
-        "The voice remains mine: I record the audio, and the editor handles the rest, with a log of mistakes that must never repeat.",
+        "Print Your Toy is my Roblox game. Easy to explain and fun to play: you start with one printer and an empty plot and build your own toy factory.",
+        "Every printed figure goes into your inventory. You can collect them, set up your own shop and list figures for other players in the game's marketplace.",
+        "The interface, icons and artwork were created with AI and assembled in Roblox Studio.",
       ],
       highlights: [
-        { title: "One agent per step", body: "Research, script, review, title and editing are separate, each with its own rules." },
-        { title: "Editing as code", body: "The video is assembled in Remotion from the recorded audio, with render and checks." },
-        { title: "Memory of what went wrong", body: "Approved recipes and a list of mistakes to never repeat guide every new batch." },
+        { title: "A factory that grows", body: "Printers, land and shop evolve as the player sells." },
+        { title: "Collection and rarity", body: "Figures with rarity, an inventory and their own showcase." },
+        { title: "Player marketplace", body: "Everyone lists and sells the figures they already own." },
       ],
       facts: [
-        { label: "Role", value: "Workflow design, agents and editing" },
-        { label: "Context", value: "Personal project, YouTube channel" },
-        { label: "Stack", value: "Claude Code · Remotion · React · Node" },
-        { label: "Status", value: "In production, evolving" },
-      ],
-      cover: { alt: "Otaku Mind channel with the Shorts produced by the agent team" },
-      gallery: [
-        { alt: "Shorts page of the Otaku Mind channel" },
-        { alt: "Terminal with the generate-short command producing script and title" },
-        { alt: "Remotion studio with a Short being edited" },
-        { alt: "Folder with the five agents and the channel strategy" },
-      ],
-    },
-    {
-      category: "Support SaaS with AI",
-      description:
-        "A SaaS platform of specialised AI chatbots: Gemini API integration, an admin " +
-        "dashboard and a dark interface built for long sessions.",
-      overview: [
-        "AtomAI is a support platform where each bot specialises in a niche, instead of one generic assistant trying to answer everything. Whoever arrives picks the type of problem, be it hardware, software or peripherals, and lands on the agent trained for it.",
-        "Beyond the conversation, the product has the inside: a dashboard with real-time ticket volume, performance per agent, bot team management, plans and checkout. It is the full slice of a SaaS, from login to billing.",
-        "The interface is dark by decision of use: it is a work tool, open all day, and high contrast tires you out over a long shift.",
-      ],
-      highlights: [
-        {
-          title: "Agents by speciality",
-          body: "Each bot covers one domain and has its own status. Triage happens before the conversation, not in the middle of it.",
-        },
-        {
-          title: "Dashboard with the support numbers",
-          body: "Total tickets, active agents, average response time and resolved today, with the curve for the last seven days.",
-        },
-        {
-          title: "Gemini API behind it",
-          body: "The answers come from Gemini, with the specialisation defined per agent.",
-        },
-      ],
-      facts: [
-        { label: "Role", value: "Product, interface and integration" },
-        { label: "Context", value: "Final degree project" },
-        { label: "Stack", value: "HTML · CSS · JavaScript · Gemini API" },
+        { label: "Role", value: "Game design, art and code" },
+        { label: "Context", value: "Personal project" },
+        { label: "Stack", value: "Roblox Studio · Luau" },
         { label: "Status", value: "In development" },
-      ],
-    },
-    {
-      category: "Greengrocer e-commerce",
-      description:
-        "Greengrocer shop with a parallax catalogue, cart, orders and an admin panel to create and edit products.",
-      overview: [
-        "Selling fresh produce online needs a storefront that conveys freshness and a short checkout. A plain list catalogue says nothing about what the customer will receive.",
-        "HortiFácil opens with layers of leaves that move with scroll and mouse, then takes the visitor straight to the catalogue, the cart and the order. Data comes from Supabase, and without the database configured the system runs in demo mode.",
-        "For the shop owner, an admin panel lets them create, edit and remove products without touching code.",
-      ],
-      highlights: [
-        { title: "A storefront with depth", body: "Three layers of leaves react to scroll and mouse and give the first screen its personality." },
-        { title: "Admin panel", body: "Create, edit and delete products from a login-protected area." },
-        { title: "Works without a database", body: "Without Supabase configured, the catalogue uses sample data and checkout is simulated." },
-      ],
-      facts: [
-        { label: "Role", value: "Product, design and implementation" },
-        { label: "Context", value: "Personal project, fictional shop" },
-        { label: "Stack", value: "Next.js · TypeScript · Tailwind · GSAP · Supabase" },
-        { label: "Status", value: "Live" },
-      ],
-      cover: { alt: "HortiFácil home with layered leaves and the fruit and vegetable catalogue" },
-      gallery: [
-        { alt: "Home with parallax leaves" },
-        { alt: "Product catalogue with a category filter" },
-        { alt: "Cart with items added" },
-        { alt: "Sign-in screen that leads to the admin panel" },
-      ],
-    },
-    {
-      category: "Assembly service institutional site",
-      description:
-        "An institutional site for a network of furniture assemblers, with two pages, one for people who bought furniture and one for retailers, both converting on WhatsApp.",
-      overview: [
-        "The company talks to two audiences who want different things: the customer who just bought furniture and the store that wants the network assembling for it. One page confuses both.",
-        "The site separates the conversations. The home is for consumers, with an animated banner, services and a step-by-step. The partnerships page is for retail, with the challenge, the solution, the technology and the QR code on the packaging. A button in the header switches between them.",
-        "Both end at the same point: direct contact through WhatsApp.",
-      ],
-      highlights: [
-        { title: "Two audiences, two pages", body: "Consumers and retail get different messages without sharing the same screen." },
-        { title: "Conversion on WhatsApp", body: "Every call to action leads to the same support channel." },
-        { title: "Static and fast", body: "Next.js exported as a static site, with all copy in a single content file." },
-      ],
-      facts: [
-        { label: "Role", value: "Design and implementation" },
-        { label: "Context", value: "Institutional site, version for approval" },
-        { label: "Stack", value: "Next.js · React · TypeScript · Tailwind · Motion" },
-        { label: "Status", value: "Live, in approval" },
-      ],
-      cover: { alt: "Achei Montador home with the animated banner and the WhatsApp button" },
-      gallery: [
-        { alt: "Top of the home with the animated banner" },
-        { alt: "Services section of the consumer page" },
-        { alt: "Top of the retail partnerships page" },
-        { alt: "QR code on the packaging section" },
       ],
     },
     {
@@ -818,6 +580,195 @@ export const conteudoEn: Profundo<Conteudo> = {
       ],
     },
     {
+      category: "Personal productivity system",
+      description:
+        "The system that runs my whole life in one place: tasks, Notion-style notes, finances, workouts with levels and XP, home stock, studies, games and hardware.",
+      overview: [
+        "I used six different apps for tasks, notes, spending, workouts and studies, and none of them talked to each other. Arise brings everything into one system, built around my own routine.",
+        "Each area is a module: tasks by category, a block-based notes editor, finances with projections, a gym tracker with levels and XP inspired by Solo Leveling, home stock by barcode, English vocabulary, platinum games and my PC inventory.",
+        "The home screen ties it all into a daily summary. Access is locked to me only, and the database is closed to the public.",
+      ],
+      highlights: [
+        { title: "One panel for the day", body: "Tasks, calendar, finances and workouts show up together on the home screen." },
+        { title: "Workouts as a game", body: "The gym levels up with XP, a weekly schedule and exercise presets." },
+        { title: "Built for real use", body: "I use it every day, and each module came from a need no other app solved." },
+      ],
+      facts: [
+        { label: "Role", value: "Product, design and build" },
+        { label: "Context", value: "Personal project, daily use" },
+        { label: "Stack", value: "Next.js · TypeScript · Supabase" },
+        { label: "Status", value: "In use, restricted access" },
+      ],
+    },
+    {
+      category: "Course platform with exams and certificates",
+      description:
+        "Bannerjet's courses by equipment line: video modules, an exam at the end of each module and a certificate at the end of the course, with the same login as the ERP and the Central.",
+      overview: [
+        "Training for technicians and customers happened by word of mouth, and everyone learned a different way. The Academy turned it into a track: video modules per machine, exams and a certificate.",
+        "The 570 exam questions came from Jet IA's knowledge base and were reviewed before going live. The same knowledge that answers customers on WhatsApp now trains people.",
+        "The platform shares the database and the login with the ERP and Central Técnica, so anyone already working in the systems joins the courses with no new sign-up.",
+      ],
+      highlights: [
+        { title: "An exam per module", body: "570 questions, graded on the server so nobody sees the answers in the browser." },
+        { title: "Certificate at the end", body: "A finished course issues the student's certificate." },
+        { title: "One login for everything", body: "ERP, Central Técnica and Academy share the same database and account." },
+      ],
+      facts: [
+        { label: "Role", value: "Design, content and build" },
+        { label: "Context", value: "Bannerjet training" },
+        { label: "Stack", value: "HTML · CSS · JavaScript · Supabase" },
+        { label: "Status", value: "Live" },
+      ],
+    },
+    {
+      category: "Assembly service institutional site",
+      description:
+        "An institutional site for a network of furniture assemblers, with two pages, one for people who bought furniture and one for retailers, both converting on WhatsApp.",
+      overview: [
+        "The company talks to two audiences who want different things: the customer who just bought furniture and the store that wants the network assembling for it. One page confuses both.",
+        "The site separates the conversations. The home is for consumers, with an animated banner, services and a step-by-step. The partnerships page is for retail, with the challenge, the solution, the technology and the QR code on the packaging. A button in the header switches between them.",
+        "Both end at the same point: direct contact through WhatsApp.",
+      ],
+      highlights: [
+        { title: "Two audiences, two pages", body: "Consumers and retail get different messages without sharing the same screen." },
+        { title: "Conversion on WhatsApp", body: "Every call to action leads to the same support channel." },
+        { title: "Static and fast", body: "Next.js exported as a static site, with all copy in a single content file." },
+      ],
+      facts: [
+        { label: "Role", value: "Design and implementation" },
+        { label: "Context", value: "Institutional site, version for approval" },
+        { label: "Stack", value: "Next.js · React · TypeScript · Tailwind · Motion" },
+        { label: "Status", value: "Live, in approval" },
+      ],
+      cover: { alt: "Achei Montador home with the animated banner and the WhatsApp button" },
+      gallery: [
+        { alt: "Top of the home with the animated banner" },
+        { alt: "Services section of the consumer page" },
+        { alt: "Top of the retail partnerships page" },
+        { alt: "QR code on the packaging section" },
+      ],
+    },
+    {
+      category: "Greengrocer e-commerce",
+      description:
+        "Greengrocer shop with a parallax catalogue, cart, orders and an admin panel to create and edit products.",
+      overview: [
+        "Selling fresh produce online needs a storefront that conveys freshness and a short checkout. A plain list catalogue says nothing about what the customer will receive.",
+        "HortiFácil opens with layers of leaves that move with scroll and mouse, then takes the visitor straight to the catalogue, the cart and the order. Data comes from Supabase, and without the database configured the system runs in demo mode.",
+        "For the shop owner, an admin panel lets them create, edit and remove products without touching code.",
+      ],
+      highlights: [
+        { title: "A storefront with depth", body: "Three layers of leaves react to scroll and mouse and give the first screen its personality." },
+        { title: "Admin panel", body: "Create, edit and delete products from a login-protected area." },
+        { title: "Works without a database", body: "Without Supabase configured, the catalogue uses sample data and checkout is simulated." },
+      ],
+      facts: [
+        { label: "Role", value: "Product, design and implementation" },
+        { label: "Context", value: "Personal project, fictional shop" },
+        { label: "Stack", value: "Next.js · TypeScript · Tailwind · GSAP · Supabase" },
+        { label: "Status", value: "Live" },
+      ],
+      cover: { alt: "HortiFácil home with layered leaves and the fruit and vegetable catalogue" },
+      gallery: [
+        { alt: "Home with parallax leaves" },
+        { alt: "Product catalogue with a category filter" },
+        { alt: "Cart with items added" },
+        { alt: "Sign-in screen that leads to the admin panel" },
+      ],
+    },
+    {
+      category: "AI pipeline for technical manuals",
+      description:
+        "Takes the manufacturer's manual in Chinese or English and returns Bannerjet's manual as a PDF: translated, organised in the brand standard and ready for the Central and for Jet IA.",
+      overview: [
+        "Manufacturer manuals arrive in Chinese or in hard English, each in its own format. Laying out a Bannerjet manual from that used to take days per machine.",
+        "The agent reads the whole manual, translates it into Portuguese, organises it into the standard sections (specs, safety, installation, operation, maintenance, troubleshooting and warranty) and returns only the content, as JSON. A fixed template turns it into the branded PDF.",
+        "The same text goes to Central Técnica, where the manual opens like a book, and to Jet IA's knowledge base, which starts answering about that machine.",
+      ],
+      highlights: [
+        { title: "Content apart from layout", body: "The agent does not lay out pages: it returns the content, and the template makes every manual come out the same." },
+        { title: "From manufacturer to PDF", body: "Translation, structure and the original manual's images, without building page by page." },
+        { title: "Feeds Jet IA", body: "Every new manual becomes knowledge the AI uses to answer customers." },
+      ],
+      facts: [
+        { label: "Role", value: "Prompts, template and pipeline" },
+        { label: "Context", value: "Bannerjet technical documentation" },
+        { label: "Stack", value: "Claude Code · Python · HTML · CSS" },
+        { label: "Status", value: "In daily use" },
+      ],
+    },
+    {
+      category: "AI agents for short-form video production",
+      description:
+        "A team of five Claude Code agents that takes an anime topic to a finished Short: trend, script, review, title and Remotion editing.",
+      overview: [
+        "Running a Shorts channel means the same cycle every week: find the topic, write, review, name and edit. Done by hand, editing becomes the bottleneck.",
+        "The project splits the cycle across five agents. trend-scout finds the trending topic, script-writer writes and script-reviewer reviews, viral-titles produces title, description and tags, and video-editor assembles the video in Remotion. Two commands, /generate-short and /edit-short, tie the steps together.",
+        "The voice remains mine: I record the audio, and the editor handles the rest, with a log of mistakes that must never repeat.",
+      ],
+      highlights: [
+        { title: "One agent per step", body: "Research, script, review, title and editing are separate, each with its own rules." },
+        { title: "Editing as code", body: "The video is assembled in Remotion from the recorded audio, with render and checks." },
+        { title: "Memory of what went wrong", body: "Approved recipes and a list of mistakes to never repeat guide every new batch." },
+      ],
+      facts: [
+        { label: "Role", value: "Workflow design, agents and editing" },
+        { label: "Context", value: "Personal project, YouTube channel" },
+        { label: "Stack", value: "Claude Code · Remotion · React · Node" },
+        { label: "Status", value: "In production, evolving" },
+      ],
+      cover: { alt: "Otaku Mind channel with the Shorts produced by the agent team" },
+      gallery: [
+        { alt: "Shorts page of the Otaku Mind channel" },
+        { alt: "Terminal with the generate-short command producing script and title" },
+        { alt: "Remotion studio with a Short being edited" },
+        { alt: "Folder with the five agents and the channel strategy" },
+      ],
+    },
+    {
+      category: "Technical department management system",
+      description:
+        "The technical team's day-to-day system, built with Victor Rocha: remote support scheduling, repair service, parts inventory, import inspection and service supervision.",
+      overview: [
+        "The ERP Technical Module was created by Victor Rocha, and I built a large part of the modules the technical team uses every day. The idea is one: take the technician's work out of spreadsheets, paper and loose conversations.",
+        "The remote support scheduler organises each technician's week, repair service follows the service order step by step, inventory shows the part before promising a date, and inspection records every machine arriving from import with photos.",
+        "On top of that, Jet IA lives inside the system and management follows supervision, SLA and AI results without asking for a report. More than 20,000 visits by 36 people in six weeks.",
+      ],
+      highlights: [
+        { title: "Support scheduler", body: "2,639 remote sessions organised, with technician, customer, machine and call link." },
+        { title: "Repair and lab", body: "The service order has a timeline, and the lab syncs with Notion on its own." },
+        { title: "Supervision", body: "An attention ranking per team member, with waiting time and SLA, to act before the complaint." },
+      ],
+      facts: [
+        { label: "Role", value: "Modules, database and integrations (with Victor Rocha)" },
+        { label: "Context", value: "Bannerjet internal system" },
+        { label: "Stack", value: "HTML · CSS · JavaScript · Supabase" },
+        { label: "Status", value: "In daily use" },
+      ],
+    },
+    {
+      category: "RAG technical support chatbot",
+      description:
+        "Bannerjet's technical assistant on WhatsApp: it answers from the company's own knowledge base, sends the right manual or video, books the technician and calls support when a person is needed.",
+      overview: [
+        "Bannerjet's technical support answered the same questions all day: how to align the camera, which parameter to use, where the manual is. Every answer depended on a free technician.",
+        "Jet IA answers on WhatsApp from the company's own knowledge base: more than 2,000 passages from manuals, reports and videos in Supabase. It only answers with what the search found, sends the right material and, when the case needs a technician, books the slot on its own.",
+        "Behind it, an n8n flow decides the path of every message and a supervisor AI watches the queue: customers left without an answer, a technician who never joined the call, lunch hours. More than 5,000 questions answered for over 1,200 people so far.",
+      ],
+      highlights: [
+        { title: "Answers with a source", body: "The question becomes a vector and is compared with the company's base; what is not there, the AI does not make up." },
+        { title: "Books on its own", body: "842 remote support sessions were booked by the AI itself, with the right technician and the call link." },
+        { title: "Queue supervision", body: "A second AI watches the conversations and calls support with priority when a customer is left waiting." },
+      ],
+      facts: [
+        { label: "Role", value: "Design, flows, knowledge base and prompts" },
+        { label: "Context", value: "In production, serving customers" },
+        { label: "Stack", value: "n8n · Supabase · OpenAI · Callbell" },
+        { label: "Status", value: "Live, evolving every week" },
+      ],
+    },
+    {
       category: "Software download page",
       description:
         "Every machine sold gets a permanent link through its licence, with the " +
@@ -850,23 +801,33 @@ export const conteudoEn: Profundo<Conteudo> = {
       ],
     },
     {
-      category: "Roblox game",
+      category: "Support SaaS with AI",
       description:
-        "My Roblox game: players build their own toy factory, print, collect and sell figures in the in-game marketplace.",
+        "A SaaS platform of specialised AI chatbots: Gemini API integration, an admin " +
+        "dashboard and a dark interface built for long sessions.",
       overview: [
-        "Print Your Toy is my Roblox game. Easy to explain and fun to play: you start with one printer and an empty plot and build your own toy factory.",
-        "Every printed figure goes into your inventory. You can collect them, set up your own shop and list figures for other players in the game's marketplace.",
-        "The interface, icons and artwork were created with AI and assembled in Roblox Studio.",
+        "AtomAI is a support platform where each bot specialises in a niche, instead of one generic assistant trying to answer everything. Whoever arrives picks the type of problem, be it hardware, software or peripherals, and lands on the agent trained for it.",
+        "Beyond the conversation, the product has the inside: a dashboard with real-time ticket volume, performance per agent, bot team management, plans and checkout. It is the full slice of a SaaS, from login to billing.",
+        "The interface is dark by decision of use: it is a work tool, open all day, and high contrast tires you out over a long shift.",
       ],
       highlights: [
-        { title: "A factory that grows", body: "Printers, land and shop evolve as the player sells." },
-        { title: "Collection and rarity", body: "Figures with rarity, an inventory and their own showcase." },
-        { title: "Player marketplace", body: "Everyone lists and sells the figures they already own." },
+        {
+          title: "Agents by speciality",
+          body: "Each bot covers one domain and has its own status. Triage happens before the conversation, not in the middle of it.",
+        },
+        {
+          title: "Dashboard with the support numbers",
+          body: "Total tickets, active agents, average response time and resolved today, with the curve for the last seven days.",
+        },
+        {
+          title: "Gemini API behind it",
+          body: "The answers come from Gemini, with the specialisation defined per agent.",
+        },
       ],
       facts: [
-        { label: "Role", value: "Game design, art and code" },
-        { label: "Context", value: "Personal project" },
-        { label: "Stack", value: "Roblox Studio · Luau" },
+        { label: "Role", value: "Product, interface and integration" },
+        { label: "Context", value: "Final degree project" },
+        { label: "Stack", value: "HTML · CSS · JavaScript · Gemini API" },
         { label: "Status", value: "In development" },
       ],
     },
@@ -901,34 +862,64 @@ export const conteudoEn: Profundo<Conteudo> = {
       ],
     },
     {
-      category: "Parallax website",
+      category: "Technical training platform",
       description:
-        "A study of the parallax effect and the optical illusion it creates. It was " +
-        "the project where the urge to work with motion began.",
+        "Technical hub gathering an equipment catalogue, manuals, parts, firmware " +
+        "and courses with module progression, plus an AI chatbot that answers " +
+        "technical questions right on the site.",
       overview: [
-        "One text and one effect. Parallax lets layers run at different speeds and the eye reads that as depth: the page has two dimensions, but does not look like it.",
-        "It was the experiment where it became clear that an interface could be more than layout. Everything that came after started here: the scroll reveals, the hero video and the 3D scene in this portfolio.",
-        "The project is from 2025 and is still live exactly as it was made. It did not age well by accident: it is the record of where this began.",
+        "Central Técnica started from simple arithmetic: the time the support team spent looking for an old manual, a cutting parameter or the right firmware version was longer than solving the problem itself. The material existed, scattered across folders, e-mails and WhatsApp threads.",
+        "The portal brings it all into one place: an equipment catalogue with its own page per machine, manuals, parts, firmware, colour profiles and parameters. Every machine has its own record, and what used to be \"go ask so-and-so\" became a link.",
+        "On top of it runs an AI chatbot that answers technical questions from the same knowledge base as the portal. Whoever does not know where to look asks in plain language and gets the answer with its source.",
       ],
       highlights: [
         {
-          title: "Depth without 3D",
-          body: "Layers at different speeds are enough for the eye to read distance.",
+          title: "One page per machine",
+          body: "Plotters, laminators, UV printers, lasers and guillotines: each machine has its record, its parameters and the files that belong to it.",
         },
         {
-          title: "The text leads",
-          body: "The effect serves the reading, setting the rhythm of each passage.",
+          title: "Chatbot on the portal's own base",
+          body: "The answers come from the same material published on the site, so documentation and chatbot never drift apart.",
         },
         {
-          title: "The starting point",
-          body: "The first project where motion became part of the content, not decoration.",
+          title: "Restricted area",
+          body: "The content is internal to Bannerjet: access goes through login, and the public portal only shows the entry screen.",
         },
       ],
       facts: [
-        { label: "Role", value: "Design and implementation" },
-        { label: "Context", value: "Personal study" },
-        { label: "Stack", value: "HTML · CSS" },
-        { label: "Status", value: "Finished, live" },
+        { label: "Role", value: "Design, content and implementation" },
+        { label: "Context", value: "Internal tool, in daily use" },
+        { label: "Stack", value: "HTML · CSS · JavaScript" },
+        { label: "Status", value: "Live, evolving" },
+      ],
+    },
+    {
+      category: "Custom products store with creation tools",
+      description:
+        "A store for stickers, Funko Pops, cake toppers and boxes where the customer creates the product in the browser: upload the image, build the sheet, design the box or the figure and close the order on WhatsApp.",
+      overview: [
+        "Nexus Print sells custom products: stickers, Funko Pops, busts and 3D products, cake toppers, gift boxes and school labels. In this market the customer can rarely describe what they want, and every order turned into a long exchange of messages until the artwork was right.",
+        "So the store is not just a catalogue: each product line got a tool where the customer builds the item and sees the result instantly. The sticker comes out with an outline from any image, the A4 sheet arranges itself, the box appears flat with its measurements and the Funko is assembled piece by piece.",
+        "At the end, the tool works out the quantity and the price from the catalogue table and sends the order ready to WhatsApp. The conversation starts with the artwork already solved.",
+      ],
+      highlights: [
+        { title: "The customer creates, the store produces", body: "Six browser tools turn the order into finished artwork before any message." },
+        { title: "Prices from the catalogue", body: "Sheets, kits and Funkos use the store's own price table, no made-up numbers on screen." },
+        { title: "Checkout on WhatsApp", body: "The order summary is ready for the chat, which is how this customer already buys." },
+      ],
+      facts: [
+        { label: "Role", value: "Product, front-end and tools" },
+        { label: "Catalogue", value: "Stickers, 3D, Funko, toppers and boxes" },
+        { label: "Stack", value: "React · TypeScript · Vite · Canvas" },
+        { label: "Status", value: "Live" },
+      ],
+      features: [
+        { title: "Sticker generator", body: "The customer uploads any image and the sticker comes out instantly with an outline and border, removing a white background if needed. Shape, size and border colour are picked on the same screen.", image: "/projetos/nexus-print/f-adesivos.webp" },
+        { title: "Sheet builder", body: "Stickers arrange themselves on an A4 sheet, with rotate, mirror, duplicate and lock. The number of sheets sets the price from the store table.", image: "/projetos/nexus-print/f-cartelas.webp" },
+        { title: "School labels", body: "Type the child's name, pick a theme and see the full label kit for lunchbox, notebook and pencils. Waterproof vinyl, ordered on WhatsApp.", image: "/projetos/nexus-print/f-etiquetas.webp" },
+        { title: "Box creator", body: "Pick the model (classic, drawer, briefcase and more), enter the product measurements and the box appears flat, with every flap measured.", image: "/projetos/nexus-print/f-caixinhas.webp" },
+        { title: "Cake toppers", body: "A showcase of cut and printed toppers by party theme, with name and age, and custom orders straight from the chat.", image: "/projetos/nexus-print/f-topo-de-bolo.webp" },
+        { title: "Funko builder", body: "The figure is built in 3D step by step: body, hair, glasses, beard, clothes and accessory, with a spinning preview and a fixed price at the end.", image: "/projetos/nexus-print/f-funko.webp" },
       ],
     },
     {
@@ -963,25 +954,34 @@ export const conteudoEn: Profundo<Conteudo> = {
       ],
     },
     {
-      category: "Gamified task board for kids",
+      category: "Parallax website",
       description:
-        "A mission board for kids with Floco, a polar bear cub that reacts to everything: it covers its eyes at the password, celebrates every finished mission and changes the colour of the whole app.",
-      cover: { alt: "Login screen with Floco peeking between its paws while the password is shown" },
+        "A study of the parallax effect and the optical illusion it creates. It was " +
+        "the project where the urge to work with motion began.",
       overview: [
-        "Go Yeti started as a micro-interaction study: a login where the mascot follows what you do. Floco tracks the mouse with its eyes, moves its gaze along with the name being typed, covers its eyes when the password goes in and peeks between its paws if you show it.",
-        "After login, chores become missions on a three-column board. Each finished mission is worth stars, throws confetti and raises the level, and Floco earns a scarf, a hat and a crown as the child moves forward.",
-        "Clicking Floco opens the child's own profile: name, age, a guardian's phone and the background colour, which changes the theme of the whole app. Everything stays in the browser, with no account and no server.",
+        "One text and one effect. Parallax lets layers run at different speeds and the eye reads that as depth: the page has two dimensions, but does not look like it.",
+        "It was the experiment where it became clear that an interface could be more than layout. Everything that came after started here: the scroll reveals, the hero video and the 3D scene in this portfolio.",
+        "The project is from 2025 and is still live exactly as it was made. It did not age well by accident: it is the record of where this began.",
       ],
       highlights: [
-        { title: "A mascot that reacts", body: "Ten expressions tied to what the child does: looking, covering its eyes, peeking, smiling, celebrating, getting sad and even falling asleep." },
-        { title: "Chores become a game", body: "Stars, levels, day streaks and eight achievements turn the routine into visible progress." },
-        { title: "Made for kids and parents", body: "Big buttons, icons instead of text and a colour theme picked by the child." },
+        {
+          title: "Depth without 3D",
+          body: "Layers at different speeds are enough for the eye to read distance.",
+        },
+        {
+          title: "The text leads",
+          body: "The effect serves the reading, setting the rhythm of each passage.",
+        },
+        {
+          title: "The starting point",
+          body: "The first project where motion became part of the content, not decoration.",
+        },
       ],
       facts: [
-        { label: "Role", value: "Design, illustration and implementation" },
-        { label: "Context", value: "Personal project, micro-interaction study" },
-        { label: "Stack", value: "React · Vite · Tailwind" },
-        { label: "Status", value: "Live" },
+        { label: "Role", value: "Design and implementation" },
+        { label: "Context", value: "Personal study" },
+        { label: "Stack", value: "HTML · CSS" },
+        { label: "Status", value: "Finished, live" },
       ],
     },
   ],
@@ -1269,7 +1269,7 @@ export const conteudoEn: Profundo<Conteudo> = {
     title: "The main projects I have built",
     carouselLabel: "Projects",
     intro:
-      "From largest to smallest: the systems I built at Bannerjet and my " +
+      "From newest to oldest: the systems I built at Bannerjet and my " +
       "personal projects, from 3D in the browser to complete systems with a database.",
     scrollHint: "Scroll to see them all",
     cta: "See project",

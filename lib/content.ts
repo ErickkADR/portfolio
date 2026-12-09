@@ -928,8 +928,607 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "central-tecnica",
+    slug: "go-yeti",
     index: "01",
+    title: "Go Yeti",
+    category: "Quadro de tarefas gamificado para crianças",
+    year: "2026",
+    description:
+      "Um quadro de missões para crianças com o Floco, um ursinho polar que reage a tudo: tapa os olhos na senha, comemora cada missão cumprida e muda a cor do app inteiro.",
+    href: "https://go-yeti.vercel.app",
+    tags: ["React", "Tailwind", "Microinterações"],
+    tint: "#81d4fa",
+    cover: {
+      src: "/projetos/go-yeti/cover.webp",
+      alt: "Tela de login com o Floco espiando entre as patas enquanto a senha aparece",
+    },
+    overview: [
+      "O Go Yeti nasceu como estudo de microinteração: um login em que o mascote acompanha o que a pessoa faz. O Floco segue o mouse com os olhos, anda o olhar junto com o nome digitado, tapa os olhos quando a senha entra e espia entre as patas se ela for mostrada.",
+      "Depois do login, as tarefas de casa viram missões num quadro de três colunas. Cada missão terminada vale estrelas, solta confete e sobe o nível, e o Floco ganha cachecol, gorro e coroa conforme a criança avança.",
+      "Clicando no Floco, a criança abre o próprio perfil: nome, idade, telefone do responsável e a cor do fundo, que muda o tema do app inteiro. Tudo fica guardado só no navegador, sem conta e sem servidor.",
+    ],
+    highlights: [
+      { title: "Um mascote que reage", body: "Dez expressões ligadas ao que a criança faz: olhar, tapar os olhos, espiar, sorrir, comemorar, ficar triste e até dormir." },
+      { title: "Tarefa vira jogo", body: "Estrelas, níveis, sequência de dias e oito conquistas transformam a rotina em progresso visível." },
+      { title: "Feito para criança e para os pais", body: "Botões grandes, ícones no lugar de texto e um tema de cor escolhido pela própria criança." },
+    ],
+    facts: [
+      { label: "Papel", value: "Design, ilustração e implementação" },
+      { label: "Contexto", value: "Projeto pessoal, estudo de microinteração" },
+      { label: "Stack", value: "React · Vite · Tailwind" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/go-yeti/shot-1.webp", alt: "Missão cumprida: confete no quadro e as estrelas somando no topo" },
+      { src: "/projetos/go-yeti/shot-2.webp", alt: "Criando uma missão nova com desenho, estrelas e cor" },
+      { src: "/projetos/go-yeti/shot-3.webp", alt: "Perfil aberto pelo Floco, com o tema rosa aplicado ao app inteiro" },
+      { src: "/projetos/go-yeti/shot-4.webp", alt: "A mesma tela no computador e no celular" },
+    ],
+  },
+  {
+    slug: "print-your-toy",
+    index: "02",
+    title: "Print Your Toy",
+    category: "Jogo no Roblox",
+    year: "2026",
+    description:
+      "Meu jogo no Roblox: o jogador monta a própria fábrica de bonecos, imprime, coleciona e vende no marketplace do jogo.",
+    href: "https://www.roblox.com/discover/?Keyword=Print%20Your%20Toy",
+    tags: ["Roblox Studio", "Luau", "Game design"],
+    tint: "#38bdf8",
+    cover: {
+      src: "/projetos/print-your-toy/cover.webp",
+      alt: "Capa do jogo Print Your Toy",
+    },
+    /* A capa é PROVISÓRIA: o Erick gerou a capa oficial no Magnific e ela
+       não estava nesta conta. Trocar `public/projetos/print-your-toy/cover.webp`
+       e colocar o link do jogo em `href` quando ele mandar. */
+    overview: [
+      "Print Your Toy é o meu jogo no Roblox. A ideia é simples de explicar e divertida de jogar: você começa com uma impressora e um terreno vazio e constrói a sua própria fábrica de bonecos.",
+      "Cada boneco impresso entra no inventário. Dá para colecionar, montar a sua loja e anunciar os bonecos para outros jogadores no marketplace do jogo.",
+      "A interface, os ícones e a arte foram criados com IA e montados no Roblox Studio.",
+    ],
+    highlights: [
+      { title: "Fábrica que cresce", body: "Impressoras, terreno e loja evoluem conforme o jogador vende." },
+      { title: "Coleção e raridade", body: "Bonecos com raridade, inventário e vitrine própria." },
+      { title: "Marketplace entre jogadores", body: "Cada um anuncia e vende os bonecos que já tem." },
+    ],
+    facts: [
+      { label: "Papel", value: "Game design, arte e programação" },
+      { label: "Contexto", value: "Projeto pessoal" },
+      { label: "Stack", value: "Roblox Studio · Luau" },
+      { label: "Estado", value: "Em desenvolvimento" },
+    ],
+    gallery: [],
+  },
+  {
+    slug: "copos-laser",
+    index: "03",
+    title: "Gravura · Copos Laser",
+    category: "Visualizador 3D de gravação a laser",
+    year: "2026",
+    description:
+      "Copo térmico em 3D com a gravação a fibra laser simulada no navegador: a arte vira máscara de inox escovado sobre pintura fosca, dá a volta de 360° e sai como PNG pronto para o laser.",
+    href: "https://copos-laser.vercel.app",
+    tags: ["Three.js", "model-viewer", "Fibra laser"],
+    tint: "#9ca3af",
+    cover: {
+      src: "/projetos/copos-laser/cover.webp",
+      alt: "Copo térmico preto em 3D com uma arte gravada a laser, ao lado da grade de artes",
+    },
+    overview: [
+      "Quem compra um copo gravado a laser quer ver o resultado antes de a máquina ligar. A gravação a fibra tira a tinta e deixa o inox aparecer, e isso é difícil de imaginar olhando só para a arte em preto e branco.",
+      "O site resolve isso em 3D: a arte vira uma máscara que decide, ponto a ponto, onde fica a pintura fosca e onde aparece o aço escovado, com brilho e rugosidade diferentes. A gravação dá a volta inteira no copo, e dá para girar com o dedo ou o mouse.",
+      "O visitante também pode mandar a própria arte, escrever um texto e baixar o arquivo do laser em PNG a 400 dpi, já na medida real do copo.",
+    ],
+    highlights: [
+      { title: "Inox e tinta de verdade", body: "Três mapas gerados num canvas (cor, metal e rugosidade, relevo) fazem o laser parecer laser, sem foto pronta." },
+      { title: "Volta de 360°", body: "A arte é medida em milímetros na volta real do copo e gira junto com o modelo." },
+      { title: "Arquivo pronto para a máquina", body: "O download sai em preto e branco, a 400 dpi e no tamanho físico da área gravada." },
+    ],
+    facts: [
+      { label: "Papel", value: "Produto, 3D e implementação" },
+      { label: "Contexto", value: "Projeto pessoal" },
+      { label: "Stack", value: "Vite · JavaScript · model-viewer · GSAP" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/copos-laser/shot-1.webp", alt: "Troca de arte: a nova gravação aparece no copo 3D" },
+      { src: "/projetos/copos-laser/shot-2.webp", alt: "O segundo modelo, o copo quencher, com a mesma arte" },
+      { src: "/projetos/copos-laser/shot-3.webp", alt: "Estúdio com a arte enviada pelo visitante e o texto gravado" },
+      { src: "/projetos/copos-laser/shot-4.webp", alt: "Copo girando com a arte nova, antes do download para o laser" },
+    ],
+  },
+  {
+    slug: "latinhas-3d",
+    index: "04",
+    title: "Latinha 3D",
+    category: "Visualizador 3D de rótulos de lata",
+    year: "2026",
+    description:
+      "Lata de alumínio em 3D com rótulos panorâmicos que dão a volta inteira, gotas de condensação e um estúdio para aplicar o próprio rótulo e baixar o arquivo de impressão.",
+    href: "https://latinhas-3d.vercel.app",
+    tags: ["Three.js", "Canvas", "Rótulos"],
+    tint: "#f97316",
+    cover: {
+      src: "/projetos/latinhas-3d/cover.webp",
+      alt: "Lata 3D com um rótulo ilustrado e a grade de temas ao lado",
+    },
+    overview: [
+      "Um rótulo de lata é uma imagem panorâmica: ele só faz sentido quando dá a volta. Ver o arquivo plano não mostra onde a arte quebra, onde o texto some na curva nem como a lata fica na prateleira.",
+      "A Latinha 3D monta a lata na hora, com o rótulo gerado num canvas, metal nas bordas e gotas de condensação por cima. Cada tema é um rótulo de volta inteira, e a lata gira para mostrar o lado de trás.",
+      "No estúdio, quem visita aplica o próprio rótulo, ajusta na lata e baixa o PNG da volta inteira para imprimir.",
+    ],
+    highlights: [
+      { title: "Rótulo de volta inteira", body: "Cada tema é um panorama 2:1 aplicado em 360°, como o rótulo de verdade." },
+      { title: "Acabamento de lata gelada", body: "Alumínio nas bordas e gotas de condensação deixam a lata com cara de produto." },
+      { title: "Do 3D para a gráfica", body: "O estúdio devolve o rótulo em PNG na medida da lata, pronto para imprimir." },
+    ],
+    facts: [
+      { label: "Papel", value: "Produto, 3D e implementação" },
+      { label: "Contexto", value: "Projeto pessoal" },
+      { label: "Stack", value: "Vite · JavaScript · model-viewer" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/latinhas-3d/shot-1.webp", alt: "Troca de tema: o rótulo novo aparece na lata 3D" },
+      { src: "/projetos/latinhas-3d/shot-2.webp", alt: "Outro tema, com a lata girada" },
+      { src: "/projetos/latinhas-3d/shot-3.webp", alt: "Estúdio com o rótulo enviado pelo visitante" },
+      { src: "/projetos/latinhas-3d/shot-4.webp", alt: "A lata com o rótulo novo, antes do download para impressão" },
+    ],
+  },
+  {
+    slug: "arise",
+    index: "05",
+    title: "Arise",
+    category: "Sistema pessoal de produtividade",
+    year: "2026",
+    description:
+      "O sistema que organiza a minha vida inteira num lugar só: tarefas, notas no estilo Notion, finanças, treino com nível e XP, estoque de casa, estudos, jogos e hardware.",
+    href: "https://sistema-liard-two.vercel.app",
+    tags: ["Next.js", "Supabase", "TypeScript"],
+    tint: "#e5e7eb",
+    cover: {
+      src: "/projetos/arise/cover.webp",
+      alt: "Início do Arise no tema escuro, com tarefas, agenda e metas num painel (dados fictícios)",
+    },
+    overview: [
+      "Eu usava seis aplicativos diferentes para tarefas, notas, gastos, treino e estudos, e nenhum conversava com o outro. O Arise junta tudo num sistema só, feito sob medida para a minha rotina.",
+      "Cada área é um módulo: tarefas por categoria, editor de notas em blocos, finanças com projeção, academia com nível e XP inspirada em Solo Leveling, estoque da casa por código de barras, vocabulário de inglês, jogos platinados e o inventário do PC.",
+      "A tela inicial cruza tudo num resumo do dia. O acesso é trancado só para mim, e o banco fica fechado para o público.",
+    ],
+    highlights: [
+      { title: "Um painel para o dia", body: "Tarefas, agenda, finanças e treino aparecem juntos na tela inicial." },
+      { title: "Treino que vira jogo", body: "A academia sobe de nível com XP, com agenda semanal e presets de exercício." },
+      { title: "Feito para uso real", body: "Uso todo dia, e cada módulo nasceu de uma necessidade que outro app não resolvia." },
+    ],
+    facts: [
+      { label: "Papel", value: "Produto, design e implementação" },
+      { label: "Contexto", value: "Projeto pessoal, uso diário" },
+      { label: "Stack", value: "Next.js · TypeScript · Supabase" },
+      { label: "Estado", value: "Em uso, acesso restrito" },
+    ],
+    gallery: [
+      { src: "/projetos/arise/shot-1.webp", alt: "Jogos platinados, com filtros e busca" },
+      { src: "/projetos/arise/shot-2.webp", alt: "Hardware do PC e o teste de requisitos de jogos" },
+      { src: "/projetos/arise/shot-3.webp", alt: "Estudos de inglês com vocabulário e frases de exemplo" },
+      { src: "/projetos/arise/shot-4.webp", alt: "Tarefas por categoria com o nível do perfil" },
+    ],
+  },
+  {
+    slug: "bannerjet-academy",
+    index: "06",
+    title: "Bannerjet Academy",
+    category: "Plataforma de cursos com prova e certificado",
+    year: "2026",
+    description:
+      "Os cursos da Bannerjet por linha de equipamento: módulos em vídeo, prova no fim de cada módulo e certificado no fim do curso, com o mesmo login do ERP e da Central.",
+    href: "https://bj-academy-bannerjet.vercel.app/",
+    tags: ["Cursos", "Provas", "Supabase"],
+    tint: "#ffffff",
+    cover: {
+      src: "/projetos/bannerjet-academy/cover.webp",
+      alt: "Certificado de conclusão emitido pela Bannerjet Academy depois da avaliação do módulo",
+    },
+    overview: [
+      "O treinamento dos técnicos e dos clientes acontecia de boca em boca, e cada um aprendia de um jeito. A Academy transformou isso em trilha: módulos em vídeo por equipamento, prova e certificado.",
+      "As 570 questões das provas saíram da base de conhecimento da Jet IA e passaram por revisão antes de ir ao ar. O mesmo conhecimento que responde cliente no WhatsApp agora treina gente.",
+      "A plataforma usa o mesmo banco e o mesmo login do ERP e da Central Técnica, então quem já trabalha nos sistemas entra nos cursos sem cadastro novo.",
+    ],
+    highlights: [
+      { title: "Prova em cada módulo", body: "570 questões, corrigidas no servidor para ninguém ver o gabarito no navegador." },
+      { title: "Certificado no fim", body: "O curso concluído gera o certificado do aluno." },
+      { title: "Um login para tudo", body: "ERP, Central Técnica e Academy dividem o mesmo banco e a mesma conta." },
+    ],
+    facts: [
+      { label: "Papel", value: "Projeto, conteúdo e implementação" },
+      { label: "Contexto", value: "Treinamento da Bannerjet" },
+      { label: "Stack", value: "HTML · CSS · JavaScript · Supabase" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/bannerjet-academy/shot-1.webp", alt: "Chatbot de treinamento entregando um módulo no WhatsApp" },
+      { src: "/projetos/bannerjet-academy/shot-2.webp", alt: "Aula em vídeo de um curso, com a trilha de módulos ao lado" },
+    ],
+  },
+  {
+    slug: "achei-montador",
+    index: "07",
+    title: "Achei Montador",
+    category: "Site institucional de serviço de montagem",
+    year: "2026",
+    description:
+      "Site institucional de uma rede de montadores com duas páginas, uma para quem comprou o móvel e outra para lojas, as duas convertendo no WhatsApp.",
+    tags: ["Next.js", "Tailwind", "Motion"],
+    tint: "#f59e0b",
+    cover: {
+      src: "/projetos/achei-montador/cover.webp",
+      alt: "Home do Achei Montador com o banner animado e o botão de WhatsApp",
+    },
+    overview: [
+      "A empresa fala com dois públicos que querem coisas diferentes: o cliente que acabou de comprar um móvel e a loja que quer a rede montando para ela. Uma página só confunde os dois.",
+      "O site separa as conversas. A home é para o consumidor, com banner animado, serviços e passo a passo. A página de parcerias é para o varejo, com o desafio, a solução, a tecnologia e o QR Code na embalagem. Um botão no cabeçalho leva de uma para a outra.",
+      "As duas terminam no mesmo ponto: um contato direto pelo WhatsApp.",
+    ],
+    highlights: [
+      { title: "Dois públicos, duas páginas", body: "Consumidor e varejo recebem mensagens diferentes, sem dividir a mesma tela." },
+      { title: "Conversão no WhatsApp", body: "Todos os chamados levam ao mesmo canal de atendimento." },
+      { title: "Estático e rápido", body: "Next.js exportado como site estático, com todo o texto num único arquivo de conteúdo." },
+    ],
+    facts: [
+      { label: "Papel", value: "Design e implementação" },
+      { label: "Contexto", value: "Site institucional, versão para aprovação" },
+      { label: "Stack", value: "Next.js · React · TypeScript · Tailwind · Motion" },
+      { label: "Estado", value: "No ar, em aprovação" },
+    ],
+    gallery: [
+      { src: "/projetos/achei-montador/shot-1.webp", alt: "Topo da home com o banner animado" },
+      { src: "/projetos/achei-montador/shot-2.webp", alt: "Seção de serviços da página do consumidor" },
+      { src: "/projetos/achei-montador/shot-3.webp", alt: "Topo da página de parcerias para o varejo" },
+      { src: "/projetos/achei-montador/shot-4.webp", alt: "Seção do QR Code na embalagem" },
+    ],
+  },
+  {
+    slug: "hortifacil",
+    index: "08",
+    title: "HortiFácil",
+    category: "E-commerce de hortifruti",
+    year: "2026",
+    description:
+      "Loja de hortifruti com catálogo animado em parallax, carrinho, pedidos e um painel de administração para cadastrar e editar produtos.",
+    href: "https://hortifacil.vercel.app",
+    tags: ["Next.js", "Supabase", "GSAP"],
+    tint: "#4d9a4a",
+    cover: {
+      src: "/projetos/hortifacil/cover.webp",
+      alt: "Home do HortiFácil com folhas em camadas e o catálogo de frutas e verduras",
+    },
+    overview: [
+      "Vender produto fresco online pede uma vitrine que passe frescor e um fluxo de compra curto. Um catálogo genérico em lista não conta nada do que o cliente vai receber.",
+      "O HortiFácil abre com uma home de folhas em camadas que se movem com a rolagem e o mouse, e leva o visitante direto ao catálogo, ao carrinho e ao pedido. Os dados vêm do Supabase, e sem o banco configurado o sistema roda em modo demonstração.",
+      "Do lado do dono da loja, um painel de administração permite criar, editar e remover produtos sem mexer em código.",
+    ],
+    highlights: [
+      { title: "Vitrine com profundidade", body: "Três camadas de folhas reagem à rolagem e ao mouse e dão personalidade à primeira tela." },
+      { title: "Painel de administração", body: "Cadastro, edição e exclusão de produtos por uma área protegida por login." },
+      { title: "Roda mesmo sem banco", body: "Sem o Supabase configurado, o catálogo usa dados de exemplo e o fluxo de compra é simulado." },
+    ],
+    facts: [
+      { label: "Papel", value: "Produto, design e implementação" },
+      { label: "Contexto", value: "Projeto pessoal, loja fictícia" },
+      { label: "Stack", value: "Next.js · TypeScript · Tailwind · GSAP · Supabase" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/hortifacil/shot-1.webp", alt: "Home com as folhas em parallax" },
+      { src: "/projetos/hortifacil/shot-2.webp", alt: "Catálogo de produtos com filtro por categoria" },
+      { src: "/projetos/hortifacil/shot-3.webp", alt: "Carrinho com itens adicionados" },
+      { src: "/projetos/hortifacil/shot-4.webp", alt: "Tela de entrada que dá acesso ao painel de administração" },
+    ],
+  },
+  {
+    slug: "agente-de-manuais",
+    index: "09",
+    title: "Agente de Manuais",
+    category: "Pipeline de manuais técnicos com IA",
+    year: "2026",
+    description:
+      "Recebe o manual do fabricante em chinês ou inglês e devolve o manual da Bannerjet em PDF: traduzido, organizado no padrão da marca e pronto para a Central e para a Jet IA.",
+    tags: ["IA", "PDF", "Documentação"],
+    tint: "#ffffff",
+    cover: {
+      src: "/projetos/agente-de-manuais/cover.webp",
+      alt: "Manual técnico gerado pelo Agente de Manuais, aberto em livro 3D na Central Técnica",
+    },
+    overview: [
+      "Os manuais que chegam dos fabricantes vêm em chinês ou num inglês difícil, cada um num formato. Diagramar um manual da Bannerjet a partir disso levava dias por equipamento.",
+      "O agente lê o manual inteiro, traduz para o português, organiza nas seções do padrão (especificações, segurança, instalação, operação, manutenção, problemas e garantia) e devolve só o conteúdo, em JSON. Um modelo fixo transforma isso no PDF com a cara da marca.",
+      "O mesmo texto vai para a Central Técnica, onde o manual abre como livro, e para a base da Jet IA, que passa a responder sobre aquele equipamento.",
+    ],
+    highlights: [
+      { title: "Conteúdo separado do visual", body: "O agente não diagrama: devolve o conteúdo, e o modelo garante que todo manual sai igual." },
+      { title: "Do fabricante ao PDF", body: "Tradução, organização e imagens do manual original, sem montar página por página." },
+      { title: "Alimenta a Jet IA", body: "Cada manual novo vira conhecimento que a IA usa para responder clientes." },
+    ],
+    facts: [
+      { label: "Papel", value: "Prompts, modelo e pipeline" },
+      { label: "Contexto", value: "Documentação técnica da Bannerjet" },
+      { label: "Stack", value: "Claude Code · Python · HTML · CSS" },
+      { label: "Estado", value: "Em uso no dia a dia" },
+    ],
+    gallery: [],
+  },
+  {
+    slug: "otaku-mind",
+    index: "10",
+    title: "Otaku Mind",
+    category: "Agentes de IA para produção de vídeos curtos",
+    year: "2026",
+    description:
+      "Time de cinco agentes do Claude Code que leva um tema de anime até o Short pronto: tendência, roteiro, revisão, título e edição em Remotion.",
+    href: "https://www.youtube.com/@OtakuMindBR",
+    tags: ["Claude Code", "Remotion", "Agentes de IA"],
+    tint: "#8b5cf6",
+    cover: {
+      src: "/projetos/otaku-mind/cover.webp",
+      alt: "Canal Otaku Mind com os Shorts de anime produzidos pelo time de agentes",
+    },
+    overview: [
+      "Manter um canal de Shorts exige o mesmo ciclo toda semana: achar o tema, escrever, revisar, nomear e editar. Feito à mão, o gargalo vira a edição.",
+      "O projeto divide o ciclo entre cinco agentes. O trend-scout acha o tema em alta, o script-writer escreve e o script-reviewer revisa, o viral-titles gera título, descrição e tags, e o video-editor monta o vídeo no Remotion. Dois comandos, /generate-short e /edit-short, amarram as etapas.",
+      "A voz continua sendo minha: eu gravo o áudio, e o editor cuida do resto, com um registro dos erros que não podem se repetir.",
+    ],
+    highlights: [
+      { title: "Um agente por etapa", body: "Pesquisa, roteiro, revisão, título e edição ficam separados, cada um com suas regras." },
+      { title: "Edição em código", body: "O vídeo é montado em Remotion a partir do áudio gravado, com render e conferência." },
+      { title: "Memória do que deu errado", body: "Receitas aprovadas e uma lista de erros para nunca repetir guiam cada lote novo." },
+    ],
+    facts: [
+      { label: "Papel", value: "Desenho do fluxo, agentes e edição" },
+      { label: "Contexto", value: "Projeto pessoal, canal no YouTube" },
+      { label: "Stack", value: "Claude Code · Remotion · React · Node" },
+      { label: "Estado", value: "Em produção, evoluindo" },
+    ],
+    gallery: [
+      { src: "/projetos/otaku-mind/shot-1.webp", alt: "Página de Shorts do canal Otaku Mind, com os vídeos produzidos pelos agentes" },
+    ],
+  },
+  {
+    slug: "erp-modulo-tecnico",
+    index: "11",
+    title: "ERP Módulo Técnico",
+    category: "Sistema de gestão da área técnica",
+    year: "2026",
+    description:
+      "O sistema do dia a dia da área técnica, criado com o Victor Rocha: agenda do suporte remoto, assistência técnica, estoque de peças, conferência de importação e supervisão de atendimentos.",
+    href: "https://technical-erp-module-main.vercel.app/",
+    tags: ["Supabase", "Dashboard", "Jet IA"],
+    tint: "#ffffff",
+    cover: {
+      src: "/projetos/erp-modulo-tecnico/cover.webp",
+      alt: "Tela de atividade do ERP com a equipe online e a tela em que cada pessoa está",
+    },
+    overview: [
+      "O ERP Módulo Técnico foi criado pelo Victor Rocha, e eu construí boa parte dos módulos que a área técnica usa todos os dias. A ideia é uma só: tirar o trabalho do técnico de planilhas, papéis e conversas soltas.",
+      "A agenda do suporte remoto organiza a semana de cada técnico, a assistência técnica acompanha a ordem de serviço etapa por etapa, o estoque mostra a peça antes de prometer prazo e a conferência registra com foto cada equipamento que chega da importação.",
+      "Por cima disso, a Jet IA está dentro do sistema e a gestão acompanha supervisão, SLA e resultados da IA sem pedir relatório. São mais de 20 mil acessos de 36 pessoas em seis semanas.",
+    ],
+    highlights: [
+      { title: "Agenda do suporte", body: "2.639 atendimentos remotos organizados, com técnico, cliente, equipamento e link da chamada." },
+      { title: "Assistência e laboratório", body: "A ordem de serviço tem linha do tempo, e o laboratório sincroniza com o Notion sozinho." },
+      { title: "Supervisão", body: "Ranking de atenção por colaborador, com tempo de espera e SLA, para agir antes da reclamação." },
+    ],
+    facts: [
+      { label: "Papel", value: "Módulos, banco e integrações (com o Victor Rocha)" },
+      { label: "Contexto", value: "Sistema interno da Bannerjet" },
+      { label: "Stack", value: "HTML · CSS · JavaScript · Supabase" },
+      { label: "Estado", value: "Em uso diário" },
+    ],
+    gallery: [
+      { src: "/projetos/erp-modulo-tecnico/shot-1.webp", alt: "Agenda do suporte remoto por técnico" },
+      { src: "/projetos/erp-modulo-tecnico/shot-2.webp", alt: "Quadro da assistência técnica por etapa" },
+      { src: "/projetos/erp-modulo-tecnico/shot-3.webp", alt: "Supervisão de atendimentos com ranking de atenção" },
+      { src: "/projetos/erp-modulo-tecnico/shot-4.webp", alt: "Estoque de peças com foto e quantidade por filial" },
+    ],
+  },
+  {
+    slug: "jet-ia",
+    index: "12",
+    title: "Jet IA",
+    category: "Chatbot de suporte técnico com RAG",
+    year: "2026",
+    description:
+      "A assistente técnica da Bannerjet no WhatsApp: responde com a base da empresa, manda o manual ou o vídeo certo, agenda o técnico e avisa o suporte quando precisa de gente.",
+    tags: ["n8n", "Supabase", "WhatsApp"],
+    tint: "#ffffff",
+    cover: {
+      src: "/projetos/jet-ia/cover.webp",
+      alt: "A Jet IA dentro do ERP respondendo uma dúvida técnica com o passo a passo e o vídeo",
+    },
+    overview: [
+      "O suporte técnico da Bannerjet respondia as mesmas perguntas o dia inteiro: como alinhar a câmera, qual parâmetro usar, onde está o manual. Cada resposta dependia de um técnico livre.",
+      "A Jet IA atende no WhatsApp com a base de conhecimento da própria empresa: mais de 2 mil trechos de manuais, laudos e vídeos no Supabase. Ela só responde com o que a busca encontrou, manda o material certo e, quando o caso pede um técnico, marca o horário sozinha.",
+      "Por trás, um fluxo no n8n decide o caminho de cada mensagem e uma IA supervisora vigia a fila: cliente sem resposta, técnico que não entrou na chamada, horário de almoço. Hoje são mais de 5 mil perguntas respondidas para mais de 1.200 pessoas.",
+    ],
+    highlights: [
+      { title: "Resposta com fonte", body: "A pergunta vira vetor e é comparada com a base da empresa; o que não está lá a IA não inventa." },
+      { title: "Agenda sozinha", body: "842 atendimentos de suporte remoto foram marcados pela própria IA, com o técnico certo e o link da chamada." },
+      { title: "Supervisão da fila", body: "Uma segunda IA vigia as conversas e chama o suporte com prioridade quando o cliente fica esperando." },
+    ],
+    facts: [
+      { label: "Papel", value: "Projeto, fluxos, base e prompts" },
+      { label: "Contexto", value: "Em produção, atendendo clientes" },
+      { label: "Stack", value: "n8n · Supabase · OpenAI · Callbell" },
+      { label: "Estado", value: "No ar, evoluindo toda semana" },
+    ],
+    gallery: [
+      { src: "/projetos/jet-ia/shot-1.webp", alt: "O fluxo da Jet IA no n8n" },
+      { src: "/projetos/jet-ia/shot-2.webp", alt: "Busca vetorial na base de conhecimento da Jet IA" },
+      { src: "/projetos/jet-ia/shot-3.webp", alt: "Painel de resultados da Jet IA dentro do ERP" },
+      { src: "/projetos/jet-ia/shot-4.webp", alt: "Aviso da IA supervisora quando nenhum técnico entrou na chamada" },
+    ],
+  },
+  {
+    slug: "campro-a3-pro",
+    index: "13",
+    title: "Campro A3 Pro",
+    category: "Portal de pós-venda e licenciamento",
+    year: "2026",
+    description:
+      "Cada equipamento vendido ganha um link permanente pela sua licença, com instalador, manuais e vídeo. Substituiu o envio manual de arquivos a cada venda.",
+    href: "https://bannerjet.com.br/produtos/a3-pro-hibrida/1981.html",
+    tags: ["React 18", "TypeScript", "Roteamento por licença"],
+    tint: "#8b5cf6",
+    cover: {
+      src: "/projetos/campro-a3-pro/cover.webp",
+      alt: "Portal da Campro A3 Pro Híbrida mostrando a licença 1981 e os acessos a software e manuais",
+    },
+    overview: [
+      "Toda venda de equipamento terminava do mesmo jeito: alguém do suporte juntava instalador, manuais e vídeo e mandava por e-mail ou WhatsApp. Um por um, sempre igual, e sempre sujeito a mandar a versão errada.",
+      "O portal troca esse ritual por um link permanente. A licença do equipamento vira a rota: quem abre o link cai direto na página da própria máquina, com o software, a documentação e o vídeo correspondentes.",
+      "Como o endereço é fixo, ele continua valendo depois da venda: quando o cliente formatar o computador daqui a um ano, o material ainda está lá, atualizado.",
+    ],
+    highlights: [
+      {
+        title: "A licença é a rota",
+        body: "Cada equipamento tem seu endereço, e o conteúdo vem da licença que abriu a página.",
+      },
+      {
+        title: "Um link no lugar do envio manual",
+        body: "Instalador, manuais e vídeo no mesmo lugar, sempre na versão corrente.",
+      },
+      {
+        title: "Vale depois da venda",
+        body: "O link é permanente: serve para a instalação e para toda reinstalação que vier depois.",
+      },
+    ],
+    facts: [
+      { label: "Papel", value: "Projeto e implementação" },
+      { label: "Contexto", value: "Pós-venda da Bannerjet" },
+      { label: "Stack", value: "React 18 · TypeScript" },
+      { label: "Estado", value: "Concluído, no ar" },
+    ],
+    gallery: [
+      {
+        src: "/projetos/campro-a3-pro/shot-1.webp",
+        alt: "Cartões de download do software, manuais e vídeo do equipamento",
+      },
+      {
+        src: "/projetos/campro-a3-pro/shot-2.webp",
+        alt: "Seção de documentação da Campro A3 Pro",
+      },
+      {
+        src: "/projetos/campro-a3-pro/shot-3.webp",
+        alt: "Instruções de instalação no portal da licença",
+      },
+      {
+        src: "/projetos/campro-a3-pro/shot-4.webp",
+        alt: "Rodapé do portal, com o contato do suporte técnico",
+      },
+    ],
+  },
+  {
+    slug: "atomai",
+    index: "14",
+    title: "Atomai",
+    category: "Plataforma SaaS de chatbot com IA",
+    year: "2026",
+    description:
+      "Plataforma SaaS de chatbots com IA especializada: integração com a Gemini API, painel administrativo e uma interface dark pensada para uso prolongado.",
+    href: "https://atomai-saas.vercel.app/",
+    tags: ["Gemini API", "SaaS", "Painel admin"],
+    tint: "#6d5cff",
+    cover: {
+      src: "/projetos/atomai/cover.webp",
+      alt: "Tela de chat do AtomAI, com a pergunta \"Como posso te ajudar?\" e os atalhos por tipo de problema",
+    },
+    overview: [
+      "O AtomAI é uma plataforma de atendimento em que cada bot é especialista em um nicho, em vez de um assistente genérico tentando responder tudo. Quem chega escolhe o tipo de problema, seja hardware, software ou periférico, e cai no agente treinado para ele.",
+      "Além da conversa, o produto tem o lado de dentro: painel com o volume de tickets em tempo real, desempenho por agente, gestão da equipe de bots, planos e checkout. É o recorte completo de um SaaS, do login à cobrança.",
+      "A interface é escura por decisão de uso: é uma ferramenta de trabalho, aberta o dia inteiro, e o contraste alto cansa em jornada longa.",
+    ],
+    highlights: [
+      {
+        title: "Agentes por especialidade",
+        body: "Cada bot cobre um domínio e tem status próprio. A triagem acontece antes da conversa, não no meio dela.",
+      },
+      {
+        title: "Painel com os números do atendimento",
+        body: "Tickets totais, agentes ativos, tempo médio de resposta e resolvidos no dia, com a curva dos últimos sete dias.",
+      },
+      {
+        title: "Gemini API por trás",
+        body: "As respostas vêm da Gemini, com a especialização definida por agente.",
+      },
+    ],
+    facts: [
+      { label: "Papel", value: "Produto, interface e integração" },
+      { label: "Contexto", value: "Projeto de TCC" },
+      { label: "Stack", value: "HTML · CSS · JavaScript · Gemini API" },
+      { label: "Estado", value: "Em desenvolvimento" },
+    ],
+    gallery: [
+      {
+        src: "/projetos/atomai/shot-1.webp",
+        alt: "Dashboard do AtomAI com os indicadores de tickets, agentes ativos e tempo médio",
+      },
+      {
+        src: "/projetos/atomai/shot-2.webp",
+        alt: "Tela de triagem do AtomAI: hardware, software ou periférico",
+      },
+      {
+        src: "/projetos/atomai/shot-3.webp",
+        alt: "Tela de gerenciamento de agentes, com especialidade, status e tickets resolvidos",
+      },
+      {
+        src: "/projetos/atomai/shot-4.webp",
+        alt: "Tela de planos do AtomAI, com os níveis de assinatura",
+      },
+    ],
+  },
+  {
+    slug: "lummier-studio",
+    index: "15",
+    title: "Lummier Studio",
+    category: "Site e sistema para studio de beleza",
+    year: "2026",
+    description:
+      "Site de um studio de beleza com página própria para cada profissional e uma área interna onde a equipe agenda clientes, chama de volta quem sumiu e acompanha o faturamento.",
+    href: "https://lummier-studio.vercel.app",
+    tags: ["React", "TypeScript", "Supabase"],
+    tint: "#d98aa7",
+    cover: {
+      src: "/projetos/lummier-studio/cover.webp",
+      alt: "Home do Lummier Studio com o destaque dos resultados e o botão de agendar",
+    },
+    overview: [
+      "Para um negócio local de beleza, o site precisa vender o serviço pela imagem e tirar o atrito do agendamento. Formulário longo faz o cliente desistir.",
+      "O site mostra os resultados do studio, a equipe com uma página para cada profissional (bio, serviços e preços), avaliações em esteira e o ranking dos serviços mais contratados. O botão de WhatsApp fica fixo na tela, e o cliente marca o horário em um toque.",
+      "Por trás do site, cada profissional entra na sua área: agenda da semana com os horários livres, cadastro de clientes, catálogo de serviços editável (é o mesmo que aparece no site) e uma lista de retorno que se monta sozinha com quem não volta há 14 dias, com a mensagem de WhatsApp pronta. A dona do studio vê ainda o painel do mês (faturamento, serviços, ranking das profissionais, aluguel das colaboradoras) e o calendário das contas do salão.",
+      "Nasceu como portfólio de uma nail designer e evoluiu para o sistema do studio inteiro.",
+    ],
+    highlights: [
+      { title: "Agendamento sem formulário", body: "O botão fixo de WhatsApp leva direto à conversa, de qualquer ponto da página." },
+      { title: "Uma página por profissional", body: "Cada especialista tem bio, serviços, preços e galeria próprios." },
+      { title: "Retorno de clientes automático", body: "A lista de quem sumiu se monta a partir da agenda, com a mensagem de WhatsApp pronta para enviar." },
+      { title: "Faturamento sem planilha", body: "O painel do mês soma sozinho os atendimentos das profissionais e o aluguel das colaboradoras." },
+    ],
+    facts: [
+      { label: "Papel", value: "Design, conteúdo e implementação" },
+      { label: "Contexto", value: "Site e sistema para cliente, negócio local" },
+      { label: "Stack", value: "React · TypeScript · Vite · Supabase" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/lummier-studio/shot-1.webp", alt: "Topo da home com as estatísticas do studio" },
+      { src: "/projetos/lummier-studio/shot-2.webp", alt: "Seção da equipe com um card por profissional" },
+      { src: "/projetos/lummier-studio/shot-3.webp", alt: "Avaliações em esteira e ranking de serviços" },
+      { src: "/projetos/lummier-studio/shot-4.webp", alt: "Página de uma profissional com bio, serviços e preços" },
+    ],
+  },
+  {
+    slug: "central-tecnica",
+    index: "16",
     title: "Central Técnica",
     /* As categorias são escritas como o termo que alguém digitaria numa
        busca — "plataforma de treinamento técnico", e não "portal
@@ -991,83 +1590,8 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "jet-ia",
-    index: "02",
-    title: "Jet IA",
-    category: "Chatbot de suporte técnico com RAG",
-    year: "2026",
-    description:
-      "A assistente técnica da Bannerjet no WhatsApp: responde com a base da empresa, manda o manual ou o vídeo certo, agenda o técnico e avisa o suporte quando precisa de gente.",
-    tags: ["n8n", "Supabase", "WhatsApp"],
-    tint: "#ffffff",
-    cover: {
-      src: "/projetos/jet-ia/cover.webp",
-      alt: "A Jet IA dentro do ERP respondendo uma dúvida técnica com o passo a passo e o vídeo",
-    },
-    overview: [
-      "O suporte técnico da Bannerjet respondia as mesmas perguntas o dia inteiro: como alinhar a câmera, qual parâmetro usar, onde está o manual. Cada resposta dependia de um técnico livre.",
-      "A Jet IA atende no WhatsApp com a base de conhecimento da própria empresa: mais de 2 mil trechos de manuais, laudos e vídeos no Supabase. Ela só responde com o que a busca encontrou, manda o material certo e, quando o caso pede um técnico, marca o horário sozinha.",
-      "Por trás, um fluxo no n8n decide o caminho de cada mensagem e uma IA supervisora vigia a fila: cliente sem resposta, técnico que não entrou na chamada, horário de almoço. Hoje são mais de 5 mil perguntas respondidas para mais de 1.200 pessoas.",
-    ],
-    highlights: [
-      { title: "Resposta com fonte", body: "A pergunta vira vetor e é comparada com a base da empresa; o que não está lá a IA não inventa." },
-      { title: "Agenda sozinha", body: "842 atendimentos de suporte remoto foram marcados pela própria IA, com o técnico certo e o link da chamada." },
-      { title: "Supervisão da fila", body: "Uma segunda IA vigia as conversas e chama o suporte com prioridade quando o cliente fica esperando." },
-    ],
-    facts: [
-      { label: "Papel", value: "Projeto, fluxos, base e prompts" },
-      { label: "Contexto", value: "Em produção, atendendo clientes" },
-      { label: "Stack", value: "n8n · Supabase · OpenAI · Callbell" },
-      { label: "Estado", value: "No ar, evoluindo toda semana" },
-    ],
-    gallery: [
-      { src: "/projetos/jet-ia/shot-1.webp", alt: "O fluxo da Jet IA no n8n" },
-      { src: "/projetos/jet-ia/shot-2.webp", alt: "Busca vetorial na base de conhecimento da Jet IA" },
-      { src: "/projetos/jet-ia/shot-3.webp", alt: "Painel de resultados da Jet IA dentro do ERP" },
-      { src: "/projetos/jet-ia/shot-4.webp", alt: "Aviso da IA supervisora quando nenhum técnico entrou na chamada" },
-    ],
-  },
-  {
-    slug: "erp-modulo-tecnico",
-    index: "03",
-    title: "ERP Módulo Técnico",
-    category: "Sistema de gestão da área técnica",
-    year: "2026",
-    description:
-      "O sistema do dia a dia da área técnica, criado com o Victor Rocha: agenda do suporte remoto, assistência técnica, estoque de peças, conferência de importação e supervisão de atendimentos.",
-    href: "https://technical-erp-module-main.vercel.app/",
-    tags: ["Supabase", "Dashboard", "Jet IA"],
-    tint: "#ffffff",
-    cover: {
-      src: "/projetos/erp-modulo-tecnico/cover.webp",
-      alt: "Tela de atividade do ERP com a equipe online e a tela em que cada pessoa está",
-    },
-    overview: [
-      "O ERP Módulo Técnico foi criado pelo Victor Rocha, e eu construí boa parte dos módulos que a área técnica usa todos os dias. A ideia é uma só: tirar o trabalho do técnico de planilhas, papéis e conversas soltas.",
-      "A agenda do suporte remoto organiza a semana de cada técnico, a assistência técnica acompanha a ordem de serviço etapa por etapa, o estoque mostra a peça antes de prometer prazo e a conferência registra com foto cada equipamento que chega da importação.",
-      "Por cima disso, a Jet IA está dentro do sistema e a gestão acompanha supervisão, SLA e resultados da IA sem pedir relatório. São mais de 20 mil acessos de 36 pessoas em seis semanas.",
-    ],
-    highlights: [
-      { title: "Agenda do suporte", body: "2.639 atendimentos remotos organizados, com técnico, cliente, equipamento e link da chamada." },
-      { title: "Assistência e laboratório", body: "A ordem de serviço tem linha do tempo, e o laboratório sincroniza com o Notion sozinho." },
-      { title: "Supervisão", body: "Ranking de atenção por colaborador, com tempo de espera e SLA, para agir antes da reclamação." },
-    ],
-    facts: [
-      { label: "Papel", value: "Módulos, banco e integrações (com o Victor Rocha)" },
-      { label: "Contexto", value: "Sistema interno da Bannerjet" },
-      { label: "Stack", value: "HTML · CSS · JavaScript · Supabase" },
-      { label: "Estado", value: "Em uso diário" },
-    ],
-    gallery: [
-      { src: "/projetos/erp-modulo-tecnico/shot-1.webp", alt: "Agenda do suporte remoto por técnico" },
-      { src: "/projetos/erp-modulo-tecnico/shot-2.webp", alt: "Quadro da assistência técnica por etapa" },
-      { src: "/projetos/erp-modulo-tecnico/shot-3.webp", alt: "Supervisão de atendimentos com ranking de atenção" },
-      { src: "/projetos/erp-modulo-tecnico/shot-4.webp", alt: "Estoque de peças com foto e quantidade por filial" },
-    ],
-  },
-  {
     slug: "nexus-print",
-    index: "04",
+    index: "17",
     title: "Nexus Print",
     category: "Loja de personalizados com ferramentas de criação",
     year: "2026",
@@ -1111,550 +1635,6 @@ export const projects: Project[] = [
       { title: "Criador de caixinhas", body: "Escolhe o modelo (clássica, gaveta, maleta e outros), coloca as medidas do produto e a caixinha aparece planificada, com cada aba medida.", image: "/projetos/nexus-print/f-caixinhas.webp" },
       { title: "Topo de bolo", body: "Vitrine de topos recortados e impressos por tema da festa, com nome e idade, e pedido do modelo personalizado direto pela conversa.", image: "/projetos/nexus-print/f-topo-de-bolo.webp" },
       { title: "Montador de Funko", body: "O boneco é montado em 3D, etapa por etapa: corpo, cabelo, óculos, barba, roupa e acessório, com a prévia girando na tela e o preço fixo no fim.", image: "/projetos/nexus-print/f-funko.webp" },
-    ],
-  },
-  {
-    slug: "arise",
-    index: "05",
-    title: "Arise",
-    category: "Sistema pessoal de produtividade",
-    year: "2026",
-    description:
-      "O sistema que organiza a minha vida inteira num lugar só: tarefas, notas no estilo Notion, finanças, treino com nível e XP, estoque de casa, estudos, jogos e hardware.",
-    href: "https://sistema-liard-two.vercel.app",
-    tags: ["Next.js", "Supabase", "TypeScript"],
-    tint: "#e5e7eb",
-    cover: {
-      src: "/projetos/arise/cover.webp",
-      alt: "Início do Arise no tema escuro, com tarefas, agenda e metas num painel (dados fictícios)",
-    },
-    overview: [
-      "Eu usava seis aplicativos diferentes para tarefas, notas, gastos, treino e estudos, e nenhum conversava com o outro. O Arise junta tudo num sistema só, feito sob medida para a minha rotina.",
-      "Cada área é um módulo: tarefas por categoria, editor de notas em blocos, finanças com projeção, academia com nível e XP inspirada em Solo Leveling, estoque da casa por código de barras, vocabulário de inglês, jogos platinados e o inventário do PC.",
-      "A tela inicial cruza tudo num resumo do dia. O acesso é trancado só para mim, e o banco fica fechado para o público.",
-    ],
-    highlights: [
-      { title: "Um painel para o dia", body: "Tarefas, agenda, finanças e treino aparecem juntos na tela inicial." },
-      { title: "Treino que vira jogo", body: "A academia sobe de nível com XP, com agenda semanal e presets de exercício." },
-      { title: "Feito para uso real", body: "Uso todo dia, e cada módulo nasceu de uma necessidade que outro app não resolvia." },
-    ],
-    facts: [
-      { label: "Papel", value: "Produto, design e implementação" },
-      { label: "Contexto", value: "Projeto pessoal, uso diário" },
-      { label: "Stack", value: "Next.js · TypeScript · Supabase" },
-      { label: "Estado", value: "Em uso, acesso restrito" },
-    ],
-    gallery: [
-      { src: "/projetos/arise/shot-1.webp", alt: "Jogos platinados, com filtros e busca" },
-      { src: "/projetos/arise/shot-2.webp", alt: "Hardware do PC e o teste de requisitos de jogos" },
-      { src: "/projetos/arise/shot-3.webp", alt: "Estudos de inglês com vocabulário e frases de exemplo" },
-      { src: "/projetos/arise/shot-4.webp", alt: "Tarefas por categoria com o nível do perfil" },
-    ],
-  },
-  {
-    slug: "agente-de-manuais",
-    index: "06",
-    title: "Agente de Manuais",
-    category: "Pipeline de manuais técnicos com IA",
-    year: "2026",
-    description:
-      "Recebe o manual do fabricante em chinês ou inglês e devolve o manual da Bannerjet em PDF: traduzido, organizado no padrão da marca e pronto para a Central e para a Jet IA.",
-    tags: ["IA", "PDF", "Documentação"],
-    tint: "#ffffff",
-    cover: {
-      src: "/projetos/agente-de-manuais/cover.webp",
-      alt: "Manual técnico gerado pelo Agente de Manuais, aberto em livro 3D na Central Técnica",
-    },
-    overview: [
-      "Os manuais que chegam dos fabricantes vêm em chinês ou num inglês difícil, cada um num formato. Diagramar um manual da Bannerjet a partir disso levava dias por equipamento.",
-      "O agente lê o manual inteiro, traduz para o português, organiza nas seções do padrão (especificações, segurança, instalação, operação, manutenção, problemas e garantia) e devolve só o conteúdo, em JSON. Um modelo fixo transforma isso no PDF com a cara da marca.",
-      "O mesmo texto vai para a Central Técnica, onde o manual abre como livro, e para a base da Jet IA, que passa a responder sobre aquele equipamento.",
-    ],
-    highlights: [
-      { title: "Conteúdo separado do visual", body: "O agente não diagrama: devolve o conteúdo, e o modelo garante que todo manual sai igual." },
-      { title: "Do fabricante ao PDF", body: "Tradução, organização e imagens do manual original, sem montar página por página." },
-      { title: "Alimenta a Jet IA", body: "Cada manual novo vira conhecimento que a IA usa para responder clientes." },
-    ],
-    facts: [
-      { label: "Papel", value: "Prompts, modelo e pipeline" },
-      { label: "Contexto", value: "Documentação técnica da Bannerjet" },
-      { label: "Stack", value: "Claude Code · Python · HTML · CSS" },
-      { label: "Estado", value: "Em uso no dia a dia" },
-    ],
-    gallery: [],
-  },
-  {
-    slug: "bannerjet-academy",
-    index: "07",
-    title: "Bannerjet Academy",
-    category: "Plataforma de cursos com prova e certificado",
-    year: "2026",
-    description:
-      "Os cursos da Bannerjet por linha de equipamento: módulos em vídeo, prova no fim de cada módulo e certificado no fim do curso, com o mesmo login do ERP e da Central.",
-    href: "https://bj-academy-bannerjet.vercel.app/",
-    tags: ["Cursos", "Provas", "Supabase"],
-    tint: "#ffffff",
-    cover: {
-      src: "/projetos/bannerjet-academy/cover.webp",
-      alt: "Certificado de conclusão emitido pela Bannerjet Academy depois da avaliação do módulo",
-    },
-    overview: [
-      "O treinamento dos técnicos e dos clientes acontecia de boca em boca, e cada um aprendia de um jeito. A Academy transformou isso em trilha: módulos em vídeo por equipamento, prova e certificado.",
-      "As 570 questões das provas saíram da base de conhecimento da Jet IA e passaram por revisão antes de ir ao ar. O mesmo conhecimento que responde cliente no WhatsApp agora treina gente.",
-      "A plataforma usa o mesmo banco e o mesmo login do ERP e da Central Técnica, então quem já trabalha nos sistemas entra nos cursos sem cadastro novo.",
-    ],
-    highlights: [
-      { title: "Prova em cada módulo", body: "570 questões, corrigidas no servidor para ninguém ver o gabarito no navegador." },
-      { title: "Certificado no fim", body: "O curso concluído gera o certificado do aluno." },
-      { title: "Um login para tudo", body: "ERP, Central Técnica e Academy dividem o mesmo banco e a mesma conta." },
-    ],
-    facts: [
-      { label: "Papel", value: "Projeto, conteúdo e implementação" },
-      { label: "Contexto", value: "Treinamento da Bannerjet" },
-      { label: "Stack", value: "HTML · CSS · JavaScript · Supabase" },
-      { label: "Estado", value: "No ar" },
-    ],
-    gallery: [
-      { src: "/projetos/bannerjet-academy/shot-1.webp", alt: "Chatbot de treinamento entregando um módulo no WhatsApp" },
-      { src: "/projetos/bannerjet-academy/shot-2.webp", alt: "Aula em vídeo de um curso, com a trilha de módulos ao lado" },
-    ],
-  },
-  {
-    slug: "otaku-mind",
-    index: "08",
-    title: "Otaku Mind",
-    category: "Agentes de IA para produção de vídeos curtos",
-    year: "2026",
-    description:
-      "Time de cinco agentes do Claude Code que leva um tema de anime até o Short pronto: tendência, roteiro, revisão, título e edição em Remotion.",
-    href: "https://www.youtube.com/@OtakuMindBR",
-    tags: ["Claude Code", "Remotion", "Agentes de IA"],
-    tint: "#8b5cf6",
-    cover: {
-      src: "/projetos/otaku-mind/cover.webp",
-      alt: "Canal Otaku Mind com os Shorts de anime produzidos pelo time de agentes",
-    },
-    overview: [
-      "Manter um canal de Shorts exige o mesmo ciclo toda semana: achar o tema, escrever, revisar, nomear e editar. Feito à mão, o gargalo vira a edição.",
-      "O projeto divide o ciclo entre cinco agentes. O trend-scout acha o tema em alta, o script-writer escreve e o script-reviewer revisa, o viral-titles gera título, descrição e tags, e o video-editor monta o vídeo no Remotion. Dois comandos, /generate-short e /edit-short, amarram as etapas.",
-      "A voz continua sendo minha: eu gravo o áudio, e o editor cuida do resto, com um registro dos erros que não podem se repetir.",
-    ],
-    highlights: [
-      { title: "Um agente por etapa", body: "Pesquisa, roteiro, revisão, título e edição ficam separados, cada um com suas regras." },
-      { title: "Edição em código", body: "O vídeo é montado em Remotion a partir do áudio gravado, com render e conferência." },
-      { title: "Memória do que deu errado", body: "Receitas aprovadas e uma lista de erros para nunca repetir guiam cada lote novo." },
-    ],
-    facts: [
-      { label: "Papel", value: "Desenho do fluxo, agentes e edição" },
-      { label: "Contexto", value: "Projeto pessoal, canal no YouTube" },
-      { label: "Stack", value: "Claude Code · Remotion · React · Node" },
-      { label: "Estado", value: "Em produção, evoluindo" },
-    ],
-    gallery: [
-      { src: "/projetos/otaku-mind/shot-1.webp", alt: "Página de Shorts do canal Otaku Mind, com os vídeos produzidos pelos agentes" },
-    ],
-  },
-  {
-    slug: "atomai",
-    index: "09",
-    title: "Atomai",
-    category: "Plataforma SaaS de chatbot com IA",
-    year: "2026",
-    description:
-      "Plataforma SaaS de chatbots com IA especializada: integração com a Gemini API, painel administrativo e uma interface dark pensada para uso prolongado.",
-    href: "https://atomai-saas.vercel.app/",
-    tags: ["Gemini API", "SaaS", "Painel admin"],
-    tint: "#6d5cff",
-    cover: {
-      src: "/projetos/atomai/cover.webp",
-      alt: "Tela de chat do AtomAI, com a pergunta \"Como posso te ajudar?\" e os atalhos por tipo de problema",
-    },
-    overview: [
-      "O AtomAI é uma plataforma de atendimento em que cada bot é especialista em um nicho, em vez de um assistente genérico tentando responder tudo. Quem chega escolhe o tipo de problema, seja hardware, software ou periférico, e cai no agente treinado para ele.",
-      "Além da conversa, o produto tem o lado de dentro: painel com o volume de tickets em tempo real, desempenho por agente, gestão da equipe de bots, planos e checkout. É o recorte completo de um SaaS, do login à cobrança.",
-      "A interface é escura por decisão de uso: é uma ferramenta de trabalho, aberta o dia inteiro, e o contraste alto cansa em jornada longa.",
-    ],
-    highlights: [
-      {
-        title: "Agentes por especialidade",
-        body: "Cada bot cobre um domínio e tem status próprio. A triagem acontece antes da conversa, não no meio dela.",
-      },
-      {
-        title: "Painel com os números do atendimento",
-        body: "Tickets totais, agentes ativos, tempo médio de resposta e resolvidos no dia, com a curva dos últimos sete dias.",
-      },
-      {
-        title: "Gemini API por trás",
-        body: "As respostas vêm da Gemini, com a especialização definida por agente.",
-      },
-    ],
-    facts: [
-      { label: "Papel", value: "Produto, interface e integração" },
-      { label: "Contexto", value: "Projeto de TCC" },
-      { label: "Stack", value: "HTML · CSS · JavaScript · Gemini API" },
-      { label: "Estado", value: "Em desenvolvimento" },
-    ],
-    gallery: [
-      {
-        src: "/projetos/atomai/shot-1.webp",
-        alt: "Dashboard do AtomAI com os indicadores de tickets, agentes ativos e tempo médio",
-      },
-      {
-        src: "/projetos/atomai/shot-2.webp",
-        alt: "Tela de triagem do AtomAI: hardware, software ou periférico",
-      },
-      {
-        src: "/projetos/atomai/shot-3.webp",
-        alt: "Tela de gerenciamento de agentes, com especialidade, status e tickets resolvidos",
-      },
-      {
-        src: "/projetos/atomai/shot-4.webp",
-        alt: "Tela de planos do AtomAI, com os níveis de assinatura",
-      },
-    ],
-  },
-  {
-    slug: "hortifacil",
-    index: "10",
-    title: "HortiFácil",
-    category: "E-commerce de hortifruti",
-    year: "2026",
-    description:
-      "Loja de hortifruti com catálogo animado em parallax, carrinho, pedidos e um painel de administração para cadastrar e editar produtos.",
-    href: "https://hortifacil.vercel.app",
-    tags: ["Next.js", "Supabase", "GSAP"],
-    tint: "#4d9a4a",
-    cover: {
-      src: "/projetos/hortifacil/cover.webp",
-      alt: "Home do HortiFácil com folhas em camadas e o catálogo de frutas e verduras",
-    },
-    overview: [
-      "Vender produto fresco online pede uma vitrine que passe frescor e um fluxo de compra curto. Um catálogo genérico em lista não conta nada do que o cliente vai receber.",
-      "O HortiFácil abre com uma home de folhas em camadas que se movem com a rolagem e o mouse, e leva o visitante direto ao catálogo, ao carrinho e ao pedido. Os dados vêm do Supabase, e sem o banco configurado o sistema roda em modo demonstração.",
-      "Do lado do dono da loja, um painel de administração permite criar, editar e remover produtos sem mexer em código.",
-    ],
-    highlights: [
-      { title: "Vitrine com profundidade", body: "Três camadas de folhas reagem à rolagem e ao mouse e dão personalidade à primeira tela." },
-      { title: "Painel de administração", body: "Cadastro, edição e exclusão de produtos por uma área protegida por login." },
-      { title: "Roda mesmo sem banco", body: "Sem o Supabase configurado, o catálogo usa dados de exemplo e o fluxo de compra é simulado." },
-    ],
-    facts: [
-      { label: "Papel", value: "Produto, design e implementação" },
-      { label: "Contexto", value: "Projeto pessoal, loja fictícia" },
-      { label: "Stack", value: "Next.js · TypeScript · Tailwind · GSAP · Supabase" },
-      { label: "Estado", value: "No ar" },
-    ],
-    gallery: [
-      { src: "/projetos/hortifacil/shot-1.webp", alt: "Home com as folhas em parallax" },
-      { src: "/projetos/hortifacil/shot-2.webp", alt: "Catálogo de produtos com filtro por categoria" },
-      { src: "/projetos/hortifacil/shot-3.webp", alt: "Carrinho com itens adicionados" },
-      { src: "/projetos/hortifacil/shot-4.webp", alt: "Tela de entrada que dá acesso ao painel de administração" },
-    ],
-  },
-  {
-    slug: "achei-montador",
-    index: "11",
-    title: "Achei Montador",
-    category: "Site institucional de serviço de montagem",
-    year: "2026",
-    description:
-      "Site institucional de uma rede de montadores com duas páginas, uma para quem comprou o móvel e outra para lojas, as duas convertendo no WhatsApp.",
-    tags: ["Next.js", "Tailwind", "Motion"],
-    tint: "#f59e0b",
-    cover: {
-      src: "/projetos/achei-montador/cover.webp",
-      alt: "Home do Achei Montador com o banner animado e o botão de WhatsApp",
-    },
-    overview: [
-      "A empresa fala com dois públicos que querem coisas diferentes: o cliente que acabou de comprar um móvel e a loja que quer a rede montando para ela. Uma página só confunde os dois.",
-      "O site separa as conversas. A home é para o consumidor, com banner animado, serviços e passo a passo. A página de parcerias é para o varejo, com o desafio, a solução, a tecnologia e o QR Code na embalagem. Um botão no cabeçalho leva de uma para a outra.",
-      "As duas terminam no mesmo ponto: um contato direto pelo WhatsApp.",
-    ],
-    highlights: [
-      { title: "Dois públicos, duas páginas", body: "Consumidor e varejo recebem mensagens diferentes, sem dividir a mesma tela." },
-      { title: "Conversão no WhatsApp", body: "Todos os chamados levam ao mesmo canal de atendimento." },
-      { title: "Estático e rápido", body: "Next.js exportado como site estático, com todo o texto num único arquivo de conteúdo." },
-    ],
-    facts: [
-      { label: "Papel", value: "Design e implementação" },
-      { label: "Contexto", value: "Site institucional, versão para aprovação" },
-      { label: "Stack", value: "Next.js · React · TypeScript · Tailwind · Motion" },
-      { label: "Estado", value: "No ar, em aprovação" },
-    ],
-    gallery: [
-      { src: "/projetos/achei-montador/shot-1.webp", alt: "Topo da home com o banner animado" },
-      { src: "/projetos/achei-montador/shot-2.webp", alt: "Seção de serviços da página do consumidor" },
-      { src: "/projetos/achei-montador/shot-3.webp", alt: "Topo da página de parcerias para o varejo" },
-      { src: "/projetos/achei-montador/shot-4.webp", alt: "Seção do QR Code na embalagem" },
-    ],
-  },
-  {
-    slug: "copos-laser",
-    index: "12",
-    title: "Gravura · Copos Laser",
-    category: "Visualizador 3D de gravação a laser",
-    year: "2026",
-    description:
-      "Copo térmico em 3D com a gravação a fibra laser simulada no navegador: a arte vira máscara de inox escovado sobre pintura fosca, dá a volta de 360° e sai como PNG pronto para o laser.",
-    href: "https://copos-laser.vercel.app",
-    tags: ["Three.js", "model-viewer", "Fibra laser"],
-    tint: "#9ca3af",
-    cover: {
-      src: "/projetos/copos-laser/cover.webp",
-      alt: "Copo térmico preto em 3D com uma arte gravada a laser, ao lado da grade de artes",
-    },
-    overview: [
-      "Quem compra um copo gravado a laser quer ver o resultado antes de a máquina ligar. A gravação a fibra tira a tinta e deixa o inox aparecer, e isso é difícil de imaginar olhando só para a arte em preto e branco.",
-      "O site resolve isso em 3D: a arte vira uma máscara que decide, ponto a ponto, onde fica a pintura fosca e onde aparece o aço escovado, com brilho e rugosidade diferentes. A gravação dá a volta inteira no copo, e dá para girar com o dedo ou o mouse.",
-      "O visitante também pode mandar a própria arte, escrever um texto e baixar o arquivo do laser em PNG a 400 dpi, já na medida real do copo.",
-    ],
-    highlights: [
-      { title: "Inox e tinta de verdade", body: "Três mapas gerados num canvas (cor, metal e rugosidade, relevo) fazem o laser parecer laser, sem foto pronta." },
-      { title: "Volta de 360°", body: "A arte é medida em milímetros na volta real do copo e gira junto com o modelo." },
-      { title: "Arquivo pronto para a máquina", body: "O download sai em preto e branco, a 400 dpi e no tamanho físico da área gravada." },
-    ],
-    facts: [
-      { label: "Papel", value: "Produto, 3D e implementação" },
-      { label: "Contexto", value: "Projeto pessoal" },
-      { label: "Stack", value: "Vite · JavaScript · model-viewer · GSAP" },
-      { label: "Estado", value: "No ar" },
-    ],
-    gallery: [
-      { src: "/projetos/copos-laser/shot-1.webp", alt: "Troca de arte: a nova gravação aparece no copo 3D" },
-      { src: "/projetos/copos-laser/shot-2.webp", alt: "O segundo modelo, o copo quencher, com a mesma arte" },
-      { src: "/projetos/copos-laser/shot-3.webp", alt: "Estúdio com a arte enviada pelo visitante e o texto gravado" },
-      { src: "/projetos/copos-laser/shot-4.webp", alt: "Copo girando com a arte nova, antes do download para o laser" },
-    ],
-  },
-  {
-    slug: "latinhas-3d",
-    index: "13",
-    title: "Latinha 3D",
-    category: "Visualizador 3D de rótulos de lata",
-    year: "2026",
-    description:
-      "Lata de alumínio em 3D com rótulos panorâmicos que dão a volta inteira, gotas de condensação e um estúdio para aplicar o próprio rótulo e baixar o arquivo de impressão.",
-    href: "https://latinhas-3d.vercel.app",
-    tags: ["Three.js", "Canvas", "Rótulos"],
-    tint: "#f97316",
-    cover: {
-      src: "/projetos/latinhas-3d/cover.webp",
-      alt: "Lata 3D com um rótulo ilustrado e a grade de temas ao lado",
-    },
-    overview: [
-      "Um rótulo de lata é uma imagem panorâmica: ele só faz sentido quando dá a volta. Ver o arquivo plano não mostra onde a arte quebra, onde o texto some na curva nem como a lata fica na prateleira.",
-      "A Latinha 3D monta a lata na hora, com o rótulo gerado num canvas, metal nas bordas e gotas de condensação por cima. Cada tema é um rótulo de volta inteira, e a lata gira para mostrar o lado de trás.",
-      "No estúdio, quem visita aplica o próprio rótulo, ajusta na lata e baixa o PNG da volta inteira para imprimir.",
-    ],
-    highlights: [
-      { title: "Rótulo de volta inteira", body: "Cada tema é um panorama 2:1 aplicado em 360°, como o rótulo de verdade." },
-      { title: "Acabamento de lata gelada", body: "Alumínio nas bordas e gotas de condensação deixam a lata com cara de produto." },
-      { title: "Do 3D para a gráfica", body: "O estúdio devolve o rótulo em PNG na medida da lata, pronto para imprimir." },
-    ],
-    facts: [
-      { label: "Papel", value: "Produto, 3D e implementação" },
-      { label: "Contexto", value: "Projeto pessoal" },
-      { label: "Stack", value: "Vite · JavaScript · model-viewer" },
-      { label: "Estado", value: "No ar" },
-    ],
-    gallery: [
-      { src: "/projetos/latinhas-3d/shot-1.webp", alt: "Troca de tema: o rótulo novo aparece na lata 3D" },
-      { src: "/projetos/latinhas-3d/shot-2.webp", alt: "Outro tema, com a lata girada" },
-      { src: "/projetos/latinhas-3d/shot-3.webp", alt: "Estúdio com o rótulo enviado pelo visitante" },
-      { src: "/projetos/latinhas-3d/shot-4.webp", alt: "A lata com o rótulo novo, antes do download para impressão" },
-    ],
-  },
-  {
-    slug: "campro-a3-pro",
-    index: "14",
-    title: "Campro A3 Pro",
-    category: "Portal de pós-venda e licenciamento",
-    year: "2026",
-    description:
-      "Cada equipamento vendido ganha um link permanente pela sua licença, com instalador, manuais e vídeo. Substituiu o envio manual de arquivos a cada venda.",
-    href: "https://bannerjet.com.br/produtos/a3-pro-hibrida/1981.html",
-    tags: ["React 18", "TypeScript", "Roteamento por licença"],
-    tint: "#8b5cf6",
-    cover: {
-      src: "/projetos/campro-a3-pro/cover.webp",
-      alt: "Portal da Campro A3 Pro Híbrida mostrando a licença 1981 e os acessos a software e manuais",
-    },
-    overview: [
-      "Toda venda de equipamento terminava do mesmo jeito: alguém do suporte juntava instalador, manuais e vídeo e mandava por e-mail ou WhatsApp. Um por um, sempre igual, e sempre sujeito a mandar a versão errada.",
-      "O portal troca esse ritual por um link permanente. A licença do equipamento vira a rota: quem abre o link cai direto na página da própria máquina, com o software, a documentação e o vídeo correspondentes.",
-      "Como o endereço é fixo, ele continua valendo depois da venda: quando o cliente formatar o computador daqui a um ano, o material ainda está lá, atualizado.",
-    ],
-    highlights: [
-      {
-        title: "A licença é a rota",
-        body: "Cada equipamento tem seu endereço, e o conteúdo vem da licença que abriu a página.",
-      },
-      {
-        title: "Um link no lugar do envio manual",
-        body: "Instalador, manuais e vídeo no mesmo lugar, sempre na versão corrente.",
-      },
-      {
-        title: "Vale depois da venda",
-        body: "O link é permanente: serve para a instalação e para toda reinstalação que vier depois.",
-      },
-    ],
-    facts: [
-      { label: "Papel", value: "Projeto e implementação" },
-      { label: "Contexto", value: "Pós-venda da Bannerjet" },
-      { label: "Stack", value: "React 18 · TypeScript" },
-      { label: "Estado", value: "Concluído, no ar" },
-    ],
-    gallery: [
-      {
-        src: "/projetos/campro-a3-pro/shot-1.webp",
-        alt: "Cartões de download do software, manuais e vídeo do equipamento",
-      },
-      {
-        src: "/projetos/campro-a3-pro/shot-2.webp",
-        alt: "Seção de documentação da Campro A3 Pro",
-      },
-      {
-        src: "/projetos/campro-a3-pro/shot-3.webp",
-        alt: "Instruções de instalação no portal da licença",
-      },
-      {
-        src: "/projetos/campro-a3-pro/shot-4.webp",
-        alt: "Rodapé do portal, com o contato do suporte técnico",
-      },
-    ],
-  },
-  {
-    slug: "print-your-toy",
-    index: "15",
-    title: "Print Your Toy",
-    category: "Jogo no Roblox",
-    year: "2026",
-    description:
-      "Meu jogo no Roblox: o jogador monta a própria fábrica de bonecos, imprime, coleciona e vende no marketplace do jogo.",
-    href: "https://www.roblox.com/discover/?Keyword=Print%20Your%20Toy",
-    tags: ["Roblox Studio", "Luau", "Game design"],
-    tint: "#38bdf8",
-    cover: {
-      src: "/projetos/print-your-toy/cover.webp",
-      alt: "Capa do jogo Print Your Toy",
-    },
-    /* A capa é PROVISÓRIA: o Erick gerou a capa oficial no Magnific e ela
-       não estava nesta conta. Trocar `public/projetos/print-your-toy/cover.webp`
-       e colocar o link do jogo em `href` quando ele mandar. */
-    overview: [
-      "Print Your Toy é o meu jogo no Roblox. A ideia é simples de explicar e divertida de jogar: você começa com uma impressora e um terreno vazio e constrói a sua própria fábrica de bonecos.",
-      "Cada boneco impresso entra no inventário. Dá para colecionar, montar a sua loja e anunciar os bonecos para outros jogadores no marketplace do jogo.",
-      "A interface, os ícones e a arte foram criados com IA e montados no Roblox Studio.",
-    ],
-    highlights: [
-      { title: "Fábrica que cresce", body: "Impressoras, terreno e loja evoluem conforme o jogador vende." },
-      { title: "Coleção e raridade", body: "Bonecos com raridade, inventário e vitrine própria." },
-      { title: "Marketplace entre jogadores", body: "Cada um anuncia e vende os bonecos que já tem." },
-    ],
-    facts: [
-      { label: "Papel", value: "Game design, arte e programação" },
-      { label: "Contexto", value: "Projeto pessoal" },
-      { label: "Stack", value: "Roblox Studio · Luau" },
-      { label: "Estado", value: "Em desenvolvimento" },
-    ],
-    gallery: [],
-  },
-  {
-    slug: "lummier-studio",
-    index: "16",
-    title: "Lummier Studio",
-    category: "Site e sistema para studio de beleza",
-    year: "2026",
-    description:
-      "Site de um studio de beleza com página própria para cada profissional e uma área interna onde a equipe agenda clientes, chama de volta quem sumiu e acompanha o faturamento.",
-    href: "https://lummier-studio.vercel.app",
-    tags: ["React", "TypeScript", "Supabase"],
-    tint: "#d98aa7",
-    cover: {
-      src: "/projetos/lummier-studio/cover.webp",
-      alt: "Home do Lummier Studio com o destaque dos resultados e o botão de agendar",
-    },
-    overview: [
-      "Para um negócio local de beleza, o site precisa vender o serviço pela imagem e tirar o atrito do agendamento. Formulário longo faz o cliente desistir.",
-      "O site mostra os resultados do studio, a equipe com uma página para cada profissional (bio, serviços e preços), avaliações em esteira e o ranking dos serviços mais contratados. O botão de WhatsApp fica fixo na tela, e o cliente marca o horário em um toque.",
-      "Por trás do site, cada profissional entra na sua área: agenda da semana com os horários livres, cadastro de clientes, catálogo de serviços editável (é o mesmo que aparece no site) e uma lista de retorno que se monta sozinha com quem não volta há 14 dias, com a mensagem de WhatsApp pronta. A dona do studio vê ainda o painel do mês (faturamento, serviços, ranking das profissionais, aluguel das colaboradoras) e o calendário das contas do salão.",
-      "Nasceu como portfólio de uma nail designer e evoluiu para o sistema do studio inteiro.",
-    ],
-    highlights: [
-      { title: "Agendamento sem formulário", body: "O botão fixo de WhatsApp leva direto à conversa, de qualquer ponto da página." },
-      { title: "Uma página por profissional", body: "Cada especialista tem bio, serviços, preços e galeria próprios." },
-      { title: "Retorno de clientes automático", body: "A lista de quem sumiu se monta a partir da agenda, com a mensagem de WhatsApp pronta para enviar." },
-      { title: "Faturamento sem planilha", body: "O painel do mês soma sozinho os atendimentos das profissionais e o aluguel das colaboradoras." },
-    ],
-    facts: [
-      { label: "Papel", value: "Design, conteúdo e implementação" },
-      { label: "Contexto", value: "Site e sistema para cliente, negócio local" },
-      { label: "Stack", value: "React · TypeScript · Vite · Supabase" },
-      { label: "Estado", value: "No ar" },
-    ],
-    gallery: [
-      { src: "/projetos/lummier-studio/shot-1.webp", alt: "Topo da home com as estatísticas do studio" },
-      { src: "/projetos/lummier-studio/shot-2.webp", alt: "Seção da equipe com um card por profissional" },
-      { src: "/projetos/lummier-studio/shot-3.webp", alt: "Avaliações em esteira e ranking de serviços" },
-      { src: "/projetos/lummier-studio/shot-4.webp", alt: "Página de uma profissional com bio, serviços e preços" },
-    ],
-  },
-  {
-    slug: "apenas-um-escritor",
-    index: "17",
-    title: "Apenas Um Escritor",
-    category: "Site com efeito parallax",
-    year: "2025",
-    description:
-      "Estudo do efeito parallax e da ilusão de ótica que ele cria. Foi o projeto onde a vontade de trabalhar com movimento começou.",
-    tags: ["Parallax", "HTML", "CSS"],
-    tint: "#7c3aed",
-    cover: {
-      src: "/projetos/apenas-um-escritor/cover.webp",
-      alt: "Abertura de Apenas Um Escritor, com o título sobre fundo preto e o texto começando abaixo",
-    },
-    overview: [
-      "Um texto e um efeito. O parallax deixa camadas correrem em velocidades diferentes e o olho lê isso como profundidade: a página tem duas dimensões, mas não parece ter.",
-      "Foi o experimento onde ficou claro que interface podia ser mais que layout. Tudo que veio depois começou aqui: as revelações no scroll, o vídeo do hero e a cena 3D deste portfólio.",
-      "O projeto é de 2025 e continua no ar do jeito que foi feito. Ele não envelheceu bem por acaso: é o registro de onde a coisa começou.",
-    ],
-    highlights: [
-      {
-        title: "Profundidade sem 3D",
-        body: "Camadas em velocidades diferentes bastam para o olho ler distância.",
-      },
-      {
-        title: "O texto conduz",
-        body: "O efeito serve à leitura, marcando o ritmo de cada trecho.",
-      },
-      {
-        title: "O ponto de partida",
-        body: "O primeiro projeto em que movimento virou parte do conteúdo, e não enfeite.",
-      },
-    ],
-    facts: [
-      { label: "Papel", value: "Design e implementação" },
-      { label: "Contexto", value: "Estudo pessoal" },
-      { label: "Stack", value: "HTML · CSS" },
-      { label: "Estado", value: "Concluído, no ar" },
-    ],
-    gallery: [
-      {
-        src: "/projetos/apenas-um-escritor/shot-1.webp",
-        alt: "Primeira camada do parallax, com a imagem de fundo e o texto por cima",
-      },
-      {
-        src: "/projetos/apenas-um-escritor/shot-2.webp",
-        alt: "Transição entre blocos de texto durante a rolagem",
-      },
-      {
-        src: "/projetos/apenas-um-escritor/shot-3.webp",
-        alt: "Camada intermediária do efeito, com a imagem correndo mais devagar que o texto",
-      },
-      {
-        src: "/projetos/apenas-um-escritor/shot-4.webp",
-        alt: "Encerramento do texto, na última camada da página",
-      },
     ],
   },
   {
@@ -1716,41 +1696,61 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "go-yeti",
+    slug: "apenas-um-escritor",
     index: "19",
-    title: "Go Yeti",
-    category: "Quadro de tarefas gamificado para crianças",
-    year: "2026",
+    title: "Apenas Um Escritor",
+    category: "Site com efeito parallax",
+    year: "2025",
     description:
-      "Um quadro de missões para crianças com o Floco, um ursinho polar que reage a tudo: tapa os olhos na senha, comemora cada missão cumprida e muda a cor do app inteiro.",
-    href: "https://go-yeti.vercel.app",
-    tags: ["React", "Tailwind", "Microinterações"],
-    tint: "#81d4fa",
+      "Estudo do efeito parallax e da ilusão de ótica que ele cria. Foi o projeto onde a vontade de trabalhar com movimento começou.",
+    tags: ["Parallax", "HTML", "CSS"],
+    tint: "#7c3aed",
     cover: {
-      src: "/projetos/go-yeti/cover.webp",
-      alt: "Tela de login com o Floco espiando entre as patas enquanto a senha aparece",
+      src: "/projetos/apenas-um-escritor/cover.webp",
+      alt: "Abertura de Apenas Um Escritor, com o título sobre fundo preto e o texto começando abaixo",
     },
     overview: [
-      "O Go Yeti nasceu como estudo de microinteração: um login em que o mascote acompanha o que a pessoa faz. O Floco segue o mouse com os olhos, anda o olhar junto com o nome digitado, tapa os olhos quando a senha entra e espia entre as patas se ela for mostrada.",
-      "Depois do login, as tarefas de casa viram missões num quadro de três colunas. Cada missão terminada vale estrelas, solta confete e sobe o nível, e o Floco ganha cachecol, gorro e coroa conforme a criança avança.",
-      "Clicando no Floco, a criança abre o próprio perfil: nome, idade, telefone do responsável e a cor do fundo, que muda o tema do app inteiro. Tudo fica guardado só no navegador, sem conta e sem servidor.",
+      "Um texto e um efeito. O parallax deixa camadas correrem em velocidades diferentes e o olho lê isso como profundidade: a página tem duas dimensões, mas não parece ter.",
+      "Foi o experimento onde ficou claro que interface podia ser mais que layout. Tudo que veio depois começou aqui: as revelações no scroll, o vídeo do hero e a cena 3D deste portfólio.",
+      "O projeto é de 2025 e continua no ar do jeito que foi feito. Ele não envelheceu bem por acaso: é o registro de onde a coisa começou.",
     ],
     highlights: [
-      { title: "Um mascote que reage", body: "Dez expressões ligadas ao que a criança faz: olhar, tapar os olhos, espiar, sorrir, comemorar, ficar triste e até dormir." },
-      { title: "Tarefa vira jogo", body: "Estrelas, níveis, sequência de dias e oito conquistas transformam a rotina em progresso visível." },
-      { title: "Feito para criança e para os pais", body: "Botões grandes, ícones no lugar de texto e um tema de cor escolhido pela própria criança." },
+      {
+        title: "Profundidade sem 3D",
+        body: "Camadas em velocidades diferentes bastam para o olho ler distância.",
+      },
+      {
+        title: "O texto conduz",
+        body: "O efeito serve à leitura, marcando o ritmo de cada trecho.",
+      },
+      {
+        title: "O ponto de partida",
+        body: "O primeiro projeto em que movimento virou parte do conteúdo, e não enfeite.",
+      },
     ],
     facts: [
-      { label: "Papel", value: "Design, ilustração e implementação" },
-      { label: "Contexto", value: "Projeto pessoal, estudo de microinteração" },
-      { label: "Stack", value: "React · Vite · Tailwind" },
-      { label: "Estado", value: "No ar" },
+      { label: "Papel", value: "Design e implementação" },
+      { label: "Contexto", value: "Estudo pessoal" },
+      { label: "Stack", value: "HTML · CSS" },
+      { label: "Estado", value: "Concluído, no ar" },
     ],
     gallery: [
-      { src: "/projetos/go-yeti/shot-1.webp", alt: "Missão cumprida: confete no quadro e as estrelas somando no topo" },
-      { src: "/projetos/go-yeti/shot-2.webp", alt: "Criando uma missão nova com desenho, estrelas e cor" },
-      { src: "/projetos/go-yeti/shot-3.webp", alt: "Perfil aberto pelo Floco, com o tema rosa aplicado ao app inteiro" },
-      { src: "/projetos/go-yeti/shot-4.webp", alt: "A mesma tela no computador e no celular" },
+      {
+        src: "/projetos/apenas-um-escritor/shot-1.webp",
+        alt: "Primeira camada do parallax, com a imagem de fundo e o texto por cima",
+      },
+      {
+        src: "/projetos/apenas-um-escritor/shot-2.webp",
+        alt: "Transição entre blocos de texto durante a rolagem",
+      },
+      {
+        src: "/projetos/apenas-um-escritor/shot-3.webp",
+        alt: "Camada intermediária do efeito, com a imagem correndo mais devagar que o texto",
+      },
+      {
+        src: "/projetos/apenas-um-escritor/shot-4.webp",
+        alt: "Encerramento do texto, na última camada da página",
+      },
     ],
   },
 ];
@@ -2430,7 +2430,7 @@ export const projectsSection = {
   carouselLabel: "Projetos",
   /* Linha sob o título e dica de rolagem da faixa horizontal. */
   intro:
-    "Do maior para o menor: os sistemas que eu criei na Bannerjet e os meus " +
+    "Do mais recente para o mais antigo: os sistemas que eu criei na Bannerjet e os meus " +
     "projetos pessoais, do 3D no navegador a sistemas completos com banco de dados.",
   scrollHint: "Role para ver todos",
   cta: "Ver projeto",

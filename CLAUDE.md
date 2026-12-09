@@ -214,6 +214,14 @@ nunca aplicam e o componente sai claro.
   ele: "não precisa ser svg, coloca só com o fundo branco". Ficou o JPEG original com o azul de fora do círculo virado
   branco, ampliado 2x.
 
+## Ordem dos projetos: do MAIS RECENTE para o MAIS ANTIGO (09/12/2026)
+
+Pedido do Erick: "os mais recentes vem primeiro e os mais antigos por último". Substitui o "do maior para o menor" de 27/11.
+A data de cada um é o "feito em" de `arise/scripts/linkedin-posts.py`. Hoje: Go Yeti (dez), Print Your Toy, Copos Laser, Latinha 3D (nov),
+Arise, Academy (set), Achei Montador, HortiFácil, Agente de Manuais, Otaku Mind (ago), ERP (jul), Jet IA, Campro A3, Atomai (jun),
+Lummier, Central Técnica, Nexus Print (mai), Mugiwaras (2023), Apenas Um Escritor (2022). Projeto novo entra no TOPO, com `index`
+renumerado, e o `content-en.ts` na mesma ordem (mescla por índice).
+
 ## Rodada de 27/11/2026 (tarde)
 
 - **Projetos: Bannerjet de volta, do MAIOR para o MENOR** (pedido dele: "todos os projetos que eu criei na
