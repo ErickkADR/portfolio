@@ -1715,6 +1715,44 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "go-yeti",
+    index: "19",
+    title: "Go Yeti",
+    category: "Quadro de tarefas gamificado para crianças",
+    year: "2026",
+    description:
+      "Um quadro de missões para crianças com o Floco, um ursinho polar que reage a tudo: tapa os olhos na senha, comemora cada missão cumprida e muda a cor do app inteiro.",
+    href: "https://go-yeti.vercel.app",
+    tags: ["React", "Tailwind", "Microinterações"],
+    tint: "#81d4fa",
+    cover: {
+      src: "/projetos/go-yeti/cover.webp",
+      alt: "Tela de login com o Floco espiando entre as patas enquanto a senha aparece",
+    },
+    overview: [
+      "O Go Yeti nasceu como estudo de microinteração: um login em que o mascote acompanha o que a pessoa faz. O Floco segue o mouse com os olhos, anda o olhar junto com o nome digitado, tapa os olhos quando a senha entra e espia entre as patas se ela for mostrada.",
+      "Depois do login, as tarefas de casa viram missões num quadro de três colunas. Cada missão terminada vale estrelas, solta confete e sobe o nível, e o Floco ganha cachecol, gorro e coroa conforme a criança avança.",
+      "Clicando no Floco, a criança abre o próprio perfil: nome, idade, telefone do responsável e a cor do fundo, que muda o tema do app inteiro. Tudo fica guardado só no navegador, sem conta e sem servidor.",
+    ],
+    highlights: [
+      { title: "Um mascote que reage", body: "Dez expressões ligadas ao que a criança faz: olhar, tapar os olhos, espiar, sorrir, comemorar, ficar triste e até dormir." },
+      { title: "Tarefa vira jogo", body: "Estrelas, níveis, sequência de dias e oito conquistas transformam a rotina em progresso visível." },
+      { title: "Feito para criança e para os pais", body: "Botões grandes, ícones no lugar de texto e um tema de cor escolhido pela própria criança." },
+    ],
+    facts: [
+      { label: "Papel", value: "Design, ilustração e implementação" },
+      { label: "Contexto", value: "Projeto pessoal, estudo de microinteração" },
+      { label: "Stack", value: "React · Vite · Tailwind" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/go-yeti/shot-1.webp", alt: "Missão cumprida: confete no quadro e as estrelas somando no topo" },
+      { src: "/projetos/go-yeti/shot-2.webp", alt: "Criando uma missão nova com desenho, estrelas e cor" },
+      { src: "/projetos/go-yeti/shot-3.webp", alt: "Perfil aberto pelo Floco, com o tema rosa aplicado ao app inteiro" },
+      { src: "/projetos/go-yeti/shot-4.webp", alt: "A mesma tela no computador e no celular" },
+    ],
+  },
 ];
 
 /* Página de projeto: rótulos e textos fixos. */

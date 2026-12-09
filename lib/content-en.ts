@@ -962,6 +962,28 @@ export const conteudoEn: Profundo<Conteudo> = {
         { label: "Status", value: "Finished" },
       ],
     },
+    {
+      category: "Gamified task board for kids",
+      description:
+        "A mission board for kids with Floco, a polar bear cub that reacts to everything: it covers its eyes at the password, celebrates every finished mission and changes the colour of the whole app.",
+      cover: { alt: "Login screen with Floco peeking between its paws while the password is shown" },
+      overview: [
+        "Go Yeti started as a micro-interaction study: a login where the mascot follows what you do. Floco tracks the mouse with its eyes, moves its gaze along with the name being typed, covers its eyes when the password goes in and peeks between its paws if you show it.",
+        "After login, chores become missions on a three-column board. Each finished mission is worth stars, throws confetti and raises the level, and Floco earns a scarf, a hat and a crown as the child moves forward.",
+        "Clicking Floco opens the child's own profile: name, age, a guardian's phone and the background colour, which changes the theme of the whole app. Everything stays in the browser, with no account and no server.",
+      ],
+      highlights: [
+        { title: "A mascot that reacts", body: "Ten expressions tied to what the child does: looking, covering its eyes, peeking, smiling, celebrating, getting sad and even falling asleep." },
+        { title: "Chores become a game", body: "Stars, levels, day streaks and eight achievements turn the routine into visible progress." },
+        { title: "Made for kids and parents", body: "Big buttons, icons instead of text and a colour theme picked by the child." },
+      ],
+      facts: [
+        { label: "Role", value: "Design, illustration and implementation" },
+        { label: "Context", value: "Personal project, micro-interaction study" },
+        { label: "Stack", value: "React · Vite · Tailwind" },
+        { label: "Status", value: "Live" },
+      ],
+    },
   ],
 
   stack: {
