@@ -511,8 +511,8 @@ recomendação" do LinkedIn, que devolve o texto pronto para colar.
 
 Uma escolha de redação que vale revisão dele: **Davis Alves** tem um título enorme (ITIL
 Expert, PMP, CEH, CHFI, DPO, ex-CNPD…) e no cartão cabe uma linha, então ficou
-"Presidente · APDADOS". O **Marden** se apresenta como "Founder of Bannerjet International", e
-é assim que o cartão diz.
+"Presidente · APDADOS". O cartão do **Marden** ("Founder of Bannerjet International") foi
+**removido em 11/12/2026 a pedido do Erick**, em PT e EN; a foto `public/recomendacoes/marden-roberto.jpg` ficou no repo, sem uso.
 
 **As fotos são recorte MANUAL, com FOLGA.** A primeira leva ficou apertada no rosto e, dentro da
 máscara circular do cartão, cabelo e queixo encostavam na borda: ele reportou como "zoom errado".

@@ -743,9 +743,9 @@ export type Recomendacao = {
   org?: string;
   /* A LINHA DO CARGO COMO A PESSOA SE APRESENTA, em uma frase corrida.
 
-     Substitui o `role · org` no cartão. Existe porque o Marden se
-     denomina "Founder of Bannerjet International", e o Erick pediu os
-     cinco cartões nessa mesma vibe: título escrito por extenso, no
+     Substitui o `role · org` no cartão. Nasceu do cartão do Marden
+     ("Founder of Bannerjet International", removido em 11/12/2026), e o
+     Erick pediu os cartões nessa mesma vibe: título escrito por extenso, no
      idioma e na forma que a própria pessoa usa, em vez de dois campos
      colados por um ponto.
 
@@ -760,29 +760,16 @@ export type Recomendacao = {
 };
 
 /* A ORDEM É A ORDEM DE EXIBIÇÃO, e foi definida por ele:
-   Marden, Davis, Leandro, Rene, Victor, Guilherme, Artur.
+   Davis, Leandro, Rene, Victor, Guilherme, Artur.
 
-   Não é alfabética nem cronológica: abre pelo dono da empresa e pelo nome
-   de maior peso institucional, e o Artur fecha. Mexer aqui muda a esteira
+   Não é alfabética nem cronológica: abre pelo nome de maior peso
+   institucional, e o Artur fecha. (O Marden saiu em 11/12/2026, a pedido
+   do Erick.) Mexer aqui muda a esteira
    na hora.
 
    ⚠️ Se um dia houver tradução destes textos em `content-en.ts`, a mescla
    é POR ÍNDICE: reordenar aqui exige reordenar lá. */
 const recomendacaoItens: Recomendacao[] = [
-  {
-    quote:
-      "O Erick chegou como técnico e saiu construindo ferramenta. Ele mapeou o " +
-      "nosso suporte inteiro, mostrou onde o tempo estava indo embora e depois " +
-      "resolveu: hoje metade do atendimento remoto passa por IA antes de chegar " +
-      "num técnico. Não foi ninguém que pediu, foi ele que viu.",
-    name: "Marden Roberto",
-    /* Como ele se apresenta. */
-    role: "Founder",
-    org: "Bannerjet International",
-    headline: "Founder of Bannerjet International",
-    avatar: "marden-roberto",
-    rascunho: true,
-  },
   {
     quote:
       "O Erick coordena o Comitê StarTech na APDADOS com uma organização que a " +

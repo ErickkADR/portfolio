@@ -1183,21 +1183,13 @@ export const conteudoEn: Profundo<Conteudo> = {
     ],
   },
 
-  /* A ordem é a mesma do content.ts: Marden, Davis, Leandro, Rene, Victor,
+  /* A ordem é a mesma do content.ts: Davis, Leandro, Rene, Victor,
      Guilherme, Artur. Mescla por índice — reordenar lá exige reordenar aqui. */
   recomendacoes: {
     label: "Recommendations",
     title: "What people say about me",
     intro: "People I have worked with: managers, professors and committee peers.",
     items: [
-      {
-        quote:
-          "Erick came in as a technician and ended up building tools. He mapped our " +
-          "entire support process, showed where the time was going and then solved " +
-          "it: today half of remote support goes through AI before it reaches a " +
-          "technician. Nobody asked him to. He saw it.",
-        headline: "Founder of Bannerjet International",
-      },
       {
         quote:
           "Erick coordinates the StarTech Committee at APDADOS with a level of " +
