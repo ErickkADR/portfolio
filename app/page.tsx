@@ -59,7 +59,7 @@ export default function Home() {
         <Feitos media={midiaFeitos} capas={capasFeitos} />
         <Metricas />
         <Career capas={capasCarreira} videos={videosCarreira} />
-        <Projects videos={videosDasCapas(projects.map((p) => p.slug))} />
+        <Projects videos={videosDasCapas(projects.filter((p) => !p.oculto).map((p) => p.slug))} />
         {/* A recomendação vem logo depois dos projetos: é a validação de
             terceiro para o que a pessoa acabou de ver. Some sozinha
             enquanto a lista estiver vazia. */}

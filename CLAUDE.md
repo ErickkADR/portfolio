@@ -159,6 +159,11 @@ nunca aplicam e o componente sai claro.
   laudos_gerados). Os antigos 50%/65%/200+ eram estimativa e saíram. Tabelas vazias que NÃO servem
   de número: quiz_attempts, pecas, estoque_pecas, tecnicos, atendimentos. O contador do
   `Metricas.tsx` aceita ponto de milhar ("19.188").
+- **Projeto oculto = `oculto: true` no item do `content.ts`** (11/12/2026, Print Your Toy, "oculta temporariamente"). Some do
+  card, da contagem, da página (`generateStaticParams`) e do "próximo projeto"; os números são recalculados pela posição em
+  `soVisiveis` (lib/idioma.tsx), então não fica buraco. NÃO tirar o item do array: o content-en mescla por índice. Para voltar, apagar a linha.
+  Ordem visível hoje: Go Yeti, Copos, Latinha, Arise, Academy... (Latinha já vinha antes do Arise).
+- **Card da Academy** (11/12/2026): capa = vitrine da Linha A3 no celular (quadro do vídeo novo do Feito), não mais o certificado de desktop.
 - **Carreira: imagem em todo card**, de `public/carreira-capas/<slug>.webp` (16:9, 1280x720, recortada à mão).
   **Fotos reais desde 11/12/2026** (mandadas por ele): curso técnico (Jam Robótica), tráfego pago (turma; a placa
   Google Partner Premier fica só na galeria), Web Designer (print da home ATUAL do Achei Montador, servida do `out/` local,

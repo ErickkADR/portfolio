@@ -112,10 +112,22 @@ export function useIdioma() {
   return useContext(Contexto);
 }
 
-/* O conteúdo em inglês é montado uma vez, não a cada render. */
-const conteudoMesclado = mesclar(conteudoPt, conteudoEn) as Conteudo;
+/* Tira os projetos com `oculto` e renumera os que ficam. Roda DEPOIS da
+   mescla com o inglês, que é por índice e precisa do array inteiro. */
+function soVisiveis(c: Conteudo): Conteudo {
+  return {
+    ...c,
+    projects: c.projects
+      .filter((p) => !p.oculto)
+      .map((p, i) => ({ ...p, index: String(i + 1).padStart(2, "0") })),
+  };
+}
+
+/* O conteúdo é montado uma vez, não a cada render. */
+const conteudoPtVisivel = soVisiveis(conteudoPt);
+const conteudoMesclado = soVisiveis(mesclar(conteudoPt, conteudoEn) as Conteudo);
 
 export function useConteudo(): Conteudo {
   const { idioma } = useIdioma();
-  return idioma === "en" ? conteudoMesclado : conteudoPt;
+  return idioma === "en" ? conteudoMesclado : conteudoPtVisivel;
 }

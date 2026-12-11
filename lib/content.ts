@@ -875,7 +875,14 @@ export type Project = {
   /* Vira a rota /projetos/<slug>/ e o nome da pasta das imagens em
      public/projetos/<slug>/. Mudar o slug muda a URL da página. */
   slug: string;
+  /* O número que aparece no card e na página. É RECALCULADO pela posição
+     entre os visíveis (`useConteudo`, lib/idioma.tsx), então ocultar um
+     projeto não deixa buraco na contagem. */
   index: string;
+  /* Some do site (card, contagem, página) sem sair do array: a tradução
+     em content-en.ts mescla POR ÍNDICE, e tirar o item daqui desalinharia
+     todos os seguintes. Para voltar, é só apagar a linha. */
+  oculto?: boolean;
   title: string;
   category: string;
   year: string;
@@ -955,6 +962,8 @@ export const projects: Project[] = [
   {
     slug: "print-your-toy",
     index: "02",
+    /* Oculto temporariamente a pedido do Erick (11/12/2026). */
+    oculto: true,
     title: "Print Your Toy",
     category: "Jogo no Roblox",
     year: "2026",
@@ -1115,7 +1124,7 @@ export const projects: Project[] = [
     tint: "#ffffff",
     cover: {
       src: "/projetos/bannerjet-academy/cover.webp",
-      alt: "Certificado de conclusão emitido pela Bannerjet Academy depois da avaliação do módulo",
+      alt: "Vitrine da Bannerjet Academy no celular, com o curso da Linha A3",
     },
     overview: [
       "O treinamento dos técnicos e dos clientes acontecia de boca em boca, e cada um aprendia de um jeito. A Academy transformou isso em trilha: módulos em vídeo por equipamento, prova e certificado.",

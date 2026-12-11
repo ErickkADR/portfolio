@@ -24,7 +24,7 @@ import ProjetoView from "./view";
 type Params = { slug: string };
 
 export function generateStaticParams(): Params[] {
-  return projects.map((p) => ({ slug: p.slug }));
+  return projects.filter((p) => !p.oculto).map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({
@@ -53,7 +53,7 @@ export default async function ProjectPage({
   params: Promise<Params>;
 }) {
   const { slug } = await params;
-  if (!projects.some((p) => p.slug === slug)) notFound();
+  if (!projects.some((p) => p.slug === slug && !p.oculto)) notFound();
 
   /* As logos da parede de Stack, para a fileira de ferramentas do topo.
      `node:fs` só roda aqui, no servidor. */
