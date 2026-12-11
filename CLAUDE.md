@@ -159,8 +159,15 @@ nunca aplicam e o componente sai claro.
   laudos_gerados). Os antigos 50%/65%/200+ eram estimativa e saíram. Tabelas vazias que NÃO servem
   de número: quiz_attempts, pecas, estoque_pecas, tecnicos, atendimentos. O contador do
   `Metricas.tsx` aceita ponto de milhar ("19.188").
-- **Carreira: imagem em todo card**, de `public/carreira-capas/<slug>.webp`. **PROVISÓRIAS**
-  (prints de certificado/projeto), a pedido dele, só para ver o layout.
+- **Carreira: imagem em todo card**, de `public/carreira-capas/<slug>.webp` (16:9, 1280x720, recortada à mão).
+  **Fotos reais desde 11/12/2026** (mandadas por ele): curso técnico (Jam Robótica), tráfego pago (turma; a placa
+  Google Partner Premier fica só na galeria), Web Designer (print da home ATUAL do Achei Montador, servida do `out/` local,
+  que também virou a capa do projeto), assistente StarTech (CNPPD 2024 no palco), Técnico IGP (retrato na Bannerjet).
+  Ainda provisórias: primeiros certificados e coordenador StarTech (mesma imagem do assistente antiga).
+  **Vídeo no card:** `carreira-capas/<slug>.mp4` toca mudo em loop, com a `.webp` do slug como pôster
+  (`arquivoPorSlug(raiz, "video")`). Hoje só o Criador de Produto Técnico: a Jet IA 100 no celular (v5 de 11/12)
+  recortada em 16:9 sobre o branco do próprio vídeo. A versão vertical com som está na galeria da etapa.
+  Cada etapa com material tem a galeria em `public/carreira/<slug>/`.
 - **Projetos: só pessoais, em faixa horizontal presa ao scroll** (pin do ScrollTrigger, distância
   = largura da pista menos a janela). Central Técnica e Campro A3 saíram (são Bannerjet e já estão
   nos Feitos). Arise e Dispensa ficaram de fora: só têm tela de login / rodam local, sem tela
@@ -691,6 +698,9 @@ erp-assistencia-tecnica, erp-conferencia, erp-jet-ia-resultados, erp-supervisao-
   a galeria (2 colunas, 1 no celular). Sem a pasta, vale o `video` antigo do conteúdo. Copos e Latinha perderam o `demo.mp4`.
 - Os Feitos trocam o `.mp4` da pasta, mantendo o nome.
 - Recomprimir antes de publicar (crf 25, faststart, ~3 a 6 MB cada): o `.git` já tem 118 MB.
+- 11/12/2026: Feito `bannerjet-academy` ganhou a **Academy no celular** (v4 dos Stories de 10/12) como `01-academy-no-celular.mp4`,
+  em 16:9 (celular recortado sobre o branco do vídeo, com a música); o de desktop virou `02-`. O 1º vídeo é o que toca no card do
+  projeto. Capa = vitrine da Linha A3 (não usar quadro das avaliações: são fictícias).
 - 02/12/2026: Feito `tutoriais-narrados-ia` refeito (texto digitado igual à fala, 1080p60). Faltam 18 composições.
 - Vídeo antigo só sai do PC se o Erick pedir na conversa. Os antigos ficam em:
   - `~/Desktop/Feitos Bannerjet/`

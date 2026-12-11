@@ -29,9 +29,13 @@ type Props = {
      o layout antes de mandar as fotos reais. Para trocar, salve a foto
      com o MESMO nome (qualquer extensão de imagem) e apague a antiga. */
   capas: Record<string, string>;
+  /* slug → vídeo de `public/carreira-capas/<slug>.mp4` (11/12/2026: o
+     Criador de Produto Técnico mostra a Jet IA no WhatsApp). Toca mudo e
+     em loop; a imagem do mesmo slug vira o pôster. */
+  videos?: Record<string, string>;
 };
 
-export default function Career({ capas }: Props) {
+export default function Career({ capas, videos = {} }: Props) {
   const { career } = useConteudo();
   const ref = useRef<HTMLElement>(null);
   const trilhaRef = useRef<HTMLDivElement>(null);
@@ -182,7 +186,21 @@ export default function Career({ capas }: Props) {
                         : "lg:col-start-3"
                     }`}
                   >
-                    {capas[entry.slug] && (
+                    {videos[entry.slug] ? (
+                      <div className="-mx-7 -mt-7 mb-6 aspect-[16/9] overflow-hidden border-b border-bone/10 bg-ink-3">
+                        <video
+                          src={asset(videos[entry.slug])}
+                          poster={capas[entry.slug] ? asset(capas[entry.slug]) : undefined}
+                          autoPlay
+                          muted
+                          loop
+                          playsInline
+                          preload="metadata"
+                          aria-hidden="true"
+                          className="h-full w-full object-cover transition-transform duration-[1.2s] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
+                        />
+                      </div>
+                    ) : capas[entry.slug] && (
                       <div className="-mx-7 -mt-7 mb-6 aspect-[16/9] overflow-hidden border-b border-bone/10 bg-ink-3">
                         <img
                           src={asset(capas[entry.slug])}

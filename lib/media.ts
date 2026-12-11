@@ -103,7 +103,10 @@ export function mediaPorSlug(raiz: string): Record<string, MediaFile[]> {
 /* Mídia de uma pasta PLANA, um arquivo por slug:
      public/<raiz>/<slug>.jpg  →  { [slug]: "/<raiz>/<slug>.jpg" }
    É o formato dos certificados — um documento cada. */
-export function arquivoPorSlug(raiz: string): Record<string, string> {
+export function arquivoPorSlug(
+  raiz: string,
+  tipo: MediaKind = "image"
+): Record<string, string> {
   const base = join(process.cwd(), "public", raiz);
 
   let entradas: string[];
@@ -116,7 +119,7 @@ export function arquivoPorSlug(raiz: string): Record<string, string> {
   const mapa: Record<string, string> = {};
   for (const entrada of entradas) {
     const ext = extname(entrada).toLowerCase();
-    if (KIND[ext] !== "image") continue;
+    if (KIND[ext] !== tipo) continue;
     const slug = basename(entrada, ext);
     // O primeiro vence: não faz sentido ter duas imagens para o mesmo
     // certificado.

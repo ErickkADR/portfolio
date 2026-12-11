@@ -38,6 +38,9 @@ export default function Home() {
   const logosStack = arquivoPorSlug("stack");
   const logosFormacao = arquivoPorSlug("formacao");
   const capasCarreira = arquivoPorSlug("carreira-capas");
+  /* Vídeo de capa: `carreira-capas/<slug>.mp4` toca em loop no card, com a
+     imagem do mesmo slug como pôster. Hoje só o Criador de Produto Técnico. */
+  const videosCarreira = arquivoPorSlug("carreira-capas", "video");
   /* Fotos do Sobre, em ordem de nome (01-, 02-, 03-). */
   const fotosSobre = Object.entries(arquivoPorSlug("sobre"))
     .sort(([a], [b]) => a.localeCompare(b))
@@ -55,7 +58,7 @@ export default function Home() {
         <Sobre fotos={fotosSobre} />
         <Feitos media={midiaFeitos} capas={capasFeitos} />
         <Metricas />
-        <Career capas={capasCarreira} />
+        <Career capas={capasCarreira} videos={videosCarreira} />
         <Projects videos={videosDasCapas(projects.map((p) => p.slug))} />
         {/* A recomendação vem logo depois dos projetos: é a validação de
             terceiro para o que a pessoa acabou de ver. Some sozinha
