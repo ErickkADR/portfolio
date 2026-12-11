@@ -1036,46 +1036,8 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "latinhas-3d",
-    index: "04",
-    title: "Latinha 3D",
-    category: "Visualizador 3D de rótulos de lata",
-    year: "2026",
-    description:
-      "Lata de alumínio em 3D com rótulos panorâmicos que dão a volta inteira, gotas de condensação e um estúdio para aplicar o próprio rótulo e baixar o arquivo de impressão.",
-    href: "https://latinhas-3d.vercel.app",
-    tags: ["Three.js", "Canvas", "Rótulos"],
-    tint: "#f97316",
-    cover: {
-      src: "/projetos/latinhas-3d/cover.webp",
-      alt: "Lata 3D com um rótulo ilustrado e a grade de temas ao lado",
-    },
-    overview: [
-      "Um rótulo de lata é uma imagem panorâmica: ele só faz sentido quando dá a volta. Ver o arquivo plano não mostra onde a arte quebra, onde o texto some na curva nem como a lata fica na prateleira.",
-      "A Latinha 3D monta a lata na hora, com o rótulo gerado num canvas, metal nas bordas e gotas de condensação por cima. Cada tema é um rótulo de volta inteira, e a lata gira para mostrar o lado de trás.",
-      "No estúdio, quem visita aplica o próprio rótulo, ajusta na lata e baixa o PNG da volta inteira para imprimir.",
-    ],
-    highlights: [
-      { title: "Rótulo de volta inteira", body: "Cada tema é um panorama 2:1 aplicado em 360°, como o rótulo de verdade." },
-      { title: "Acabamento de lata gelada", body: "Alumínio nas bordas e gotas de condensação deixam a lata com cara de produto." },
-      { title: "Do 3D para a gráfica", body: "O estúdio devolve o rótulo em PNG na medida da lata, pronto para imprimir." },
-    ],
-    facts: [
-      { label: "Papel", value: "Produto, 3D e implementação" },
-      { label: "Contexto", value: "Projeto pessoal" },
-      { label: "Stack", value: "Vite · JavaScript · model-viewer" },
-      { label: "Estado", value: "No ar" },
-    ],
-    gallery: [
-      { src: "/projetos/latinhas-3d/shot-1.webp", alt: "Troca de tema: o rótulo novo aparece na lata 3D" },
-      { src: "/projetos/latinhas-3d/shot-2.webp", alt: "Outro tema, com a lata girada" },
-      { src: "/projetos/latinhas-3d/shot-3.webp", alt: "Estúdio com o rótulo enviado pelo visitante" },
-      { src: "/projetos/latinhas-3d/shot-4.webp", alt: "A lata com o rótulo novo, antes do download para impressão" },
-    ],
-  },
-  {
     slug: "arise",
-    index: "05",
+    index: "04",
     title: "Arise",
     category: "Sistema pessoal de produtividade",
     year: "2026",
@@ -1109,6 +1071,44 @@ export const projects: Project[] = [
       { src: "/projetos/arise/shot-2.webp", alt: "Hardware do PC e o teste de requisitos de jogos" },
       { src: "/projetos/arise/shot-3.webp", alt: "Estudos de inglês com vocabulário e frases de exemplo" },
       { src: "/projetos/arise/shot-4.webp", alt: "Tarefas por categoria com o nível do perfil" },
+    ],
+  },
+  {
+    slug: "latinhas-3d",
+    index: "05",
+    title: "Latinha 3D",
+    category: "Visualizador 3D de rótulos de lata",
+    year: "2026",
+    description:
+      "Lata de alumínio em 3D com rótulos panorâmicos que dão a volta inteira, gotas de condensação e um estúdio para aplicar o próprio rótulo e baixar o arquivo de impressão.",
+    href: "https://latinhas-3d.vercel.app",
+    tags: ["Three.js", "Canvas", "Rótulos"],
+    tint: "#f97316",
+    cover: {
+      src: "/projetos/latinhas-3d/cover.webp",
+      alt: "Lata 3D com um rótulo ilustrado e a grade de temas ao lado",
+    },
+    overview: [
+      "Um rótulo de lata é uma imagem panorâmica: ele só faz sentido quando dá a volta. Ver o arquivo plano não mostra onde a arte quebra, onde o texto some na curva nem como a lata fica na prateleira.",
+      "A Latinha 3D monta a lata na hora, com o rótulo gerado num canvas, metal nas bordas e gotas de condensação por cima. Cada tema é um rótulo de volta inteira, e a lata gira para mostrar o lado de trás.",
+      "No estúdio, quem visita aplica o próprio rótulo, ajusta na lata e baixa o PNG da volta inteira para imprimir.",
+    ],
+    highlights: [
+      { title: "Rótulo de volta inteira", body: "Cada tema é um panorama 2:1 aplicado em 360°, como o rótulo de verdade." },
+      { title: "Acabamento de lata gelada", body: "Alumínio nas bordas e gotas de condensação deixam a lata com cara de produto." },
+      { title: "Do 3D para a gráfica", body: "O estúdio devolve o rótulo em PNG na medida da lata, pronto para imprimir." },
+    ],
+    facts: [
+      { label: "Papel", value: "Produto, 3D e implementação" },
+      { label: "Contexto", value: "Projeto pessoal" },
+      { label: "Stack", value: "Vite · JavaScript · model-viewer" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/latinhas-3d/shot-1.webp", alt: "Troca de tema: o rótulo novo aparece na lata 3D" },
+      { src: "/projetos/latinhas-3d/shot-2.webp", alt: "Outro tema, com a lata girada" },
+      { src: "/projetos/latinhas-3d/shot-3.webp", alt: "Estúdio com o rótulo enviado pelo visitante" },
+      { src: "/projetos/latinhas-3d/shot-4.webp", alt: "A lata com o rótulo novo, antes do download para impressão" },
     ],
   },
   {

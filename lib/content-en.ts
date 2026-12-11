@@ -558,6 +558,27 @@ export const conteudoEn: Profundo<Conteudo> = {
       ],
     },
     {
+      category: "Personal productivity system",
+      description:
+        "The system that runs my whole life in one place: tasks, Notion-style notes, finances, workouts with levels and XP, home stock, studies, games and hardware.",
+      overview: [
+        "I used six different apps for tasks, notes, spending, workouts and studies, and none of them talked to each other. Arise brings everything into one system, built around my own routine.",
+        "Each area is a module: tasks by category, a block-based notes editor, finances with projections, a gym tracker with levels and XP inspired by Solo Leveling, home stock by barcode, English vocabulary, platinum games and my PC inventory.",
+        "The home screen ties it all into a daily summary. Access is locked to me only, and the database is closed to the public.",
+      ],
+      highlights: [
+        { title: "One panel for the day", body: "Tasks, calendar, finances and workouts show up together on the home screen." },
+        { title: "Workouts as a game", body: "The gym levels up with XP, a weekly schedule and exercise presets." },
+        { title: "Built for real use", body: "I use it every day, and each module came from a need no other app solved." },
+      ],
+      facts: [
+        { label: "Role", value: "Product, design and build" },
+        { label: "Context", value: "Personal project, daily use" },
+        { label: "Stack", value: "Next.js · TypeScript · Supabase" },
+        { label: "Status", value: "In use, restricted access" },
+      ],
+    },
+    {
       category: "3D can label viewer",
       description:
         "A 3D aluminium can with panoramic labels that wrap all the way around, condensation drops and a " +
@@ -577,27 +598,6 @@ export const conteudoEn: Profundo<Conteudo> = {
         { label: "Context", value: "Personal project" },
         { label: "Stack", value: "Vite · JavaScript · model-viewer" },
         { label: "Status", value: "Live" },
-      ],
-    },
-    {
-      category: "Personal productivity system",
-      description:
-        "The system that runs my whole life in one place: tasks, Notion-style notes, finances, workouts with levels and XP, home stock, studies, games and hardware.",
-      overview: [
-        "I used six different apps for tasks, notes, spending, workouts and studies, and none of them talked to each other. Arise brings everything into one system, built around my own routine.",
-        "Each area is a module: tasks by category, a block-based notes editor, finances with projections, a gym tracker with levels and XP inspired by Solo Leveling, home stock by barcode, English vocabulary, platinum games and my PC inventory.",
-        "The home screen ties it all into a daily summary. Access is locked to me only, and the database is closed to the public.",
-      ],
-      highlights: [
-        { title: "One panel for the day", body: "Tasks, calendar, finances and workouts show up together on the home screen." },
-        { title: "Workouts as a game", body: "The gym levels up with XP, a weekly schedule and exercise presets." },
-        { title: "Built for real use", body: "I use it every day, and each module came from a need no other app solved." },
-      ],
-      facts: [
-        { label: "Role", value: "Product, design and build" },
-        { label: "Context", value: "Personal project, daily use" },
-        { label: "Stack", value: "Next.js · TypeScript · Supabase" },
-        { label: "Status", value: "In use, restricted access" },
       ],
     },
     {
