@@ -772,10 +772,10 @@ export type Recomendacao = {
 const recomendacaoItens: Recomendacao[] = [
   {
     quote:
-      "O Erick coordena o Comitê StarTech na APDADOS com uma organização que a " +
+      "O Erick coordenou o Comitê StarTech na APDADOS com uma organização que a " +
       "maioria dos profissionais sêniores não tem: reunião com pauta, material " +
       "revisado, pesquisa de segurança da informação entregue. Num comitê " +
-      "voluntário, isso é o que separa boa intenção de resultado.",
+      "voluntário, foi isso que separou boa intenção de resultado.",
     name: "Davis Alves",
     role: "Presidente",
     org: "APDADOS",
@@ -802,7 +802,7 @@ const recomendacaoItens: Recomendacao[] = [
   {
     quote:
       "Acompanhei o Erick na graduação em Análise e Desenvolvimento de Sistemas. " +
-      "É o aluno que não espera a ementa para aprender: chegava com projeto " +
+      "Era o aluno que não esperava a ementa para aprender: chegava com projeto " +
       "rodando, feito por conta própria, e com pergunta que ia além da aula. " +
       "Vai longe, e não por causa do diploma.",
     name: "Rene Ignacio",

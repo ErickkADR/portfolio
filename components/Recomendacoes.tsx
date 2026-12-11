@@ -157,7 +157,10 @@ export default function Recomendacoes() {
       {/* A esteira sangra além da coluna de leitura de propósito: é ela que
           faz o movimento parecer contínuo, e o degradê nas duas pontas dá o
           corte em vez de a borda do `.shell`. */}
-      <CardMarquee itens={itens} className="mt-16" />
+      {/* 70s: agora a trilha percorre um conjunto inteiro (~2.700px) por
+          volta, não meia tela; com os 34s de antes ela correria rápido
+          demais para ler. */}
+      <CardMarquee itens={itens} className="mt-16" segundos={70} />
     </section>
   );
 }

@@ -1192,10 +1192,10 @@ export const conteudoEn: Profundo<Conteudo> = {
     items: [
       {
         quote:
-          "Erick coordinates the StarTech Committee at APDADOS with a level of " +
+          "Erick coordinated the StarTech Committee at APDADOS with a level of " +
           "organisation most senior professionals do not have: meetings with an " +
           "agenda, reviewed material, information security research delivered. In a " +
-          "volunteer committee, that is what separates good intentions from results.",
+          "volunteer committee, that is what separated good intentions from results.",
         headline: "President of APDADOS and former CNPD member",
       },
       {
@@ -1209,8 +1209,8 @@ export const conteudoEn: Profundo<Conteudo> = {
       },
       {
         quote:
-          "I followed Erick through the Systems Analysis and Development degree. He is " +
-          "the student who does not wait for the syllabus to learn: he would show up " +
+          "I followed Erick through the Systems Analysis and Development degree. He was " +
+          "the student who did not wait for the syllabus to learn: he would show up " +
           "with a project already running, built on his own, and with questions that " +
           "went beyond the class. He will go far, and not because of the diploma.",
         headline: "ADS course coordinator at Universidade Paulista",

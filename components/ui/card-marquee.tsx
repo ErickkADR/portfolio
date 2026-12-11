@@ -53,7 +53,13 @@ function Fileira({
   itens: CardMarqueeItem[];
   segundos?: number;
 }) {
-  /* A lista duplicada é o que permite o laço: quando a trilha andou
+  /* `w-max` NA TRILHA (11/12/2026, "carrossel buga"): com `min-w-[200%]`
+     a trilha, que é bloco, ficava com a largura da TELA (390px no
+     celular, 1440 no desktop) e não a do conteúdo (4 a 5 mil px). O
+     `translateX(-50%)` andava só meia tela e voltava ao início: um pulo a
+     cada volta. Com `w-max` a metade é exatamente um conjunto de cartões.
+
+     A lista duplicada é o que permite o laço: quando a trilha andou
      metade da própria largura, o segundo conjunto está exatamente onde o
      primeiro começou. */
   const dobrado = useMemo(() => [...itens, ...itens], [itens]);
@@ -66,7 +72,7 @@ function Fileira({
       />
 
       <div
-        className="esteira-trilha flex min-w-[200%] py-3"
+        className="esteira-trilha flex w-max py-3"
         style={{ ["--esteira-dur" as string]: `${segundos}s` }}
       >
         {dobrado.map((item, i) => (
