@@ -506,7 +506,7 @@ o componente só monta 600px antes da seção, o `frameloop` desliga quando a se
 um meridiano pontilhado gira no lugar dele enquanto nada disso terminou — um buraco de 38rem sem
 explicação é o que faz parecer que não carregou.
 
-## Recomendações: os cinco textos são RASCUNHO (19/08/2026)
+## Recomendações: os textos são RASCUNHO (19/08/2026; hoje são seis cartões)
 
 O bloco era vazio de propósito, e a razão continua valendo: citação inventada atribuída a
 alguém real é endosso fabricado, e dois dos cinco não são da empresa (Rene é da UNIP, Davis é
@@ -525,6 +525,12 @@ Uma escolha de redação que vale revisão dele: **Davis Alves** tem um título 
 Expert, PMP, CEH, CHFI, DPO, ex-CNPD…) e no cartão cabe uma linha, então ficou
 "Presidente · APDADOS". O cartão do **Marden** ("Founder of Bannerjet International") foi
 **removido em 11/12/2026 a pedido do Erick**, em PT e EN; a foto `public/recomendacoes/marden-roberto.jpg` ficou no repo, sem uso.
+Ordem hoje: Davis, Leandro, Rene, Victor, Guilherme, Artur.
+
+**O Erick NÃO é mais coordenador do Comitê StarTech** (avisou em 11/12/2026). Por isso os textos do **Davis** ("coordenou",
+"foi isso que separou") e do **Rene** ("Era o aluno que não esperava") estão no passado, em PT e EN. Texto novo que cite o
+comitê fala no passado. **Pendente:** o card "Coordenador do Comitê StarTech" da Carreira ainda diz "jun de 2025 — agora" e
+"Coordeno": esperando ele dizer o mês em que saiu.
 
 **As fotos são recorte MANUAL, com FOLGA.** A primeira leva ficou apertada no rosto e, dentro da
 máscara circular do cartão, cabelo e queixo encostavam na borda: ele reportou como "zoom errado".
@@ -560,6 +566,12 @@ alinhado.
 
 ## A esteira das Recomendações (`components/ui/card-marquee.tsx`)
 
+> **A trilha é `w-max`, nunca `min-w-[200%]`** (corrigido em 11/12/2026, ele reportou "carrossel buga"). Com `min-w-[200%]`
+> a trilha ficava com a largura da TELA (390 / 1440 px) e não a do conteúdo (4 a 5 mil px): o `translateX(-50%)` andava meia
+> tela e voltava ao começo, um pulo a cada volta. Com `w-max` a metade é um conjunto inteiro de cartões, e a volta é 70 s
+> (`segundos={70}` no `Recomendacoes.tsx`; com os 34 s antigos ela correria rápido demais). Teste que prova a emenda:
+> pausar a animação e comparar o `left` do 1º cartão em `currentTime = 0` com o do 1º cartão da 2ª metade no fim (iguais).
+
 Adaptado de um componente de marquee de cards que ele trouxe, em 19/08/2026. Cinco mudanças
 obrigatórias em relação ao original, todas comentadas no arquivo:
 
@@ -575,10 +587,7 @@ obrigatórias em relação ao original, todas comentadas no arquivo:
    impede a leitura de quem se interessou. Em movimento reduzido a animação para e a fileira
    vira faixa arrastável — desligar sem isso esconderia para sempre os cartões que não couberam.
 
-Ela divide em duas fileiras só com **seis itens ou mais**; com cinco, duas fileiras mostrariam o
-mesmo cartão ao mesmo tempo. Com os sete de hoje ela está em duas fileiras, em sentidos opostos,
-que é o formato original. A ordem do `content.ts` define quem cai em qual: os quatro da Bannerjet
-na de cima, os três de fora na de baixo. O `cards.tsx` que veio junto (grid "Latest Blog") não foi usado:
+**Uma fileira só**, a pedido dele (a de duas fileiras em sentidos opostos está no histórico do git). O `cards.tsx` que veio junto (grid "Latest Blog") não foi usado:
 é outro componente, não tem relação com a seção.
 
 **Os cartões são BRANCOS, no formato de um post do X** (a pedido dele, 19/08/2026): avatar, nome
