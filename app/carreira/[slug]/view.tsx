@@ -7,6 +7,7 @@ import RevealText from "@/components/RevealText";
 import FadeIn from "@/components/FadeIn";
 import SubpageNav from "@/components/SubpageNav";
 import CareerMedia from "@/components/CareerMedia";
+import CareerExtras from "@/components/CareerExtras";
 
 /* ============================================================
    Página de uma etapa da carreira: a parte que roda no cliente.
@@ -102,6 +103,8 @@ export default function CarreiraView({
             </FadeIn>
           </section>
         )}
+
+        <CareerExtras conversas={entry.conversas} audios={entry.audios} />
 
         <section className="border-t border-bone/10 py-24 sm:py-32">
           <div className="shell shell-narrow">

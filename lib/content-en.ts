@@ -19,9 +19,11 @@ import type { Conteudo } from "./content";
 type Profundo<T> = {
   [K in keyof T]?: T[K] extends readonly (infer U)[]
     ? Profundo<U>[]
-    : T[K] extends object
-      ? Profundo<T[K]>
-      : T[K];
+    : NonNullable<T[K]> extends readonly (infer U)[]
+      ? Profundo<U>[]
+      : NonNullable<T[K]> extends object
+        ? Profundo<NonNullable<T[K]>>
+        : T[K];
 };
 
 export const conteudoEn: Profundo<Conteudo> = {
@@ -1153,6 +1155,26 @@ export const conteudoEn: Profundo<Conteudo> = {
           "Networks, maintenance and hardware configuration on one side; CorelDRAW, Photoshop, SignMaster and CameraCut on the other.",
           "Cutting and contour files have to come out precise, and that is where most tickets begin. Watching the same problem come back is what led to the idea of documenting everything.",
         ],
+        audios: {
+          label: "Customer feedback",
+          title: "What customers say about the support",
+          intro:
+            "Voice messages customers sent to the support WhatsApp after being helped (in Portuguese).",
+          items: [
+            {
+              caption:
+                "A customer thanks the technician for being on time and says the machine is now 90% better.",
+            },
+            {
+              caption:
+                "A customer thanks us for the training material and the support, calling it the best investment they made.",
+            },
+            {
+              caption:
+                "A customer praises how easily the technician explains the machine.",
+            },
+          ],
+        },
       },
       {
         period: "Jun 2025 — now",
@@ -1179,6 +1201,22 @@ export const conteudoEn: Profundo<Conteudo> = {
           "The turning point came from a concrete failure: technicians spent more time repeating the same explanation than solving the problem. I mapped the whole support process in a 584-element flowchart and produced the videos, but only when I swapped my own narration for AI did the team start watching. The friction was not the content, it was the format.",
           "None of this was in the job description. I came in as a technician, built the tools because I was the one feeling the problem, and the role was created afterwards, on top of what was already running.",
         ],
+        conversas: {
+          label: "Jet IA",
+          title: "Support cases solved without a technician",
+          intro:
+            "Real conversations from the support WhatsApp, 2 to 12 December 2026, in Portuguese. Jet IA answered on its own, nobody from the team stepped in and the customer confirmed it was solved. Customer names and phone numbers are blurred.",
+          statText:
+            "conversations in 11 days ended with Jet IA alone, 6 with the customer confirming in writing",
+          items: [
+            { caption: "Plotter that would not connect: Wi-Fi setup and a step-by-step video. \"SOLVED THANKS\"." },
+            { caption: "Maximum cutting width of the D48, answered right away. \"That's all\"." },
+            { caption: "Corel plugin on the V24: licence, steps and manual. \"Perfect, thank you\"." },
+            { caption: "A3 Pro Hybrid not feeding: three adjustments and the right video. \"The problem was solved\"." },
+            { caption: "Corel plugin gone from the V48: full reinstall. \"That was all for now\"." },
+            { caption: "PNG contour in CameraCut, step by step. Rated Excellent in the satisfaction survey." },
+          ],
+        },
       },
     ],
   },

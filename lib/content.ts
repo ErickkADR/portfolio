@@ -1914,6 +1914,24 @@ export type CareerEntry = {
   tags: string[];
   /* Texto extra que só aparece na página da etapa. */
   detail?: string[];
+  /* Prova da etapa, acima do Material (14/12/2026). Arquivos em
+     public/carreira-extras/<slug>/, FORA de public/carreira/ para não
+     repetir na galeria do Material. Nenhum nome ou telefone de cliente:
+     os prints já vêm borrados e as legendas não citam ninguém. */
+  conversas?: {
+    label: string;
+    title: string;
+    intro: string;
+    stat: string;
+    statText: string;
+    items: { src: string; caption: string }[];
+  };
+  audios?: {
+    label: string;
+    title: string;
+    intro: string;
+    items: { src: string; caption: string }[];
+  };
 };
 
 /* O `body` de cada etapa é deliberadamente curto — uma ou duas frases.
@@ -1996,6 +2014,31 @@ const careerEntries: CareerEntry[] = [
       "Redes, manutenção e configuração de hardware de um lado; CorelDRAW, Photoshop, SignMaster e CameraCut do outro.",
       "Os arquivos de corte e contorno precisam sair com precisão, e é aí que a maioria dos chamados começa. Foi vendo o mesmo problema voltar que nasceu a ideia de documentar tudo.",
     ],
+    /* Áudios mandados por clientes no WhatsApp do suporte (dez/2026). Só o
+       som: os vídeos originais mostravam a tela da Callbell. */
+    audios: {
+      label: "Feedback de clientes",
+      title: "O que os clientes dizem do suporte",
+      intro:
+        "Áudios que clientes mandaram no WhatsApp do suporte depois do atendimento.",
+      items: [
+        {
+          src: "/carreira-extras/bannerjet-tecnico/feedback-cliente-01.mp3",
+          caption:
+            "Cliente agradece o técnico por cumprir o horário combinado e conta que a máquina ficou 90% melhor.",
+        },
+        {
+          src: "/carreira-extras/bannerjet-tecnico/feedback-cliente-02.mp3",
+          caption:
+            "Cliente agradece pelo material didático e pelo suporte, e chama de o melhor investimento que fez.",
+        },
+        {
+          src: "/carreira-extras/bannerjet-tecnico/feedback-cliente-03.mp3",
+          caption:
+            "Cliente elogia a facilidade com que o técnico explica o equipamento.",
+        },
+      ],
+    },
   },
   {
     slug: "apdados-coordenador",
@@ -2026,6 +2069,44 @@ const careerEntries: CareerEntry[] = [
       "A virada veio de uma falha concreta: os técnicos gastavam mais tempo repetindo a mesma explicação do que resolvendo o problema. Mapeei o suporte inteiro num fluxograma de 584 elementos e produzi os vídeos, mas só quando troquei a minha narração por IA o time passou a assistir. O atrito não era o conteúdo, era o formato.",
       "Nada disso estava na descrição da vaga. Entrei como técnico, construí as ferramentas porque eu era quem sentia o problema, e o cargo foi criado depois, em cima do que já estava rodando.",
     ],
+    /* Conversas reais da Callbell de 02 a 12/12/2026, conferidas uma a uma:
+       só a Jet IA respondeu e o cliente confirmou por escrito. Contagem de
+       DOCUMENTOS/Resultados Area Tecnica 2026/portfolio-entrega/LEIA-ME.md. */
+    conversas: {
+      label: "Jet IA",
+      title: "Atendimentos resolvidos sem técnico",
+      intro:
+        "Conversas reais do WhatsApp do suporte, de 2 a 12 de dezembro de 2026. A Jet IA respondeu sozinha, ninguém da equipe entrou e o cliente confirmou que resolveu. Nome e telefone dos clientes estão borrados.",
+      stat: "42",
+      statText:
+        "conversas em 11 dias terminaram só com a Jet IA, 6 com confirmação escrita do cliente",
+      items: [
+        {
+          src: "/carreira-extras/bannerjet-produto-tecnico/01-conexao.webp",
+          caption: "Plotter que não conectava: configuração do Wi-Fi e vídeo do passo a passo. \"RESOLVIDO OBRIGADO\".",
+        },
+        {
+          src: "/carreira-extras/bannerjet-produto-tecnico/02-d48-medida.webp",
+          caption: "Medida máxima de corte da D48, respondida na hora. \"Só isso mesmo\".",
+        },
+        {
+          src: "/carreira-extras/bannerjet-produto-tecnico/03-v24-plugin.webp",
+          caption: "Plugin do Corel na V24: licença, passo a passo e manual. \"Perfeito obrigada\".",
+        },
+        {
+          src: "/carreira-extras/bannerjet-produto-tecnico/04-hybrid-tracionamento.webp",
+          caption: "A3 Pro Hybrid sem tracionar: três ajustes e o vídeo certo. \"O problema foi resolvido\".",
+        },
+        {
+          src: "/carreira-extras/bannerjet-produto-tecnico/05-v48-plugin.webp",
+          caption: "Plugin do Corel que sumiu na V48: reinstalação completa. \"Por enquanto era apenas isso mesmo\".",
+        },
+        {
+          src: "/carreira-extras/bannerjet-produto-tecnico/06-contorno-png.webp",
+          caption: "Contorno de PNG no CameraCut, passo a passo. Nota Ótima na pesquisa de satisfação.",
+        },
+      ],
+    },
   },
 ];
 

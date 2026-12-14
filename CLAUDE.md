@@ -226,6 +226,16 @@ nunca aplicam e o componente sai claro.
   ele: "não precisa ser svg, coloca só com o fundo branco". Ficou o JPEG original com o azul de fora do círculo virado
   branco, ampliado 2x.
 
+## Prova nas etapas da carreira (14/12/2026)
+
+`CareerEntry` aceita `conversas` (número grande + prints) e `audios` (player + uma frase), mostrados ACIMA do Material
+por `components/CareerExtras.tsx`. Arquivos em `public/carreira-extras/<slug>/`, FORA de `public/carreira/` para não
+repetir na galeria. Hoje: Criador de Produto Técnico com 6 prints da Jet IA ("42 conversas em 11 dias...") e Técnico IGP
+com 3 áudios de feedback. **Nenhum nome ou telefone de cliente**: prints já borrados, legenda sem nome. Print alto abre
+numa camada que rola (`data-lenis-prevent`), não no `MediaViewer`, que encolheria até ficar ilegível. O `Profundo` do
+content-en passou a tratar campo opcional (antes exigia o objeto inteiro em inglês). Origem do material:
+`DOCUMENTOS/Resultados Area Tecnica 2026/portfolio-entrega/`.
+
 ## Ordem dos projetos: do MAIS RECENTE para o MAIS ANTIGO (09/12/2026)
 
 Pedido do Erick: "os mais recentes vem primeiro e os mais antigos por último". Substitui o "do maior para o menor" de 27/11.
