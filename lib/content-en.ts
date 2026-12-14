@@ -1205,7 +1205,7 @@ export const conteudoEn: Profundo<Conteudo> = {
           label: "Jet IA",
           title: "Support cases solved without a technician",
           intro:
-            "Real conversations from the support WhatsApp, 2 to 12 December 2026, in Portuguese. Jet IA answered on its own, nobody from the team stepped in and the customer confirmed it was solved. Customer names and phone numbers are blurred.",
+            "Real conversations from the support WhatsApp, 2 to 12 December 2026, in Portuguese. Jet IA answered on its own, nobody from the team stepped in and the customer confirmed it was solved. Customer names and phone numbers are hidden.",
           statText:
             "conversations in 11 days ended with Jet IA alone, 6 with the customer confirming in writing",
           items: [

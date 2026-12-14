@@ -2076,7 +2076,7 @@ const careerEntries: CareerEntry[] = [
       label: "Jet IA",
       title: "Atendimentos resolvidos sem técnico",
       intro:
-        "Conversas reais do WhatsApp do suporte, de 2 a 12 de dezembro de 2026. A Jet IA respondeu sozinha, ninguém da equipe entrou e o cliente confirmou que resolveu. Nome e telefone dos clientes estão borrados.",
+        "Conversas reais do WhatsApp do suporte, de 2 a 12 de dezembro de 2026. A Jet IA respondeu sozinha, ninguém da equipe entrou e o cliente confirmou que resolveu. Nome e telefone dos clientes foram ocultados.",
       stat: "42",
       statText:
         "conversas em 11 dias terminaram só com a Jet IA, 6 com confirmação escrita do cliente",

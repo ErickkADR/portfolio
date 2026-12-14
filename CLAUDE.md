@@ -231,7 +231,7 @@ nunca aplicam e o componente sai claro.
 `CareerEntry` aceita `conversas` (número grande + prints) e `audios` (player + uma frase), mostrados ACIMA do Material
 por `components/CareerExtras.tsx`. Arquivos em `public/carreira-extras/<slug>/`, FORA de `public/carreira/` para não
 repetir na galeria. Hoje: Criador de Produto Técnico com 6 prints da Jet IA ("42 conversas em 11 dias...") e Técnico IGP
-com 3 áudios de feedback. **Nenhum nome ou telefone de cliente**: prints já borrados, legenda sem nome. Print alto abre
+com 3 áudios de feedback. **Nenhum nome ou telefone de cliente**: nome do cliente coberto por uma tarja "Cliente" (o borrão denunciava o tamanho do nome), telefone borrado, legenda sem nome. Print alto abre
 numa camada que rola (`data-lenis-prevent`), não no `MediaViewer`, que encolheria até ficar ilegível. O `Profundo` do
 content-en passou a tratar campo opcional (antes exigia o objeto inteiro em inglês). Origem do material:
 `DOCUMENTOS/Resultados Area Tecnica 2026/portfolio-entrega/`.
