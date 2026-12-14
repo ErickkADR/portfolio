@@ -1163,7 +1163,7 @@ export const conteudoEn: Profundo<Conteudo> = {
           items: [
             {
               caption:
-                "A customer thanks the technician for being on time and says the machine is now 90% better.",
+                "A customer praises how easily the technician explains the machine.",
             },
             {
               caption:
@@ -1171,7 +1171,7 @@ export const conteudoEn: Profundo<Conteudo> = {
             },
             {
               caption:
-                "A customer praises how easily the technician explains the machine.",
+                "A customer thanks the technician for being on time and says the machine is now 90% better.",
             },
           ],
         },

@@ -239,20 +239,18 @@ export default function Career({ capas, videos = {} }: Props) {
                           {entry.audios.label}
                         </p>
                         {entry.audios.items.map((item, k) => (
-                          <figure key={item.src}>
-                            <figcaption className="flex gap-3 text-sm leading-relaxed text-bone-dim">
-                              <span className="mono-label pt-0.5">
-                                {String(k + 1).padStart(2, "0")}
-                              </span>
-                              <span>{item.caption}</span>
-                            </figcaption>
+                          <div key={item.src} className="flex items-center gap-3">
+                            <span className="mono-label shrink-0">
+                              {String(k + 1).padStart(2, "0")}
+                            </span>
                             <audio
                               controls
-                              preload="none"
+                              preload="metadata"
                               src={asset(item.src)}
-                              className="mt-2 h-10 w-full"
+                              aria-label={item.caption}
+                              className="h-10 w-full"
                             />
-                          </figure>
+                          </div>
                         ))}
                       </div>
                     )}

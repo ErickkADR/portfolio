@@ -2023,9 +2023,9 @@ const careerEntries: CareerEntry[] = [
         "Áudios que clientes mandaram no WhatsApp do suporte depois do atendimento.",
       items: [
         {
-          src: "/carreira-extras/bannerjet-tecnico/feedback-cliente-01.mp3",
+          src: "/carreira-extras/bannerjet-tecnico/feedback-cliente-03.mp3",
           caption:
-            "Cliente agradece o técnico por cumprir o horário combinado e conta que a máquina ficou 90% melhor.",
+            "Cliente elogia a facilidade com que o técnico explica o equipamento.",
         },
         {
           src: "/carreira-extras/bannerjet-tecnico/feedback-cliente-02.mp3",
@@ -2033,9 +2033,9 @@ const careerEntries: CareerEntry[] = [
             "Cliente agradece pelo material didático e pelo suporte, e chama de o melhor investimento que fez.",
         },
         {
-          src: "/carreira-extras/bannerjet-tecnico/feedback-cliente-03.mp3",
+          src: "/carreira-extras/bannerjet-tecnico/feedback-cliente-01.mp3",
           caption:
-            "Cliente elogia a facilidade com que o técnico explica o equipamento.",
+            "Cliente agradece o técnico por cumprir o horário combinado e conta que a máquina ficou 90% melhor.",
         },
       ],
     },
