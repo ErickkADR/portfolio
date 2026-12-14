@@ -104,7 +104,7 @@ export default function CarreiraView({
           </section>
         )}
 
-        <CareerExtras conversas={entry.conversas} audios={entry.audios} />
+        <CareerExtras conversas={entry.conversas} />
 
         <section className="border-t border-bone/10 py-24 sm:py-32">
           <div className="shell shell-narrow">

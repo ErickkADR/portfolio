@@ -229,6 +229,34 @@ export default function Career({ capas, videos = {} }: Props) {
                       {entry.body}
                     </p>
 
+                    {/* Áudios de feedback de clientes (Técnico IGP, 14/12/2026):
+                        ficam no próprio card, não na página interna (pedido do
+                        Erick). `relative z-10` põe os players acima do ::after
+                        do link que cobre o card, senão o clique abriria a etapa. */}
+                    {entry.audios && (
+                      <div className="relative z-10 mt-6 space-y-4 text-left">
+                        <p className={`mono-label ${naEsquerda ? "lg:text-right" : ""}`}>
+                          {entry.audios.label}
+                        </p>
+                        {entry.audios.items.map((item, k) => (
+                          <figure key={item.src}>
+                            <figcaption className="flex gap-3 text-sm leading-relaxed text-bone-dim">
+                              <span className="mono-label pt-0.5">
+                                {String(k + 1).padStart(2, "0")}
+                              </span>
+                              <span>{item.caption}</span>
+                            </figcaption>
+                            <audio
+                              controls
+                              preload="none"
+                              src={asset(item.src)}
+                              className="mt-2 h-10 w-full"
+                            />
+                          </figure>
+                        ))}
+                      </div>
+                    )}
+
                     {entry.tags.length > 0 && (
                       <ul
                         className={`mt-5 flex flex-wrap gap-1.5 ${
