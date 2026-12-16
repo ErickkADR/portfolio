@@ -495,6 +495,28 @@ export const conteudoEn: Profundo<Conteudo> = {
      por print, e não couberam nesta rodada. */
   projects: [
     {
+      category: "Website for a pet grooming shop",
+      description:
+        "Website for a pet grooming shop in black and gold: a wet pomeranian shakes as you scroll and splashes drops on the screen, and the page ends with the shop's real Instagram posts.",
+      cover: { alt: "Opening of the site: the wet pomeranian below the title Chegou molhado? (Arrived wet?)" },
+      overview: [
+        "Estética Pet Patinhas is a pet bathing and grooming shop that only had Instagram. The brief was a site that looks like the brand, black and gold like the logo, and shows in seconds what they do: your pet arrives wet and leaves spotless.",
+        "The opening fills the screen and stays pinned while scrolling advances a video of the pomeranian shaking, frame by frame, on a canvas. Every drop that hits the screen is drawn as a lens that flips the scene, and scrolling back undoes the shake. Then come the services, the real Instagram posts, the steps, the opening hours and the contact, with booking buttons in each part.",
+        "The dog, the photos and the video were generated with AI in Magnific, with two versions of the video: landscape for desktop and portrait for phones. Text never sits on top of the dog: on desktop the scene slides aside for the closing text to come in.",
+      ],
+      highlights: [
+        { title: "Scrolling that tells the story", body: "72 video frames tied to the scroll: the title leaves, the pomeranian shakes, drops wet the screen and the closing text comes in." },
+        { title: "Real Instagram", body: "A script opens the public profile, downloads the photos and builds the carousel with each post's caption and link." },
+        { title: "Built for phones too", body: "Its own portrait video and a different framing per screen, without cropping the dog's face." },
+      ],
+      facts: [
+        { label: "Role", value: "Design, AI art direction and implementation" },
+        { label: "Context", value: "Personal project for a pet shop" },
+        { label: "Stack", value: "HTML · CSS · JavaScript · Node.js" },
+        { label: "Status", value: "Live" },
+      ],
+    },
+    {
       category: "Gamified task board for kids",
       description:
         "A mission board for kids with Floco, a polar bear cub that reacts to everything: it covers its eyes at the password, celebrates every finished mission and changes the colour of the whole app.",

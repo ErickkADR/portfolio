@@ -922,8 +922,46 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "go-yeti",
+    slug: "amigas-das-patinhas",
     index: "01",
+    title: "Estética Pet Patinhas",
+    category: "Site de pet shop de banho e tosa",
+    year: "2026",
+    description:
+      "Site de um pet shop de banho e tosa em preto e dourado: um lulu molhado se sacode conforme a rolagem e respinga gotas na tela, e o fim da página mostra os posts reais do Instagram.",
+    href: "https://amigas-das-patinhas.vercel.app",
+    tags: ["Scroll animado", "Canvas", "IA generativa"],
+    tint: "#d9ae55",
+    cover: {
+      src: "/projetos/amigas-das-patinhas/cover.webp",
+      alt: "Abertura do site: o lulu da pomerânia molhado abaixo do título Chegou molhado?",
+    },
+    overview: [
+      "A Estética Pet Patinhas é um pet shop de banho e tosa que só tinha Instagram. O pedido era um site com a cara da marca, preto e dourado como a logo, que mostrasse em segundos o que eles fazem: o pet chega molhado e sai impecável.",
+      "A abertura ocupa a tela inteira e fica parada enquanto a rolagem avança um vídeo do lulu se sacudindo, quadro a quadro, num canvas. Cada gota que bate na tela é desenhada como uma lente que inverte a cena, e rolar de volta desfaz o sacode. Depois vêm os serviços, os posts reais do Instagram, o passo a passo, o horário e o contato, com botões de agendar em cada parte.",
+      "O cachorro, as fotos e o vídeo foram gerados com IA no Magnific, com duas versões do vídeo: horizontal para o computador e vertical para o celular. O texto nunca fica em cima do cachorro: no computador a cena desliza para o lado para o texto final entrar.",
+    ],
+    highlights: [
+      { title: "Rolagem que conta a história", body: "72 quadros de vídeo presos à rolagem: o título sai, o lulu se sacode, as gotas molham a tela e o texto final entra." },
+      { title: "Instagram de verdade", body: "Um script abre o perfil público, baixa as fotos e monta o carrossel com a legenda e o link de cada post." },
+      { title: "Feito para o celular também", body: "Vídeo vertical próprio e enquadramento diferente por tela, sem cortar o rosto do cachorro." },
+    ],
+    facts: [
+      { label: "Papel", value: "Design, direção de arte com IA e implementação" },
+      { label: "Contexto", value: "Projeto pessoal para um pet shop" },
+      { label: "Stack", value: "HTML · CSS · JavaScript · Node.js" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/amigas-das-patinhas/shot-1.webp", alt: "No meio do sacode: o lulu balança a cabeça e as gotas batem na tela" },
+      { src: "/projetos/amigas-das-patinhas/shot-2.webp", alt: "Fim da abertura: o cachorro vai para a direita e entra Sai impecável." },
+      { src: "/projetos/amigas-das-patinhas/shot-3.webp", alt: "Carrossel com os últimos posts do Instagram do pet shop" },
+      { src: "/projetos/amigas-das-patinhas/shot-4.webp", alt: "Horário com a logo dourada e o botão Agendar horário" },
+    ],
+  },
+  {
+    slug: "go-yeti",
+    index: "02",
     title: "Go Yeti",
     category: "Quadro de tarefas gamificado para crianças",
     year: "2026",
@@ -961,7 +999,7 @@ export const projects: Project[] = [
   },
   {
     slug: "print-your-toy",
-    index: "02",
+    index: "03",
     /* Oculto temporariamente a pedido do Erick (11/12/2026). */
     oculto: true,
     title: "Print Your Toy",
@@ -999,7 +1037,7 @@ export const projects: Project[] = [
   },
   {
     slug: "copos-laser",
-    index: "03",
+    index: "04",
     title: "Gravura · Copos Laser",
     category: "Visualizador 3D de gravação a laser",
     year: "2026",
@@ -1037,7 +1075,7 @@ export const projects: Project[] = [
   },
   {
     slug: "arise",
-    index: "04",
+    index: "05",
     title: "Arise",
     category: "Sistema pessoal de produtividade",
     year: "2026",
@@ -1075,7 +1113,7 @@ export const projects: Project[] = [
   },
   {
     slug: "latinhas-3d",
-    index: "05",
+    index: "06",
     title: "Latinha 3D",
     category: "Visualizador 3D de rótulos de lata",
     year: "2026",
@@ -1113,7 +1151,7 @@ export const projects: Project[] = [
   },
   {
     slug: "bannerjet-academy",
-    index: "06",
+    index: "07",
     title: "Bannerjet Academy",
     category: "Plataforma de cursos com prova e certificado",
     year: "2026",
@@ -1149,7 +1187,7 @@ export const projects: Project[] = [
   },
   {
     slug: "achei-montador",
-    index: "07",
+    index: "08",
     title: "Achei Montador",
     category: "Site institucional de serviço de montagem",
     year: "2026",
@@ -1186,7 +1224,7 @@ export const projects: Project[] = [
   },
   {
     slug: "hortifacil",
-    index: "08",
+    index: "09",
     title: "HortiFácil",
     category: "E-commerce de hortifruti",
     year: "2026",
@@ -1224,7 +1262,7 @@ export const projects: Project[] = [
   },
   {
     slug: "agente-de-manuais",
-    index: "09",
+    index: "10",
     title: "Agente de Manuais",
     category: "Pipeline de manuais técnicos com IA",
     year: "2026",
@@ -1256,7 +1294,7 @@ export const projects: Project[] = [
   },
   {
     slug: "otaku-mind",
-    index: "10",
+    index: "11",
     title: "Otaku Mind",
     category: "Agentes de IA para produção de vídeos curtos",
     year: "2026",
@@ -1291,7 +1329,7 @@ export const projects: Project[] = [
   },
   {
     slug: "erp-modulo-tecnico",
-    index: "11",
+    index: "12",
     title: "ERP Módulo Técnico",
     category: "Sistema de gestão da área técnica",
     year: "2026",
@@ -1329,7 +1367,7 @@ export const projects: Project[] = [
   },
   {
     slug: "jet-ia",
-    index: "12",
+    index: "13",
     title: "Jet IA",
     category: "Chatbot de suporte técnico com RAG",
     year: "2026",
@@ -1366,7 +1404,7 @@ export const projects: Project[] = [
   },
   {
     slug: "campro-a3-pro",
-    index: "13",
+    index: "14",
     title: "Campro A3 Pro",
     category: "Portal de pós-venda e licenciamento",
     year: "2026",
@@ -1425,7 +1463,7 @@ export const projects: Project[] = [
   },
   {
     slug: "atomai",
-    index: "14",
+    index: "15",
     title: "Atomai",
     category: "Plataforma SaaS de chatbot com IA",
     year: "2026",
@@ -1484,7 +1522,7 @@ export const projects: Project[] = [
   },
   {
     slug: "lummier-studio",
-    index: "15",
+    index: "16",
     title: "Lummier Studio",
     category: "Site e sistema para studio de beleza",
     year: "2026",
@@ -1524,7 +1562,7 @@ export const projects: Project[] = [
   },
   {
     slug: "central-tecnica",
-    index: "16",
+    index: "17",
     title: "Central Técnica",
     /* As categorias são escritas como o termo que alguém digitaria numa
        busca — "plataforma de treinamento técnico", e não "portal
@@ -1587,7 +1625,7 @@ export const projects: Project[] = [
   },
   {
     slug: "nexus-print",
-    index: "17",
+    index: "18",
     title: "Nexus Print",
     category: "Loja de personalizados com ferramentas de criação",
     year: "2026",
@@ -1635,7 +1673,7 @@ export const projects: Project[] = [
   },
   {
     slug: "mugiwaras",
-    index: "18",
+    index: "19",
     title: "Bando dos Mugiwaras",
     category: "Landing page responsiva",
     year: "2026",
@@ -1693,7 +1731,7 @@ export const projects: Project[] = [
   },
   {
     slug: "apenas-um-escritor",
-    index: "19",
+    index: "20",
     title: "Apenas Um Escritor",
     category: "Site com efeito parallax",
     year: "2025",
