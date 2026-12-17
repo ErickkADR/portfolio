@@ -495,6 +495,72 @@ export const conteudoEn: Profundo<Conteudo> = {
      por print, e não couberam nesta rodada. */
   projects: [
     {
+      category: "Clothing store with WhatsApp ordering",
+      description:
+        "A clothing store that looks like a brand: a carousel hero, a catalogue with filters and search, each item ordered straight on WhatsApp and an owner area to add products with no database.",
+      cover: { alt: "Store opening: a model in a light suit next to the title Linho e Luz" },
+      overview: [
+        "Ellegance is a clothing store built for my portfolio, designed for shops that sell on WhatsApp and want a good looking catalogue without paying for a platform. The opening is a full screen editorial carousel, and the rest of the page follows a clean catalogue layout: categories, products, an editorial with parallax and new arrivals.",
+        "Each item opens a detail view with photo, description and sizes. The customer picks a size and the button writes the message for the shop's WhatsApp, with the item name, price and size. There is search, category filters and favourites kept in the browser.",
+        "At /admin is the owner area: add an item with photo, price, category and sizes, change the WhatsApp number and download the catalogue. Not using a database was a deliberate choice: everything is saved in the browser itself, which is enough to show the whole flow. Every photo and model was generated with AI in Magnific.",
+      ],
+      highlights: [
+        { title: "Ordering without friction", body: "The customer picks a size and lands on the shop's WhatsApp with the message already written: item, price and size." },
+        { title: "An independent owner", body: "A dedicated area to add items, change the number and download the catalogue, with no account and no server." },
+        { title: "Photos made with AI", body: "Models, clothes and editorial generated in Magnific, framed so faces are never cropped on wide screens." },
+      ],
+      facts: [
+        { label: "Role", value: "Design, AI art direction and implementation" },
+        { label: "Context", value: "Personal portfolio project" },
+        { label: "Stack", value: "Vite · JavaScript · CSS" },
+        { label: "Status", value: "Live" },
+      ],
+    },
+    {
+      category: "UX/UI study with parallax and glass creatures",
+      description:
+        "A UX/UI study built from a screen I designed: a neon character that reacts to the mouse, glass creatures that turn in 3D as you scroll and a style guide that lights up on hover.",
+      cover: { alt: "Opening with the character's yellow halo breaking out of the central card, between the Website and Artist training Provider cards" },
+      overview: [
+        "Mysterious Creatures started as a screen I designed and became a real site: a fictional API of glass creatures, with the neon character in the middle and the side cards at the same height. The character has layers that move with the mouse and her halo breaks out above the card.",
+        "As you scroll, the Mysterious Creatures title appears among five glass creatures turning in 3D, two on each side. Then comes the style guide, where each creature is a preset that lights up and shifts colour on hover, and an API call section over a fluid background.",
+        "The character was redrawn and cut out in Magnific, and the background waves were recoloured by script to stay in her colours only, blue, purple and magenta, with the black untouched. The glow is baked into the image instead of a live filter, and the page runs at 60 frames per second.",
+      ],
+      highlights: [
+        { title: "Motion that does not stutter", body: "Glow and outline baked into the image, static grain and only transforms animated: 60 frames per second with mouse and scroll." },
+        { title: "Real depth", body: "A layered character in mouse parallax and glass creatures that turn in 3D as the page goes down." },
+        { title: "A palette under control", body: "A script changes only the hue of the background fluid, so the waves never leave the character's colours." },
+      ],
+      facts: [
+        { label: "Role", value: "Design, AI art direction and implementation" },
+        { label: "Context", value: "Personal project, UX/UI study" },
+        { label: "Stack", value: "Vite · JavaScript · GSAP" },
+        { label: "Status", value: "Live" },
+      ],
+    },
+    {
+      category: "Gaming news portal in Portuguese",
+      description:
+        "A gaming news portal built from a layout I designed in Figma: news from 10 Brazilian sites in real time, trending Steam games priced in reais and trailers that play on the page.",
+      cover: { alt: "Game News opening with the characters and the title Leia sobre os jogos que você curte (Read about the games you love)" },
+      overview: [
+        "Game News started as a screen I designed in Figma and became a working portal: a hero with characters, trending games, a trailer carousel and the news list. All in Portuguese and with no sign up.",
+        "The news comes from the public feeds of 10 Brazilian gaming sites, merged, sorted and filtered by platform: PlayStation, Xbox, Nintendo and PC. When a feed has no image, the server fetches the photo from the article itself. You can also filter by source and search by game, story or site.",
+        "Trending games, new releases and trailers come from the public Steam store API, with prices and discounts in reais. Two Vercel functions collect the data and cache it at the edge, 10 minutes for news and 30 for Steam, so the page opens fast without needing an API key.",
+      ],
+      highlights: [
+        { title: "Real data, no key", body: "10 Brazilian RSS feeds and the public Steam API, collected by Vercel functions with edge caching." },
+        { title: "Filters that make sense", body: "Platform, source and search in one place, with 200 stories refreshed on every load." },
+        { title: "From Figma to live", body: "The designed layout became a responsive page, with the parts that had no backend replaced by real features." },
+      ],
+      facts: [
+        { label: "Role", value: "Figma design and implementation" },
+        { label: "Context", value: "Personal project" },
+        { label: "Stack", value: "Vite · JavaScript · Node.js" },
+        { label: "Status", value: "Live" },
+      ],
+    },
+    {
       category: "Website for a pet grooming shop",
       description:
         "Website for a pet grooming shop in black and gold: a wet pomeranian shakes as you scroll and splashes drops on the screen, and the page ends with the shop's real Instagram posts.",
@@ -513,6 +579,28 @@ export const conteudoEn: Profundo<Conteudo> = {
         { label: "Role", value: "Design, AI art direction and implementation" },
         { label: "Context", value: "Personal project for a pet shop" },
         { label: "Stack", value: "HTML · CSS · JavaScript · Node.js" },
+        { label: "Status", value: "Live" },
+      ],
+    },
+    {
+      category: "Sales pages for AI digital products",
+      description:
+        "Sales pages for my AI kits for Claude Code, with a scroll that shows the week going by: the clock spins, the phone receives finished posts and the wall of content lies down as a floor.",
+      cover: { alt: "Kits storefront with the title Você pede. O Claude entrega pronto. (You ask. Claude delivers it done.) over the floor of posts" },
+      overview: [
+        "Kits de IA are my digital products: packs of agents and skills for Claude Code that make anime Shorts, landing pages and carousels. The project has a storefront and a sales page for each kit, each in its product's colour.",
+        "The Shorts kit page tells the promise as you scroll: a giant clock runs through the hours, the phone receives the Short of the day with an approve prompt, the weekdays turn into seven finished videos and the wall of posts lies down until it becomes the floor. Then come what is in the folder, how it works, who it is for, the offer and the FAQ.",
+        "The three kit pages are generated by a script from a single text file, so changing a price or a line needs no HTML editing. The floor of posts is a canvas drawn once, because a giant layer turning in 3D flickered in Chrome on the Mac. The base photos were generated with AI in Magnific.",
+      ],
+      highlights: [
+        { title: "The promise on scroll", body: "A single function draws the pinned scene from the scroll position: clock, 3D phone, prompts, counter and the floor of posts." },
+        { title: "Three pages, one file", body: "A script builds the kit pages from each kit's text, applying the product colour automatically." },
+        { title: "Ready to sell", body: "Price and checkout link in a single file, and the buttons pass the campaign UTMs on to the checkout." },
+      ],
+      facts: [
+        { label: "Role", value: "Product, copy, design and implementation" },
+        { label: "Context", value: "Personal project, my digital products" },
+        { label: "Stack", value: "HTML · CSS · JavaScript · GSAP" },
         { label: "Status", value: "Live" },
       ],
     },

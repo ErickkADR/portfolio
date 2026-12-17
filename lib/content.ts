@@ -922,8 +922,122 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "amigas-das-patinhas",
+    slug: "ellegance",
     index: "01",
+    title: "Ellegance",
+    category: "Loja de roupas com pedido pelo WhatsApp",
+    year: "2026",
+    description:
+      "Loja de roupas com cara de marca: herói em carrossel, vitrine com filtro e busca, pedido de cada peça direto no WhatsApp e uma área do lojista para cadastrar produtos sem banco de dados.",
+    href: "https://ellegance-erick.vercel.app",
+    tags: ["E-commerce", "WhatsApp", "IA generativa"],
+    tint: "#b08d6a",
+    cover: {
+      src: "/projetos/ellegance/cover.webp",
+      alt: "Abertura da loja: modelo de terno claro ao lado do título Linho e Luz",
+    },
+    overview: [
+      "A Ellegance é uma loja de roupas feita para o portfólio, pensada para quem vende pelo WhatsApp e quer uma vitrine bonita sem pagar plataforma. A abertura é um carrossel de editorial em tela cheia, e o resto da página segue um layout limpo de catálogo: categorias, produtos, editorial com parallax e as novidades.",
+      "Cada peça abre um detalhe com foto, descrição e tamanhos. A pessoa escolhe o tamanho e o botão monta a mensagem pronta para o WhatsApp da loja, com o nome da peça, o preço e o tamanho. Tem busca, filtro por categoria e favoritos guardados no navegador.",
+      "Em /admin fica a área do lojista: cadastrar peça com foto, preço, categoria e tamanhos, trocar o número do WhatsApp e baixar o catálogo. Foi decisão não usar banco: tudo fica salvo no próprio navegador, o que basta para demonstrar o fluxo inteiro. Todas as fotos e modelos foram gerados com IA no Magnific.",
+    ],
+    highlights: [
+      { title: "Pedido sem atrito", body: "O cliente escolhe o tamanho e cai no WhatsApp da loja com a mensagem já escrita: peça, preço e tamanho." },
+      { title: "Lojista independente", body: "Uma área própria para cadastrar peças, trocar o número e baixar o catálogo, sem conta e sem servidor." },
+      { title: "Fotos feitas com IA", body: "Modelos, peças e editorial gerados no Magnific, com enquadramento que nunca corta o rosto em tela larga." },
+    ],
+    facts: [
+      { label: "Papel", value: "Design, direção de arte com IA e implementação" },
+      { label: "Contexto", value: "Projeto pessoal para o portfólio" },
+      { label: "Stack", value: "Vite · JavaScript · CSS" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/ellegance/shot-1.webp", alt: "Detalhe da peça com escolha de tamanho e o botão Pedir pelo WhatsApp" },
+      { src: "/projetos/ellegance/shot-2.webp", alt: "Editorial Um novo visual para a sua próxima história" },
+      { src: "/projetos/ellegance/shot-3.webp", alt: "Área do lojista cadastrando uma camisa nova" },
+      { src: "/projetos/ellegance/shot-4.webp", alt: "A peça cadastrada aparecendo primeiro na vitrine" },
+    ],
+  },
+  {
+    slug: "mysterious-creatures",
+    index: "02",
+    title: "Mysterious Creatures",
+    category: "Estudo de UX/UI com parallax e criaturas de vidro",
+    year: "2026",
+    description:
+      "Estudo de UX/UI a partir de uma tela minha: uma personagem neon que reage ao mouse, criaturas de vidro que giram em 3D com a rolagem e um guia de estilos que acende no hover.",
+    href: "https://mysterious-creatures-erick.vercel.app",
+    tags: ["GSAP", "Parallax", "IA generativa"],
+    tint: "#b14dff",
+    cover: {
+      src: "/projetos/mysterious-creatures/cover.webp",
+      alt: "Abertura com a personagem de auréola amarela saindo do card central, entre os cards Website e Artist training Provider",
+    },
+    overview: [
+      "O Mysterious Creatures começou como uma tela que eu desenhei e virou um site de verdade: uma API fictícia de criaturas de vidro, com a personagem neon no centro e os cards laterais na mesma altura dela. A personagem tem camadas que se movem com o mouse e a auréola sai pela borda de cima do card.",
+      "Na rolagem, o título Mysterious Creatures aparece entre cinco criaturas de vidro que giram em 3D, duas de cada lado. Depois vem o guia de estilos, onde cada criatura é um preset que acende e muda de cor quando o mouse passa, e uma seção de chamada à API com o fundo em fluido.",
+      "A personagem foi refeita e recortada no Magnific, e as ondas do fundo foram recoloridas por script para ficar só nas cores dela, azul, roxo e magenta, com o preto intacto. O brilho foi gravado na própria imagem em vez de filtro ao vivo, e a página roda a 60 quadros por segundo.",
+    ],
+    highlights: [
+      { title: "Movimento que não trava", body: "Brilho e contorno gravados na imagem, grão estático e só transformações animadas: 60 quadros por segundo com o mouse e a rolagem." },
+      { title: "Profundidade de verdade", body: "Personagem em camadas no parallax do mouse e criaturas de vidro que giram em 3D conforme a página desce." },
+      { title: "Paleta sob controle", body: "Um script troca só o matiz do fluido do fundo, para as ondas nunca saírem das cores da personagem." },
+    ],
+    facts: [
+      { label: "Papel", value: "Design, direção de arte com IA e implementação" },
+      { label: "Contexto", value: "Projeto pessoal, estudo de UX/UI" },
+      { label: "Stack", value: "Vite · JavaScript · GSAP" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/mysterious-creatures/shot-1.webp", alt: "Título Mysterious Creatures entre as criaturas de vidro girando" },
+      { src: "/projetos/mysterious-creatures/shot-2.webp", alt: "Guia de estilos com a água-viva e o axolote acesos" },
+      { src: "/projetos/mysterious-creatures/shot-3.webp", alt: "Kitsune, koi e maneki-neko no guia de estilos" },
+      { src: "/projetos/mysterious-creatures/shot-4.webp", alt: "Chamada final Become our Designer com o maneki-neko de vidro" },
+    ],
+  },
+  {
+    slug: "game-news",
+    index: "03",
+    title: "Game News",
+    category: "Portal de notícias de games em português",
+    year: "2026",
+    description:
+      "Portal de notícias de games feito a partir de um layout meu no Figma: notícias de 10 sites brasileiros em tempo real, jogos em alta da Steam com preço em real e trailers que tocam na página.",
+    href: "https://game-news-br.vercel.app",
+    tags: ["Vite", "APIs públicas", "Figma"],
+    tint: "#6d5dfc",
+    cover: {
+      src: "/projetos/game-news/cover.webp",
+      alt: "Abertura do Game News com os personagens e o título Leia sobre os jogos que você curte",
+    },
+    overview: [
+      "O Game News nasceu de uma tela que eu desenhei no Figma e virou um portal funcionando: herói com personagens, jogos em alta, carrossel de trailers e a lista de notícias. Tudo em português e sem cadastro.",
+      "As notícias vêm dos feeds públicos de 10 sites brasileiros de games, juntadas, ordenadas e filtradas por plataforma: PlayStation, Xbox, Nintendo e PC. Quando um feed não traz imagem, o servidor busca a foto da própria matéria. Também dá para filtrar por fonte e buscar por jogo, notícia ou site.",
+      "Os jogos em alta, os lançamentos e os trailers vêm da API pública da loja Steam, com preço e desconto em real. Duas funções na Vercel fazem a coleta e guardam em cache na borda, 10 minutos para notícias e 30 para a Steam, então a página abre rápido sem depender de chave de API.",
+    ],
+    highlights: [
+      { title: "Dado real, sem chave", body: "10 feeds RSS brasileiros e a API pública da Steam, coletados por funções na Vercel com cache na borda." },
+      { title: "Filtro que faz sentido", body: "Plataforma, fonte e busca no mesmo lugar, com 200 notícias atualizadas a cada carga." },
+      { title: "Do Figma para o ar", body: "O layout desenhado virou página responsiva, com os pontos sem backend trocados por recursos de verdade." },
+    ],
+    facts: [
+      { label: "Papel", value: "Design no Figma e implementação" },
+      { label: "Contexto", value: "Projeto pessoal" },
+      { label: "Stack", value: "Vite · JavaScript · Node.js" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/game-news/shot-1.webp", alt: "Em alta agora com as capas da Steam e o preço em real" },
+      { src: "/projetos/game-news/shot-2.webp", alt: "Carrossel de trailers recomendados" },
+      { src: "/projetos/game-news/shot-3.webp", alt: "O que há de novo filtrado por PlayStation" },
+      { src: "/projetos/game-news/shot-4.webp", alt: "Notícias com as fontes que alimentam a página" },
+    ],
+  },
+  {
+    slug: "amigas-das-patinhas",
+    index: "04",
     title: "Estética Pet Patinhas",
     category: "Site de pet shop de banho e tosa",
     year: "2026",
@@ -960,8 +1074,46 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "kits-ia",
+    index: "05",
+    title: "Kits de IA",
+    category: "Páginas de venda de infoprodutos de IA",
+    year: "2026",
+    description:
+      "Páginas de venda dos meus kits de IA para o Claude Code, com uma rolagem que mostra a semana passando: o relógio gira, o celular recebe os posts prontos e a parede de conteúdo deita no chão.",
+    href: "https://kits-ia.vercel.app",
+    tags: ["Scroll animado", "GSAP", "Landing page"],
+    tint: "#ffd60a",
+    cover: {
+      src: "/projetos/kits-ia/cover.webp",
+      alt: "Vitrine dos kits com o título Você pede. O Claude entrega pronto. sobre o chão de posts",
+    },
+    overview: [
+      "Os Kits de IA são os meus infoprodutos: pacotes de agentes e skills para o Claude Code que fazem Shorts de anime, landing pages e carrosséis. O projeto tem uma vitrine e uma página de venda para cada kit, cada uma com a cor do seu produto.",
+      "A página do kit de Shorts conta a promessa na rolagem: um relógio gigante passa as horas, o celular recebe o Short do dia com o aviso de aprovar, os dias da semana viram sete vídeos prontos e a parede de posts deita até virar chão. Depois vêm o que vem na pasta, como funciona, para quem é, a oferta e as perguntas.",
+      "As três páginas de kit são geradas por um script a partir de um único arquivo de texto, então mudar preço ou texto não exige mexer em HTML. O chão de posts é um canvas desenhado uma vez, porque uma camada gigante girando em 3D piscava no Chrome do Mac. As fotos de base foram geradas com IA no Magnific.",
+    ],
+    highlights: [
+      { title: "A promessa na rolagem", body: "Uma função só desenha a cena presa conforme a rolagem: relógio, celular 3D, avisos, contador e o chão de posts." },
+      { title: "Três páginas, um arquivo", body: "Um script monta as páginas dos kits a partir do texto de cada um, com a cor do produto aplicada sozinha." },
+      { title: "Pronto para vender", body: "Preço e link do checkout num arquivo só, e os botões repassam as UTMs da campanha para o checkout." },
+    ],
+    facts: [
+      { label: "Papel", value: "Produto, copy, design e implementação" },
+      { label: "Contexto", value: "Projeto pessoal, meus infoprodutos" },
+      { label: "Stack", value: "HTML · CSS · JavaScript · GSAP" },
+      { label: "Estado", value: "No ar" },
+    ],
+    gallery: [
+      { src: "/projetos/kits-ia/shot-1.webp", alt: "Página do kit de Shorts: Acorde com o Short do dia roteirizado" },
+      { src: "/projetos/kits-ia/shot-2.webp", alt: "A semana passando no relógio com o celular recebendo os Shorts" },
+      { src: "/projetos/kits-ia/shot-3.webp", alt: "Vitrine com o kit de landing pages: Peça a página. Ela fica no ar." },
+      { src: "/projetos/kits-ia/shot-4.webp", alt: "O kit por dentro: tema em alta, roteiro, revisão, título, voz e edição" },
+    ],
+  },
+  {
     slug: "go-yeti",
-    index: "02",
+    index: "06",
     title: "Go Yeti",
     category: "Quadro de tarefas gamificado para crianças",
     year: "2026",
@@ -999,7 +1151,7 @@ export const projects: Project[] = [
   },
   {
     slug: "print-your-toy",
-    index: "03",
+    index: "07",
     /* Oculto temporariamente a pedido do Erick (11/12/2026). */
     oculto: true,
     title: "Print Your Toy",
@@ -1037,7 +1189,7 @@ export const projects: Project[] = [
   },
   {
     slug: "copos-laser",
-    index: "04",
+    index: "08",
     title: "Gravura · Copos Laser",
     category: "Visualizador 3D de gravação a laser",
     year: "2026",
@@ -1075,7 +1227,7 @@ export const projects: Project[] = [
   },
   {
     slug: "arise",
-    index: "05",
+    index: "09",
     title: "Arise",
     category: "Sistema pessoal de produtividade",
     year: "2026",
@@ -1113,7 +1265,7 @@ export const projects: Project[] = [
   },
   {
     slug: "latinhas-3d",
-    index: "06",
+    index: "10",
     title: "Latinha 3D",
     category: "Visualizador 3D de rótulos de lata",
     year: "2026",
@@ -1151,7 +1303,7 @@ export const projects: Project[] = [
   },
   {
     slug: "bannerjet-academy",
-    index: "07",
+    index: "11",
     title: "Bannerjet Academy",
     category: "Plataforma de cursos com prova e certificado",
     year: "2026",
@@ -1187,7 +1339,7 @@ export const projects: Project[] = [
   },
   {
     slug: "achei-montador",
-    index: "08",
+    index: "12",
     title: "Achei Montador",
     category: "Site institucional de serviço de montagem",
     year: "2026",
@@ -1224,7 +1376,7 @@ export const projects: Project[] = [
   },
   {
     slug: "hortifacil",
-    index: "09",
+    index: "13",
     title: "HortiFácil",
     category: "E-commerce de hortifruti",
     year: "2026",
@@ -1262,7 +1414,7 @@ export const projects: Project[] = [
   },
   {
     slug: "agente-de-manuais",
-    index: "10",
+    index: "14",
     title: "Agente de Manuais",
     category: "Pipeline de manuais técnicos com IA",
     year: "2026",
@@ -1294,7 +1446,7 @@ export const projects: Project[] = [
   },
   {
     slug: "otaku-mind",
-    index: "11",
+    index: "15",
     title: "Otaku Mind",
     category: "Agentes de IA para produção de vídeos curtos",
     year: "2026",
@@ -1329,7 +1481,7 @@ export const projects: Project[] = [
   },
   {
     slug: "erp-modulo-tecnico",
-    index: "12",
+    index: "16",
     title: "ERP Módulo Técnico",
     category: "Sistema de gestão da área técnica",
     year: "2026",
@@ -1367,7 +1519,7 @@ export const projects: Project[] = [
   },
   {
     slug: "jet-ia",
-    index: "13",
+    index: "17",
     title: "Jet IA",
     category: "Chatbot de suporte técnico com RAG",
     year: "2026",
@@ -1404,7 +1556,7 @@ export const projects: Project[] = [
   },
   {
     slug: "campro-a3-pro",
-    index: "14",
+    index: "18",
     title: "Campro A3 Pro",
     category: "Portal de pós-venda e licenciamento",
     year: "2026",
@@ -1463,7 +1615,7 @@ export const projects: Project[] = [
   },
   {
     slug: "atomai",
-    index: "15",
+    index: "19",
     title: "Atomai",
     category: "Plataforma SaaS de chatbot com IA",
     year: "2026",
@@ -1522,7 +1674,7 @@ export const projects: Project[] = [
   },
   {
     slug: "lummier-studio",
-    index: "16",
+    index: "20",
     title: "Lummier Studio",
     category: "Site e sistema para studio de beleza",
     year: "2026",
@@ -1562,7 +1714,7 @@ export const projects: Project[] = [
   },
   {
     slug: "central-tecnica",
-    index: "17",
+    index: "21",
     title: "Central Técnica",
     /* As categorias são escritas como o termo que alguém digitaria numa
        busca — "plataforma de treinamento técnico", e não "portal
@@ -1625,7 +1777,7 @@ export const projects: Project[] = [
   },
   {
     slug: "nexus-print",
-    index: "18",
+    index: "22",
     title: "Nexus Print",
     category: "Loja de personalizados com ferramentas de criação",
     year: "2026",
@@ -1673,7 +1825,7 @@ export const projects: Project[] = [
   },
   {
     slug: "mugiwaras",
-    index: "19",
+    index: "23",
     title: "Bando dos Mugiwaras",
     category: "Landing page responsiva",
     year: "2026",
@@ -1731,7 +1883,7 @@ export const projects: Project[] = [
   },
   {
     slug: "apenas-um-escritor",
-    index: "20",
+    index: "24",
     title: "Apenas Um Escritor",
     category: "Site com efeito parallax",
     year: "2025",
