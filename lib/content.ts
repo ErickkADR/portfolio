@@ -290,6 +290,13 @@ const feitosGrupos: FeitoGrupo[] = [
         tags: ["Agenda", "Google Meet", "ERP"],
       },
       {
+        slug: "agendamento-campo",
+        title: "Agendamento de campo",
+        body:
+          "A agenda dos técnicos de campo com a visita montada do zero em etapas: datas, serviço com as peças, viagem com o carro da frota e hotel perto do cliente. No fim, o técnico recebe tudo no WhatsApp e, depois da visita, o laudo sai do próprio sistema.",
+        tags: ["Agenda", "WhatsApp", "ERP"],
+      },
+      {
         slug: "erp-assistencia-tecnica",
         title: "Ordem de serviço etapa por etapa",
         body:
@@ -353,6 +360,13 @@ const feitosGrupos: FeitoGrupo[] = [
           "Google Agenda, gera o link do Meet e transfere a conversa para o técnico " +
           "especialista naquele equipamento.",
         tags: ["Google Agenda", "Meet", "n8n"],
+      },
+      {
+        slug: "suporte-24h",
+        title: "Suporte técnico 24 horas",
+        body:
+          "Com 4 técnicos, a fila do suporte remoto ocupava 3 dias. Em vez de só contratar, o relógio foi dividido: técnicos de São Paulo de dia, time de apoio no começo da noite e engenheiros da fabricante na China de madrugada. Callbell e TalkJet conversam com o Módulo Técnico pelo n8n, e o atendimento passa de um turno para o outro sem o cliente repetir nada.",
+        tags: ["Callbell", "TalkJet", "n8n", "ERP"],
       },
       {
         slug: "ia-supervisora",

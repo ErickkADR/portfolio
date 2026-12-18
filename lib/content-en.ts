@@ -207,6 +207,11 @@ export const conteudoEn: Profundo<Conteudo> = {
               "Each technician's week on one screen: time slot, customer, machine and the reported problem, with the call link and the closing note recorded on the card itself. 2,639 sessions organised here.",
           },
           {
+            title: "Field service scheduling",
+            body:
+              "The field technicians' calendar with each visit built from scratch in steps: dates, service with its parts, the trip in a fleet car and a hotel near the customer. The technician gets everything on WhatsApp and, after the visit, the report comes out of the system itself.",
+          },
+          {
             title: "Service order, step by step",
             body:
               "A machine coming in for repair gets a timeline: intake invoice, transit, lab, diagnosis, quote, approval, repair and delivery. The customer sees in the app exactly where it is.",
@@ -256,6 +261,11 @@ export const conteudoEn: Profundo<Conteudo> = {
               "The customer picks a time and the flow handles the rest: it creates the " +
               "Google Calendar event, generates the Meet link and hands the " +
               "conversation to the technician who specialises in that equipment.",
+          },
+          {
+            title: "24-hour technical support",
+            body:
+              "With 4 technicians, the remote support queue filled 3 days. Instead of just hiring, the clock was split: São Paulo technicians by day, a support team in the early evening and the manufacturer's engineers in China overnight. Callbell and TalkJet talk to the Technical Module through n8n, and each case moves from one shift to the next without the customer repeating anything.",
           },
           {
             title: "AI service supervisor",
