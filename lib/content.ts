@@ -286,7 +286,7 @@ const feitosGrupos: FeitoGrupo[] = [
         slug: "erp-suporte-remoto",
         title: "Agenda do suporte remoto",
         body:
-          "A semana de cada técnico numa tela: horário, cliente, equipamento e o problema relatado, com o link da chamada e o encerramento registrado no próprio card. Foram 2.639 atendimentos organizados aqui.",
+          "A semana de cada técnico numa tela: horário, cliente, equipamento e o problema relatado, com o link da chamada e o encerramento registrado no próprio card. Foram 3.064 atendimentos organizados aqui.",
         tags: ["Agenda", "Google Meet", "ERP"],
       },
       {
@@ -636,28 +636,28 @@ export const metricas: {
       destaque: true,
     },
     {
-      value: "20.889",
-      label: "acessos ao ERP e à Central Técnica em 6 semanas, por 36 pessoas",
+      value: "34.468",
+      label: "acessos ao ERP e à Central Técnica, por 44 pessoas da empresa",
       outcome:
         "Os sistemas que eu construí viraram a ferramenta de trabalho da equipe: abrem todo dia, várias vezes por dia, por técnicos, comercial e gestão.",
       source: "ERP Módulo Técnico · log de atividade",
     },
     {
-      value: "5.035",
-      label: "perguntas respondidas pela Jet IA, para 1.215 pessoas diferentes",
+      value: "6.316",
+      label: "respostas da Jet IA, para 1.495 pessoas diferentes",
       outcome:
         "Clientes no WhatsApp e colaboradores dentro do ERP recebem resposta técnica na hora, sem esperar um técnico ficar livre.",
       source: "Jet IA · WhatsApp + ERP",
     },
     {
-      value: "3.169",
+      value: "3.196",
       label: "garantias migradas do sistema antigo para o ERP",
       outcome:
         "O histórico de garantia de cada equipamento saiu de um sistema legado e passou a estar a um clique de quem atende o cliente.",
       source: "ERP Módulo Técnico · garantias",
     },
     {
-      value: "2.409",
+      value: "2.901",
       label: "blocos de conhecimento técnico que a IA consulta antes de responder",
       outcome:
         "A resposta é da própria empresa, validada e com fonte, e não o que o modelo acharia por conta própria. Cresce a cada laudo e a cada manual novo.",
@@ -671,22 +671,22 @@ export const metricas: {
       source: "ERP Módulo Técnico · catálogo",
     },
     {
-      value: "164",
+      value: "385",
       label: "laudos técnicos gerados automaticamente a partir do atendimento",
       outcome:
         "O registro de cada atendimento deixou de depender de alguém lembrar de escrever, e cada laudo ainda ensina a IA um caso novo.",
       source: "ERP Módulo Técnico · laudos",
     },
     {
-      value: "2.639",
-      label: "atendimentos de suporte remoto organizados na agenda que eu criei, para 561 clientes",
+      value: "3.064",
+      label: "atendimentos de suporte remoto organizados na agenda que eu criei, para 773 clientes",
       outcome:
         "O suporte remoto saiu da planilha e da memória de cada técnico: cada chamada tem horário, técnico, link do Meet e histórico do cliente num lugar só.",
       source: "Suporte remoto · agenda do ERP",
     },
     {
-      value: "842",
-      label: "desses atendimentos foram marcados sozinhos pela Jet IA no WhatsApp",
+      value: "1.158",
+      label: "desses atendimentos (38%) foram marcados sozinhos pela Jet IA no WhatsApp",
       outcome:
         "O cliente explica o problema, a IA entende, acha o horário livre do técnico certo e confirma, sem ninguém da equipe parar o que está fazendo.",
       source: "Atendimento · agendamento automático",
@@ -699,7 +699,7 @@ export const metricas: {
       source: "Assistência em campo · agenda de campo",
     },
     {
-      value: "152",
+      value: "181",
       label: "equipamentos acompanhados no laboratório, sincronizados com o Notion",
       outcome:
         "Entrada, diagnóstico, peças e saída de cada máquina aparecem no ERP e no Notion ao mesmo tempo: foram 4.744 sincronizações sem ninguém copiar nada à mão.",
@@ -713,7 +713,7 @@ export const metricas: {
       source: "Treinamento · Bannerjet Academy",
     },
     {
-      value: "338",
+      value: "465",
       label: "atualizações publicadas no ERP desde julho de 2026",
       outcome:
         "O sistema evolui toda semana a partir do que a equipe pede, e cada mudança é anunciada na tela inicial para quem usa.",
@@ -1514,7 +1514,7 @@ export const projects: Project[] = [
       "Por cima disso, a Jet IA está dentro do sistema e a gestão acompanha supervisão, SLA e resultados da IA sem pedir relatório. São mais de 20 mil acessos de 36 pessoas em seis semanas.",
     ],
     highlights: [
-      { title: "Agenda do suporte", body: "2.639 atendimentos remotos organizados, com técnico, cliente, equipamento e link da chamada." },
+      { title: "Agenda do suporte", body: "3.064 atendimentos remotos organizados, com técnico, cliente, equipamento e link da chamada." },
       { title: "Assistência e laboratório", body: "A ordem de serviço tem linha do tempo, e o laboratório sincroniza com o Notion sozinho." },
       { title: "Supervisão", body: "Ranking de atenção por colaborador, com tempo de espera e SLA, para agir antes da reclamação." },
     ],
@@ -1552,7 +1552,7 @@ export const projects: Project[] = [
     ],
     highlights: [
       { title: "Resposta com fonte", body: "A pergunta vira vetor e é comparada com a base da empresa; o que não está lá a IA não inventa." },
-      { title: "Agenda sozinha", body: "842 atendimentos de suporte remoto foram marcados pela própria IA, com o técnico certo e o link da chamada." },
+      { title: "Agenda sozinha", body: "1.158 atendimentos de suporte remoto foram marcados pela própria IA, com o técnico certo e o link da chamada." },
       { title: "Supervisão da fila", body: "Uma segunda IA vigia as conversas e chama o suporte com prioridade quando o cliente fica esperando." },
     ],
     facts: [
@@ -2266,10 +2266,10 @@ const careerEntries: CareerEntry[] = [
        Agora abre pelos maiores feitos: são eles que dizem o tamanho do
        trabalho. A história de como começou continua no `detail`. */
     body:
-      "Cargo que eu criei construindo ferramentas para o time. Hoje 60% do suporte remoto é atendido por IA, o conhecimento técnico da empresa está num portal e num chatbot com RAG no WhatsApp, e as automações rodam sozinhas todo dia.",
+      "Cargo que eu criei construindo ferramentas para o time. Hoje 38% dos atendimentos do suporte remoto são marcados sozinhos pela IA, o conhecimento técnico da empresa está num portal e num chatbot com RAG no WhatsApp, e as automações rodam sozinhas todo dia.",
     tags: ["RAG", "Supabase", "n8n", "ElevenLabs", "Callbell", "Notion"],
     detail: [
-      "Os maiores feitos do cargo: a Central Técnica, portal que reuniu manuais, peças, firmwares, parâmetros e cursos num endereço só; a Jet IA, chatbot com RAG em produção no WhatsApp atendendo cliente de verdade, hoje com 628 blocos de conhecimento cobrindo 36 equipamentos; o chatbot que dá o treinamento completo das máquinas e emite o certificado no fim da trilha; o Painel de Atendimentos do ERP Módulo Técnico; o portal de instalação e licenças da linha A3; e o sistema que padronizou com IA as 1.524 fotos do catálogo.",
+      "Os maiores feitos do cargo: a Central Técnica, portal que reuniu manuais, peças, firmwares, parâmetros e cursos num endereço só; a Jet IA, chatbot com RAG em produção no WhatsApp atendendo cliente de verdade, hoje com 2.901 blocos de conhecimento técnico; o chatbot que dá o treinamento completo das máquinas e emite o certificado no fim da trilha; o Painel de Atendimentos do ERP Módulo Técnico; o portal de instalação e licenças da linha A3; e o sistema que padronizou com IA as 1.524 fotos do catálogo.",
       "A virada veio de uma falha concreta: os técnicos gastavam mais tempo repetindo a mesma explicação do que resolvendo o problema. Mapeei o suporte inteiro num fluxograma de 584 elementos e produzi os vídeos, mas só quando troquei a minha narração por IA o time passou a assistir. O atrito não era o conteúdo, era o formato.",
       "Nada disso estava na descrição da vaga. Entrei como técnico, construí as ferramentas porque eu era quem sentia o problema, e o cargo foi criado depois, em cima do que já estava rodando.",
     ],

@@ -204,7 +204,7 @@ export const conteudoEn: Profundo<Conteudo> = {
           {
             title: "Remote support scheduler",
             body:
-              "Each technician's week on one screen: time slot, customer, machine and the reported problem, with the call link and the closing note recorded on the card itself. 2,639 sessions organised here.",
+              "Each technician's week on one screen: time slot, customer, machine and the reported problem, with the call link and the closing note recorded on the card itself. 3,064 sessions organised here.",
           },
           {
             title: "Field service scheduling",
@@ -425,13 +425,13 @@ export const conteudoEn: Profundo<Conteudo> = {
         source: "Technical content · Central Técnica",
       },
       {
-        label: "visits to the ERP and Central Técnica in 6 weeks, by 36 people",
+        label: "visits to the ERP and Central Técnica, by 44 people in the company",
         outcome:
           "The systems I built became the team's daily tool: opened every day, several times a day, by technicians, sales and management.",
         source: "ERP technical module · activity log",
       },
       {
-        label: "questions answered by Jet IA, for 1,215 different people",
+        label: "answers from Jet IA, for 1,495 different people",
         outcome:
           "Customers on WhatsApp and employees inside the ERP get a technical answer right away, without waiting for a free technician.",
         source: "Jet IA · WhatsApp + ERP",
@@ -461,13 +461,13 @@ export const conteudoEn: Profundo<Conteudo> = {
         source: "ERP technical module · reports",
       },
       {
-        label: "remote support sessions organised in the scheduler I built, for 561 customers",
+        label: "remote support sessions organised in the scheduler I built, for 773 customers",
         outcome:
           "Remote support left spreadsheets and each technician's memory: every call has a time slot, a technician, a Meet link and the customer's history in one place.",
         source: "Remote support · ERP scheduler",
       },
       {
-        label: "of those sessions were booked on their own by Jet IA on WhatsApp",
+        label: "of those sessions (38%) were booked on their own by Jet IA on WhatsApp",
         outcome:
           "The customer explains the problem, the AI understands it, finds the right technician's free slot and confirms, without anyone on the team stopping what they are doing.",
         source: "Customer service · automatic booking",
@@ -858,7 +858,7 @@ export const conteudoEn: Profundo<Conteudo> = {
         "On top of that, Jet IA lives inside the system and management follows supervision, SLA and AI results without asking for a report. More than 20,000 visits by 36 people in six weeks.",
       ],
       highlights: [
-        { title: "Support scheduler", body: "2,639 remote sessions organised, with technician, customer, machine and call link." },
+        { title: "Support scheduler", body: "3,064 remote sessions organised, with technician, customer, machine and call link." },
         { title: "Repair and lab", body: "The service order has a timeline, and the lab syncs with Notion on its own." },
         { title: "Supervision", body: "An attention ranking per team member, with waiting time and SLA, to act before the complaint." },
       ],
@@ -880,7 +880,7 @@ export const conteudoEn: Profundo<Conteudo> = {
       ],
       highlights: [
         { title: "Answers with a source", body: "The question becomes a vector and is compared with the company's base; what is not there, the AI does not make up." },
-        { title: "Books on its own", body: "842 remote support sessions were booked by the AI itself, with the right technician and the call link." },
+        { title: "Books on its own", body: "1,158 remote support sessions were booked by the AI itself, with the right technician and the call link." },
         { title: "Queue supervision", body: "A second AI watches the conversations and calls support with priority when a customer is left waiting." },
       ],
       facts: [
@@ -1312,12 +1312,12 @@ export const conteudoEn: Profundo<Conteudo> = {
         role: "Technical Product Creator",
         org: "Bannerjet Group",
         body:
-          "A role I created by building tools for the team. Today 50% of remote " +
-          "support is handled by AI, the company's technical knowledge lives in a " +
+          "A role I created by building tools for the team. Today 38% of remote " +
+          "support sessions are booked by the AI on its own, the company's technical knowledge lives in a " +
           "portal and in a WhatsApp RAG chatbot, and the automations run on their own " +
           "every day.",
         detail: [
-          "The biggest deliveries of the role: Central Técnica, the portal that brought manuals, parts, firmware, parameters and courses into a single address; Jet IA, a RAG chatbot in production on WhatsApp serving real customers, today with 628 blocks of knowledge covering 36 machines; the chatbot that delivers full training on the machines and issues the certificate at the end of the track; the Service Panel of the ERP Technical Module; the A3 line installation and licensing portal; and the system that standardised the 1,524 catalogue photos with AI.",
+          "The biggest deliveries of the role: Central Técnica, the portal that brought manuals, parts, firmware, parameters and courses into a single address; Jet IA, a RAG chatbot in production on WhatsApp serving real customers, today with 2,901 blocks of technical knowledge; the chatbot that delivers full training on the machines and issues the certificate at the end of the track; the Service Panel of the ERP Technical Module; the A3 line installation and licensing portal; and the system that standardised the 1,524 catalogue photos with AI.",
           "The turning point came from a concrete failure: technicians spent more time repeating the same explanation than solving the problem. I mapped the whole support process in a 584-element flowchart and produced the videos, but only when I swapped my own narration for AI did the team start watching. The friction was not the content, it was the format.",
           "None of this was in the job description. I came in as a technician, built the tools because I was the one feeling the problem, and the role was created afterwards, on top of what was already running.",
         ],
