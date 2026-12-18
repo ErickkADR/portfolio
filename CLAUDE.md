@@ -164,6 +164,11 @@ nunca aplicam e o componente sai claro.
   `soVisiveis` (lib/idioma.tsx), então não fica buraco. NÃO tirar o item do array: o content-en mescla por índice. Para voltar, apagar a linha.
   Ordem visível hoje: Go Yeti, Copos, Arise, Latinha, Academy... (Latinha depois do Arise a pedido dele, 11/12/2026).
 - **Card da Academy** (11/12/2026): capa = vitrine da Linha A3 no celular (quadro do vídeo novo do Feito), não mais o certificado de desktop.
+- **Feitos novos de 18/12/2026:** `agendamento-campo` (grupo do ERP, logo depois de `erp-suporte-remoto`: agenda de campo do zero
+  ao laudo, gravação real do ERP anonimizada) e `suporte-24h` (Automações, logo depois de `agendamento-tecnico`: agenda de 4 a 10
+  técnicos, globo 3D dia/noite, equipes SP/Brasil/China e Callbell + TalkJet ligados ao Módulo Técnico). Um vídeo por pasta,
+  crf 25; capas em `feitos-capas/` (quadro de 3 s e de 36 s). Origem e comandos: seções do mesmo nome no
+  `n8n-bannerjet/video-automacoes-whatsapp/VIDEOS-PORTFOLIO.md`. Post do LinkedIn `bj-suporte-24h` na posição 33 (24/01/2027).
 - **Carreira: imagem em todo card**, de `public/carreira-capas/<slug>.webp` (16:9, 1280x720, recortada à mão).
   **Fotos reais desde 11/12/2026** (mandadas por ele): curso técnico (Jam Robótica), tráfego pago (turma; a placa
   Google Partner Premier fica só na galeria), Web Designer (print da home ATUAL do Achei Montador, servida do `out/` local,
